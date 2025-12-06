@@ -1,0 +1,72 @@
+22:36:22 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+212.890625 Long frame (FrameRateSpikeDump): 56.91ms elapsed, 56.32ms sim time, 1 ticks, 13625..13625.
+[#1633546991 UDP steamid:76561198794459638@95.32.159.242:1156 'kamilaxaip'] closed by peer (1002): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Steam Net connection #1633546991 UDP steamid:76561198794459638@95.32.159.242:1156 'kamilaxaip' closed by peer, reason 1002: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Netchan 'kamilaxaip' closed unexpectedly: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+CloseSteamNetConnection handle #1633546991 (userdata 1)
+Disassociating NetChan kamilaxaip @ 95.32.159.242:1156 (95.32.159.242:1156) from Steam Net Connection handle #1633546991 (userdata 1)
+Removing Steam Net Connection for 95.32.159.242:1156, handle #1633546991
+Disconnect client 'kamilaxaip' from server: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+L 09/23/2025 - 22:36:22: "kamilaxaip<4><[U:1:834193910]><TERRORIST>" disconnected (reason "NETWORK_DISCONNECT_DISCONNECT_BY_USER")
+L 09/23/2025 - 22:36:22: "kamilaxaip<4><[U:1:834193910]><TERRORIST>" [-279 18 0] committed suicide with "world"
+L 09/23/2025 - 22:36:22: World triggered "SFUI_Notice_Round_Draw" (CT "4") (T "8")
+L 09/23/2025 - 22:36:22: Team "CT" scored "4" with "2" players
+L 09/23/2025 - 22:36:22: Team "TERRORIST" scored "8" with "2" players
+L 09/23/2025 - 22:36:22: MatchStatus: Team "CT" is unset.
+L 09/23/2025 - 22:36:22: MatchStatus: Team "TERRORIST" is unset.
+L 09/23/2025 - 22:36:22: MatchStatus: Score: 4:8 on map "aim_centros" RoundsPlayed: 12
+L 09/23/2025 - 22:36:22: World triggered "Round_End"
+Client 4 'kamilaxaip' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+SV:  Dropped client 'kamilaxaip' from server(2): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+213.078125 Long frame (RoundOver): 206.56ms elapsed, 206.11ms sim time, 1 ticks, 13637..13637.
+Server asked to sleep for 12.671ms, but plat time advanced by 5.475ms.  (We woke up 7.196ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "750_aim_centros.dem":
+	Recording time 212.1,
+	Size 7309528 (538 per tick).
+	Animation data size 959826 (70 per tick).
+L 09/23/2025 - 22:36:23: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 09/23/2025 - 22:36:23: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 09/23/2025 - 22:36:23: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+Requested non-existent write path USRLOCAL!
+MainLoop returning
+CSharedEdictChangeIn[22:36:24.149] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

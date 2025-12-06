@@ -1,0 +1,101 @@
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[19:43:45.199] CSSharp: CGameSystem::Shutdown
+ver PackEntities
+  0.10ms    4.36%    0.10ms  HLTV
+  0.10ms    4.19%    0.10ms  Server LateWake
+  0.08ms    3.59%    1.21ms  Server Game
+  0.08ms    3.58%    0.08ms  Server CheckTransmit
+  0.05ms    2.30%    0.06ms  Server Physics
+
+12065.015625 UNEXPECTED LONG FRAME DETECTED: 22.14ms elapsed, 1.94ms sim time, 1 ticks, 772161..772161.  (Last amnesty was 'FrameRateSpikeDump', 0.79s ago)
+Framerate spike report
+FrameTotal:    2.35ms, tolerance:    2.21ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.45ms   19.05%    0.45ms  Server Animation
+  0.33ms   14.10%    0.33ms  NPCs
+  0.25ms   10.63%    1.95ms  Server Simulation
+  0.25ms   10.59%    0.26ms  UserCommands
+  0.20ms    8.62%    0.20ms  Server PackEntities
+  0.19ms    8.29%   22.19ms  Unaccounted
+  0.11ms    4.60%    0.11ms  Server CheckTransmit
+  0.11ms    4.52%    0.11ms  HLTV
+  0.09ms    3.95%    0.09ms  Server LateWake
+  0.08ms    3.35%    1.24ms  Server Game
+  0.06ms    2.52%    0.07ms  Server Physics
+
+12067.937500 UNEXPECTED LONG FRAME DETECTED: 19.26ms elapsed, 18.95ms sim time, 1 ticks, 772348..772348.  (Last amnesty was 'FrameRateSpikeDump', 2.15s ago)
+Framerate spike report
+FrameTotal:   19.61ms, tolerance:    1.93ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+ 17.72ms   90.39%   17.72ms  Server Animation
+  0.37ms    1.87%   19.52ms  Unaccounted
+  0.25ms    1.30%    0.27ms  UserCommands
+  0.16ms    0.81%    0.16ms  NPCs
+  0.15ms    0.78%    0.15ms  Server PackEntities
+  0.12ms    0.63%   18.97ms  Server Simulation
+  0.11ms    0.57%    0.11ms  HLTV
+  0.10ms    0.50%    0.10ms  Server CheckTransmit
+  0.09ms    0.48%   18.44ms  Server Game
+  0.09ms    0.45%    0.09ms  Server LateWake
+  0.09ms    0.44%    0.10ms  Server Physics
+
+SIGINT received
+Shutdown request received. Server will shutdown when empty.
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 3 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+L 04/24/2025 - 19:43:44: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 04/24/2025 - 19:43:44: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+} Dispatched EventAppShutdown_t
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code null

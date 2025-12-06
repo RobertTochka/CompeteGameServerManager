@@ -1,0 +1,133 @@
+246.671875 Long frame (FrameRateSpikeDump): 100.44ms elapsed, 99.79ms sim time, 5 ticks, 15783..15787.
+246.765625 Long frame (FrameRateSpikeDump): 71.07ms elapsed, 70.33ms sim time, 6 ticks, 15788..15793.
+246.843750 Long frame (FrameRateSpikeDump): 46.19ms elapsed, 45.26ms sim time, 5 ticks, 15794..15798.
+SteamNetworkingSockets lock held for 10.6ms.  (Performance warning.)  ServiceThread,RecvUDPPacket,CSteamNetworkConnectionBase::Think,SNP_SendPacket,SendUDPacket
+This is usually a symptom of a general performance problem such as thread starvation.
+246.890625 Long frame (FrameRateSpikeDump): 24.96ms elapsed, 22.19ms sim time, 3 ticks, 15799..15801.
+[Tick 15802]['Robert.' depth=5 (14437..14441) ping=12ms, loss in/out = 4.52%/4.52%] CQ bloat: removed 12, max: 4, 1 ticks this frame
+SteamNetworkingSockets lock held for 16.6ms.  (Performance warning.)  ServiceThread,CSteamNetworkConnectionBase::Think,SNP_SendPacket,SendUDPacket
+This is usually a symptom of a general performance problem such as thread starvation.
+246.984375 UNEXPECTED LONG FRAME DETECTED: 23.23ms elapsed, 16.22ms sim time, 1 ticks, 15807..15807.  (Last amnesty was 'FrameRateSpikeDump', 0.09s ago)
+Framerate spike report
+FrameTotal:   23.27ms, tolerance:    2.32ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  8.53ms   36.68%    8.58ms  Server Animation
+  6.64ms   28.52%    6.64ms  Client Rendering
+  6.18ms   26.57%    6.33ms  UserCommands
+  0.43ms    1.86%   16.25ms  Server Simulation
+  0.30ms    1.30%    0.30ms  Server PackEntities
+  0.22ms    0.97%    0.22ms  Server CheckTransmit
+  0.15ms    0.65%    6.84ms  Frame Boundary
+  0.15ms    0.64%   23.27ms  Unaccounted
+  0.15ms    0.62%   15.17ms  Server Game
+  0.10ms    0.41%    0.11ms  Server Physics
+  0.07ms    0.30%    0.07ms  HLTV
+
+[Tick 15808]['Robert.' depth=5 (14444..14448) ping=9ms, loss in/out = 8.86%/8.86%] CQ bloat: removed 1, max: 4, 1 ticks this frame
+247.046875 Long frame (FrameRateSpikeDump): 67.81ms elapsed, 67.48ms sim time, 1 ticks, 15811..15811.
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+SteamNetworkingSockets lock held for 21.7ms.  (Performance warning.)  ServiceThread,RecvUDPPacket(x2)
+This is usually a symptom of a general performance problem such as thread starvation.
+[#2198909455 UDP steamid:76561198993436077@193.228.130.129:54471 'Robert.'] recv queue overflow 100 messages already queued.
+[#2198909455 UDP steamid:76561198993436077@193.228.130.129:54471 'Robert.'] recv queue overflow 100 messages already queued.
+[#2198909455 UDP steamid:76561198993436077@193.228.130.129:54471 'Robert.'] recv queue overflow 100 messages already queued.
+SteamNetworkingSockets lock held for 23.2ms.  (Performance warning.)  ServiceThread,CSteamNetworkConnectionBase::Think,SNP_SendPacket,SendUDPacket
+This is usually a symptom of a general performance problem such as thread starvation.
+Completed SourceTV demo "772_aim_map_cartoon.dem":
+	Recording time 246.0,
+	Size 6808802 (432 per tick).
+	Animation data size 406790 (25 per tick).
+L 10/03/2025 - 15:21:05: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+Disconnect client 'Robert.' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 4 'Robert.' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+CloseSteamNetConnection handle #2198909455 (userdata 1)
+Disassociating NetChan Robert. @  (unknown) from Steam Net Connection handle #2198909455 (userdata 1)
+Summary of connection [#2198909455 UDP steamid:76561198993436077@193.228.130.129:54471 'Robert.']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  62.5 pkts/sec  21.7 K/sec
+            Recv:  63.9 pkts/sec  16.4 K/sec
+            Ping:9ms    Max latency variance: 10.4ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:     13,943 pkts       5,063,869 bytes
+                Recv:     16,882 pkts       5,364,545 bytes
+                Recv w seq:     16,881 pkts
+                Dropped   :          1 pkts   0.01%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (12308 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    12237       64        7        0        0        0        0        0        0
+                    99.4%     0.5%     0.1%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+                9ms    9ms   10ms   13ms   18ms
+            Connection quality histogram: (48 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     47      1      0      0      0      0      0      0      0
+                  97.9%   2.1%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th
+              100%  100%  100%
+            Latency variance histogram: (16877 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   13773     797    1128     781     337      61
+                   81.6%    4.7%    6.7%    4.6%    2.0%    0.4%
+        Rate stats received from remote host 4.6s ago:
+            Sent:  63.5 pkts/sec  16.7 K/sec
+            Recv:  62.9 pkts/sec  22.1 K/sec
+            Ping:9ms    Max latency variance: 10.4ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        Lifetime stats received from remote host 4.9s ago:
+            Totals
+                Sent:     16,570 pkts       5,277,696 bytes
+                Recv:     13,810 pkts       5,026,816 bytes
+                Recv w seq:     13,808 pkts
+                Dropped   :          1 pkts   0.01%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (12026 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    12017        8        0        0        1        0        0        0        0
+                    99.9%     0.1%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+                9ms    9ms   10ms   12ms   14ms
+            Connection quality histogram: (46 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     45      1      0      0      0      0      0      0      0
+                  97.8%   2.2%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th
+              100%  100%  100%
+            Latency variance histogram: (13787 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   13684      50      23      19       7       4
+                   99.3%    0.4%    0.2%    0.1%    0.1%    0.0%
+    
+[#2198909455 UDP steamid:76561198993436077@193.228.130.129:54471 'Robert.'] closed by app, linger requested but not needed (1001) NETWORK_DISCONNECT_SHUTDOWN
+Removing Steam Net Connection for 193.228.130.129:54471, handle #2198909455
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[15:21:06.194] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

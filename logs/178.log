@@ -1,0 +1,279 @@
+rcmd 25448.  Margin:  7.2ms net +-2 queue =-24.1 total
+[Tick 28366]['ИС' empty starved x7=109.4ms ping=21ms, loss in/out = 0.68%/0.68%] LATE Recv usercmd 25449.  Margin:  7.2ms net +-1 queue = -8.4 total
+[Tick 28368]['ИС' depth=5 (25459..25463) ping=21ms, loss in/out = 0.90%/0.90%] CQ bloat: removed 7, max: 4, 1 ticks this frame
+[Tick 28372]['ИС' depth=5 (25467..25471) ping=20ms, loss in/out = 0.90%/0.90%] CQ bloat: removed 4, max: 4, 1 ticks this frame
+[Tick 28373]['origfame' empty starved x2=31.2ms ping=34ms, loss in/out = 0.90%/0.90%] LATE Recv usercmd 27233.  Margin: 10.0ms net +-2 queue =-21.2 total
+[Tick 28373]['origfame' empty starved x2=31.2ms ping=34ms, loss in/out = 0.90%/0.90%] LATE Recv usercmd 27234.  Margin: 10.0ms net +-1 queue = -5.7 total
+[Tick 28385]['ИС' empty starved x1=15.6ms ping=21ms, loss in/out = 1.07%/1.07%] LATE Recv usercmd 25479.  Margin:  1.2ms net +-1 queue =-14.4 total
+[Tick 28386]['ИС' empty starved x2=31.2ms ping=21ms, loss in/out = 1.07%/1.07%] LATE Recv usercmd 25480.  Margin:  0.6ms net +-1 queue =-15.0 total
+[Tick 28387]['ИС' empty starved x4=62.5ms ping=20ms, loss in/out = 1.07%/1.07%] generating substitute command 25481 from 25481
+[Tick 28388]['ИС' empty starved x4=62.5ms ping=20ms, loss in/out = 1.07%/1.07%] LATE Recv usercmd 25481.  Margin: 15.1ms net +-1 queue = -0.6 total
+[Tick 28392]['ИС' empty starved x1=15.6ms ping=21ms, loss in/out = 1.07%/1.07%] LATE Recv usercmd 25484.  Margin:  7.2ms net +-1 queue = -8.4 total
+[Tick 28393]['ИС' empty starved x2=31.2ms ping=21ms, loss in/out = 1.07%/1.07%] LATE Recv usercmd 25485.  Margin: 10.2ms net +-1 queue = -5.4 total
+[Tick 28394]['ИС' empty starved x3=46.9ms ping=21ms, loss in/out = 1.07%/1.07%] LATE Recv usercmd 25486.  Margin:  8.6ms net +-1 queue = -7.0 total
+[Tick 28394]['ИС' empty starved x4=62.5ms ping=21ms, loss in/out = 1.07%/1.07%] generating substitute command 25486 from 25486
+443.968750 UNEXPECTED LONG FRAME DETECTED: 20.38ms elapsed, 2.66ms sim time, 1 ticks, 28414..28414.  (Last amnesty was 'FrameRateSpikeDump', 1.32s ago)
+Framerate spike report
+FrameTotal:    3.22ms, tolerance:    2.04ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.78ms   24.22%    0.87ms  UserCommands
+  0.48ms   14.80%    0.48ms  Server Animation
+  0.44ms   13.65%    2.68ms  Server Simulation
+  0.26ms    8.22%    0.26ms  Server CheckTransmit
+  0.23ms    7.18%   20.43ms  Unaccounted
+  0.20ms    6.32%    1.76ms  Server Game
+  0.16ms    4.84%    0.16ms  Server PackEntities
+  0.13ms    4.20%    0.13ms  Server LateWake
+  0.12ms    3.65%    0.12ms  Server Physics
+  0.10ms    3.12%    0.10ms  NavMesh
+  0.05ms    1.58%    0.13ms  Frame Boundary
+
+444.171875 Long frame (FrameRateSpikeDump): 21.33ms elapsed, 2.97ms sim time, 1 ticks, 28427..28427.
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 3 )
+HostStateRequest::Start(HSR_QUIT)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+Disconnect client 'ИС' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 3 'ИС' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+CloseSteamNetConnection handle #61117924 (userdata 1)
+Disassociating NetChan ИС @  (unknown) from Steam Net Connection handle #61117924 (userdata 1)
+Summary of connection [#61117924 UDP steamid:76561198874435663@95.32.12.31:1289 'ИС']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  63.8 pkts/sec  21.7 K/sec
+            Recv:  64.0 pkts/sec  27.8 K/sec
+            Ping:20ms    Max latency variance: 9.1ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:     25,762 pkts       7,798,917 bytes
+                Recv:     27,848 pkts       9,806,705 bytes
+                Recv w seq:     27,847 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (23222 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    22576      646        0        0        0        0        0        0        0
+                    97.2%     2.8%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               18ms   20ms   20ms   24ms   29ms
+            Connection quality histogram: (85 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     85      0      0      0      0      0      0      0      0
+                 100.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%  100%  100%  100%
+            Latency variance histogram: (27845 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   17821    6376    3339     218      84       7
+                   64.0%   22.9%   12.0%    0.8%    0.3%    0.0%
+        Rate stats received from remote host 10.2s ago:
+            Sent:  63.9 pkts/sec  29.2 K/sec
+            Recv:  63.9 pkts/sec  22.3 K/sec
+            Ping:18ms    Max latency variance: 3.3ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        Lifetime stats received from remote host 71.0s ago:
+            Totals
+                Sent:     23,351 pkts       7,971,840 bytes
+                Recv:     21,223 pkts       6,343,680 bytes
+                Recv w seq:     21,221 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (18808 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    18314      494        0        0        0        0        0        0        0
+                    97.4%     2.6%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               18ms   20ms   20ms   24ms   27ms
+            Connection quality histogram: (70 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     70      0      0      0      0      0      0      0      0
+                 100.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%  100%  100%  100%
+            Latency variance histogram: (21188 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   19297    1492     390       9       0       0
+                   91.1%    7.0%    1.8%    0.0%    0.0%    0.0%
+    
+[#61117924 UDP steamid:76561198874435663@95.32.12.31:1289 'ИС'] closed by app, linger requested but not needed (1001) NETWORK_DISCONNECT_SHUTDOWN
+Removing Steam Net Connection for 95.32.12.31:1289, handle #61117924
+Disconnect client 'origfame' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 2 'origfame' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+Server is hibernating
+ResetGameConVarsToDefaults
+CSource2Server::ApplyGameSettings game settings payload received:
+  ::ExecGameTypeCfg {
+    map {
+      mapname de_nuke
+    }
+    launchoptions {
+      levelname de_nuke
+      mode dedicated
+      loadmap int( 1 = 0x1 )
+      changelevel int( 0 = 0x0 )
+      map de_nuke
+      mapgroup 
+      requires_attr 
+      requires_attr_value int( -1 = 0xFFFFFFFF )
+      requires_attr_reward 
+      reward_drop_list int( -1 = 0xFFFFFFFF )
+      numSlots int( 10 = 0xA )
+      c_game_type int( 0 = 0x0 )
+      c_game_mode int( 1 = 0x1 )
+      default_game_type int( 0 = 0x0 )
+      default_game_mode int( 0 = 0x0 )
+      ct_arms models/weapons/ct_arms_fbi.vmdl
+      t_arms models/weapons/t_arms_phoenix.vmdl
+      ct_models {
+         ctm_swat_variante
+         ctm_swat_variantf
+         ctm_swat_variantg
+         ctm_swat_varianth
+         ctm_swat_varianti
+      }
+      t_models {
+         tm_phoenix
+         tm_phoenix_variantA
+         tm_phoenix_variantB
+         tm_phoenix_variantC
+         tm_phoenix_variantD
+      }
+    }
+  }
+CloseSteamNetConnection handle #2294009345 (userdata 0)
+Disassociating NetChan origfame @  (unknown) from Steam Net Connection handle #2294009345 (userdata 0)
+Summary of connection [#2294009345 UDP steamid:76561199236706078@92.43.185.163:2508 'origfame']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  64.0 pkts/sec  21.2 K/sec
+            Recv:  64.0 pkts/sec  48.7 K/sec
+            Ping:33ms    Max latency variance: 7.4ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:     27,660 pkts       8,575,759 bytes
+                Recv:     27,454 pkts      18,217,331 bytes
+                Recv w seq:     27,453 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (25220 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                        0    25204       12        2        0        0        1        1        0
+                     0.0%    99.9%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               33ms   34ms   35ms   37ms   38ms
+            Connection quality histogram: (86 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     86      0      0      0      0      0      0      0      0
+                 100.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%  100%  100%  100%
+            Latency variance histogram: (27449 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   19974    5106    1856     414      94       5
+                   72.8%   18.6%    6.8%    1.5%    0.3%    0.0%
+        Rate stats received from remote host 14.1s ago:
+            Sent:  64.0 pkts/sec  49.4 K/sec
+            Recv:  64.2 pkts/sec  22.8 K/sec
+            Ping:34ms    Max latency variance: 31.9ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        Lifetime stats received from remote host 75.0s ago:
+            Totals
+                Sent:     22,652 pkts      14,714,880 bytes
+                Recv:     22,836 pkts       7,026,688 bytes
+                Recv w seq:     22,834 pkts
+                Dropped   :         28 pkts   0.12%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (20638 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                        0    20475       47       41       28       42        2        3        0
+                     0.0%    99.2%     0.2%     0.2%     0.1%     0.2%     0.0%     0.0%     0.0%
+            Ping distribution:
+ [S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+               5th   50th   75th   95th   98th
+               33ms   34ms   35ms   37ms   40ms
+            Connection quality histogram: (71 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     46     25      0      0      0      0      0      0      0
+                  64.8%  35.2%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%   99%   99%   99%
+            Latency variance histogram: (22804 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   20090    1472     950      74     206      12
+                   88.1%    6.5%    4.2%    0.3%    0.9%    0.1%
+    
+[#2294009345 UDP steamid:76561199236706078@92.43.185.163:2508 'origfame'] closed by app, linger requested but not needed (1001) NETWORK_DISCONNECT_SHUTDOWN
+Removing Steam Net Connection for 92.43.185.163:2508, handle #2294009345
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+Requested non-existent write path USRLOCAL!
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code 0

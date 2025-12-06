@@ -1,0 +1,60 @@
+   0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                       23        0        0        0        0        0        0        0        0
+                   100.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th
+               16ms   16ms   16ms   17ms
+            No connection quality distribution available.  (0 measurement intervals)
+            Latency variance histogram: (226 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                     216       8       0       0       0       2
+                   95.6%    3.5%    0.0%    0.0%    0.0%    0.9%
+        No rate stats received from remote host
+        No lifetime stats received from remote host
+    
+[#633176032 UDP steamid:76561199750649325@109.124.228.108:6458 'секс'] closed by app, entering linger state (2039) NETWORK_DISCONNECT_KICKED
+Removing Steam Net Connection for 109.124.228.108:6458, handle #633176032
+231.500000 Long frame (WarmupPeriod): 15.52ms elapsed, 15.24ms sim time, 1 ticks, 14816..14816.
+233.250000 Long frame (WarmupPeriod): 20.07ms elapsed, 2.36ms sim time, 1 ticks, 14928..14928.
+233.453125 Long frame (WarmupPeriod): 26.56ms elapsed, 26.24ms sim time, 1 ticks, 14941..14941.
+242.421875 Long frame (WarmupPeriod): 21.93ms elapsed, 21.65ms sim time, 1 ticks, 15515..15515.
+245.062500 Long frame (WarmupPeriod): 32.72ms elapsed, 32.47ms sim time, 1 ticks, 15684..15684.
+246.031250 Long frame (WarmupPeriod): 24.52ms elapsed, 24.22ms sim time, 1 ticks, 15746..15746.
+247.296875 Long frame (WarmupPeriod): 34.04ms elapsed, 2.22ms sim time, 1 ticks, 15827..15827.
+251.328125 Long frame (WarmupPeriod): 31.44ms elapsed, 1.60ms sim time, 1 ticks, 16085..16085.
+251.390625 Long frame (WarmupPeriod): 27.76ms elapsed, 1.66ms sim time, 1 ticks, 16089..16089.
+251.968750 Long frame (WarmupPeriod): 27.24ms elapsed, 1.64ms sim time, 1 ticks, 16126..16126.
+252.750000 Long frame (WarmupPeriod): 27.23ms elapsed, 26.96ms sim time, 1 ticks, 16176..16176.
+253.703125 Long frame (WarmupPeriod): 21.91ms elapsed, 21.61ms sim time, 1 ticks, 16237..16237.
+254.703125 Long frame (WarmupPeriod): 20.04ms elapsed, 1.83ms sim time, 1 ticks, 16301..16301.
+256.703125 Long frame (WarmupPeriod): 22.93ms elapsed, 1.81ms sim time, 1 ticks, 16429..16429.
+261.828125 Long frame (WarmupPeriod): 16.74ms elapsed, 16.48ms sim time, 1 ticks, 16757..16757.
+267.125000 Long frame (WarmupPeriod): 27.45ms elapsed, 27.09ms sim time, 1 ticks, 17096..17096.
+269.046875 Long frame (WarmupPeriod): 25.65ms elapsed, 25.38ms sim time, 1 ticks, 17219..17219.
+269.921875 Long frame (WarmupPeriod): 24.76ms elapsed, 2.18ms sim time, 1 ticks, 17275..17275.
+273.921875 Long frame (WarmupPeriod): 17.30ms elapsed, 17.04ms sim time, 1 ticks, 17531..17531.
+275.421875 Long frame (WarmupPeriod): 23.10ms elapsed, 1.69ms sim time, 1 ticks, 17627..17627.
+276.890625 Long frame (WarmupPeriod): 24.29ms elapsed, 2.61ms sim time, 1 ticks, 17721..17721.
+277.109375 Long frame (WarmupPeriod): 59.53ms elapsed, 2.38ms sim time, 1 ticks, 17735..17735.
+278.656250 Long frame (WarmupPeriod): 17.80ms elapsed, 17.47ms sim time, 1 ticks, 17834..17834.
+278.781250 Long frame (WarmupPeriod): 25.21ms elapsed, 24.97ms sim time, 1 ticks, 17842..17842.
+280.140625 Long frame (WarmupPeriod): 22.46ms elapsed, 22.22ms sim time, 1 ticks, 17929..17929.
+281.453125 Long frame (WarmupPeriod): 29.93ms elapsed, 29.67ms sim time, 1 ticks, 18013..18013.
+281.812500 Long frame (WarmupPeriod): 21.10ms elapsed, 20.85ms sim time, 1 ticks, 18036..18036.
+281.875000 Long frame (WarmupPeriod): 28.44ms elapsed, 1.80ms sim time, 1 ticks, 18040..18040.
+Server asked to sleep for 13.001ms, but plat time advanced by 6.002ms.  (We woke up 6.999ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CH18:08:07 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из @event: 0
+18:08:07 [INFO] (plugin:Managin plugin) Некорректный игрок
+18:08:07 [INFO] (plugin:Managin plugin) False
+18:08:07 [INFO] (plugin:Managin plugin) False
+18:08:07 [INFO] (plugin:Managin plugin) True
+18:08:07 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из UserId: 0
+18:08:07 [WARN] (plugin:Managin plugin) Не удалось получить SteamID при дисконнекте
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[18:08:07.852] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

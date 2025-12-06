@@ -1,0 +1,164 @@
+ 5.42%    1.15ms  Server Game
+  0.11ms    4.13%    0.11ms  Server LateWake
+  0.08ms    3.16%    0.09ms  Server Physics
+  0.06ms    2.43%    0.06ms  HLTV
+  0.06ms    2.18%    0.06ms  Animation
+
+[Tick 43103]['Robert.' empty starved x1=15.6ms ping=9ms, loss in/out = 0.00%/0.00%] LATE Recv usercmd 42144.  Margin: 14.1ms net +-1 queue = -1.5 total
+674.687500 UNEXPECTED LONG FRAME DETECTED: 18.94ms elapsed, 18.62ms sim time, 1 ticks, 43180..43180.
+Framerate spike report
+FrameTotal:   19.08ms, tolerance:    1.89ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+ 16.73ms   87.71%   16.83ms  Server Animation
+  0.59ms    3.08%   18.68ms  Server Simulation
+  0.28ms    1.46%    0.28ms  Server CheckTransmit
+  0.25ms    1.32%    0.37ms  UserCommands
+  0.20ms    1.05%   17.54ms  Server Game
+  0.17ms    0.88%    0.17ms  Server PackEntities
+  0.14ms    0.75%   18.97ms  Unaccounted
+  0.11ms    0.56%    0.12ms  Server Physics
+  0.10ms    0.55%    0.10ms  Server LateWake
+  0.06ms    0.32%    0.06ms  CalcAnimationState
+  0.06ms    0.31%    0.06ms  HLTV
+
+675.500000 UNEXPECTED LONG FRAME DETECTED: 33.48ms elapsed, 2.33ms sim time, 1 ticks, 43232..43232.  (Last amnesty was 'FrameRateSpikeDump', 0.05s ago)
+Framerate spike report
+FrameTotal:    2.85ms, tolerance:    3.35ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.76ms   26.65%    2.35ms  Server Simulation
+  0.48ms   17.03%    0.53ms  Server Animation
+  0.30ms   10.63%    0.48ms  UserCommands
+  0.19ms    6.68%    1.23ms  Server Game
+  0.17ms    5.96%   33.52ms  Unaccounted
+  0.15ms    5.12%    0.15ms  Server CheckTransmit
+  0.12ms    4.25%    0.12ms  Server LateWake
+  0.11ms    3.97%    0.11ms  Server PackEntities
+  0.07ms    2.60%    0.08ms  Server Physics
+  0.07ms    2.45%    0.07ms  Animation
+  0.07ms    2.30%    0.07ms  HLTV
+
+677.453125 UNEXPECTED LONG FRAME DETECTED: 19.51ms elapsed, 19.21ms sim time, 1 ticks, 43357..43357.  (Last amnesty was 'FrameRateSpikeDump', 1.18s ago)
+Framerate spike report
+FrameTotal:   19.62ms, tolerance:    1.95ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+ 17.04ms   86.86%   17.04ms  Server CheckTransmit
+  0.76ms    3.85%   19.25ms  Server Simulation
+  0.43ms    2.22%    0.49ms  Server Animation
+  0.25ms    1.27%    0.38ms  UserCommands
+  0.23ms    1.18%    0.23ms  Server PackEntities
+  0.12ms    0.60%    1.08ms  Server Game
+  0.12ms    0.59%   19.52ms  Unaccounted
+  0.10ms    0.52%    0.10ms  Server LateWake
+  0.10ms    0.49%    0.10ms  HLTV
+  0.09ms    0.46%    0.09ms  Server Physics
+  0.07ms    0.34%    0.07ms  Animation
+
+678.250000 UNEXPECTED LONG FRAME DETECTED: 26.97ms elapsed, 2.06ms sim time, 1 ticks, 43408..43408.  (Last amnesty was 'FrameRateSpikeDump', 0.04s ago)
+Framerate spike report
+FrameTotal:    2.50ms, tolerance:    2.70ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.63ms   25.40%    2.08ms  Server Simulation
+  0.37ms   14.92%    0.42ms  Server Animation
+  0.24ms    9.70%    0.37ms  UserCommands
+  0.18ms    7.15%   27.01ms  Unaccounted
+  0.17ms    6.92%    0.17ms  Server PackEntities
+  0.16ms    6.24%    1.03ms  Server Game
+  0.12ms    4.64%    0.12ms  Server LateWake
+  0.11ms    4.36%    0.11ms  Server CheckTransmit
+  0.10ms    3.96%    0.10ms  HLTV
+  0.08ms    3.39%    0.09ms  Server Physics
+  0.07ms    2.62%    0.07ms  Animation
+
+678.671875 Long frame (FrameRateSpikeDump): 24.21ms elapsed, 22.25ms sim time, 1 ticks, 43435..43435.
+Server asked to sleep for 12.886ms, but plat time advanced by 7.485ms.  (We woke up 5.401ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "700_aim_centro.dem":
+	Recording time 515.3,
+	Size 6997571 (212 per tick).
+	Animation data size 243535 (7 per tick).
+L 09/15/2025 - 13:44:16: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+Disconnect client 'Robert.' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 3 'Robert.' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+CloseSteamNetConnection handle #1780867890 (userdata 0)
+Disassociating NetChan Robert. @  (unknown) from Steam Net Connection handle #1780867890 (userdata 0)
+Summary of connection [#1780867890 UDP steamid:76561198993436077@194.32.230.173:63639 'Robert.']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  63.4 pkts/sec   8.9 K/sec
+            Recv:  64.2 pkts/sec  16.9 K/sec
+            Ping:9ms    Max latency variance: 14.8ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:     42,264 pkts       6,498,210 bytes
+                Recv:     42,969 pkts      12,161,019 bytes
+                Recv w seq:     42,968 pkts
+                Dropped   :          3 pkts   0.01%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (38983 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    38932       50        1        0        0        0        0        0        0
+                    99.9%     0.1%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+                9ms    9ms    9ms   11ms   11ms
+            Connection quality histogram: (135 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                    132      3      0      0      0      0      0      0      0
+                  97.8%   2.2%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%  100%  100%   99%
+            Latency variance histogram: (42963 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   42163     178     180     230     173      39
+                   98.1%    0.4%    0.4%    0.5%    0.4%    0.1%
+        Rate stats received from remote host 16.1s ago:
+            Sent:  63.9 pkts/sec  16.1 K/sec
+            Recv:  63.7 pkts/sec   8.9 K/sec
+            Ping:9ms    Max latency variance: 0.8ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        Lifetime stats received from remote host 76.9s ago:
+            Totals
+                Sent:     38,062 pkts      10,888,192 bytes
+                Recv:     37,399 pkts       5,805,056 bytes
+                Recv w seq:     37,397 pkts
+                Dropped   :          5 pkts   0.01%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (32933 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    32929        4        0        0        0        0        0        0        0
+                   100.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+                9ms    9ms    9ms   10ms   11ms
+            Connection quality histogram: (119 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                    114      5      0      0      0      0      0    [S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[13:44:16.774] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

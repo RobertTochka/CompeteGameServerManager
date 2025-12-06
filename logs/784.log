@@ -1,0 +1,63 @@
+01:09:11 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+01:09:14 [INFO] (plugin:Managin plugin) Некорректный игрок
+01:09:14 [INFO] (plugin:Managin plugin) False
+01:09:14 [INFO] (plugin:Managin plugin) True
+01:09:14 [INFO] (plugin:Managin plugin) False
+01:09:14 [INFO] (plugin:Managin plugin) True
+[#1809156454 UDP steamid:76561198248832806@5.3.174.227:56702 'FamasHD'] closed by peer (1002): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+[#3401237025 UDP steamid:76561198165453533@46.72.145.59:63316 'TheSilentDark'] closed by peer (1002): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+[Tick 85255]['FamasHD' empty starved x4=62.5ms ping=10ms, loss in/out = 1.63%/1.63%] generating substitute command 43370 from 43370
+Steam Net connection #1809156454 UDP steamid:76561198248832806@5.3.174.227:56702 'FamasHD' closed by peer, reason 1002: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Netchan 'FamasHD' closed unexpectedly: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+CloseSteamNetConnection handle #1809156454 (userdata 0)
+Disassociating NetChan FamasHD @ 5.3.174.227:56702 (5.3.174.227:56702) from Steam Net Connection handle #1809156454 (userdata 0)
+Removing Steam Net Connection for 5.3.174.227:56702, handle #1809156454
+Steam Net connection #3401237025 UDP steamid:76561198165453533@46.72.145.59:63316 'TheSilentDark' closed by peer, reason 1002: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Netchan 'TheSilentDark' closed unexpectedly: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+CloseSteamNetConnection handle #3401237025 (userdata 1)
+Disassociating NetChan TheSilentDar @ 46.72.145.59:63316 (46.72.145.59:63316) from Steam Net Connection handle #3401237025 (userdata 1)
+Removing Steam Net Connection for 46.72.145.59:63316, handle #3401237025
+Disconnect client 'FamasHD' from server: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+L 10/04/2025 - 01:09:10: "FamasHD<0><[U:1:288567078]><CT>" disconnected (reason "NETWORK_DISCONNECT_DISCONNECT_BY_USER")
+L 10/04/2025 - 01:09:10: "TheSilentDark<5><[U:1:205187805]><TERRORIST>" money change 1250+300 = $1550 (tracked)
+L 10/04/2025 - 01:09:10: "FamasHD<0><[U:1:288567078]><CT>" [-1430 524 11874] committed suicide with "world"
+Client 0 'FamasHD' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+SV:  Dropped client 'FamasHD' from server(2): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Disconnect client 'TheSilentDark' from server: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+L 10/04/2025 - 01:09:10: "TheSilentDark<4><[U:1:205187805]><TERRORIST>" disconnected (reason "NETWORK_DISCONNECT_DISCONNECT_BY_USER")
+L 10/04/2025 - 01:09:10: "TheSilentDark<4><[U:1:205187805]><TERRORIST>" [-1961 -1230 11569] committed suicide with "world"
+Client 4 'TheSilentDark' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+SV:  Dropped client 'TheSilentDark' from server(2): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+1332.156250 Long frame (client_disconnected): 34.28ms elapsed, 33.90ms sim time, 1 ticks, 85258..85258.
+1332.359375 Long frame (client_disconnected): 18.53ms elapsed, 18.25ms sim time, 1 ticks, 85271..85271.
+Server asked to sleep for 10.836ms, but plat time advanced by 4.142ms.  (We woke up 6.694ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 5 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "784_de_vertigo.dem":
+	Recording time 1229.7,
+	Size 71355167 (906 per tick).
+	Animation data size 9834088 (124 per tick).
+L 10/04/2025 - 01:09:14: "SourceTV<1><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll g[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[01:09:15.136] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

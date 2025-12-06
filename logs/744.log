@@ -1,0 +1,77 @@
+22:02:32 [INFO] (plugin:Managin plugin) Начинаю попытку отменить матч
+22:02:32 [INFO] (plugin:Managin plugin) Начинаю попытку отменить матч
+22:02:32 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+L 09/23/2025 - 22:02:32: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+Disconnect client 'kamilaxaip' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 3 'kamilaxaip' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+CloseSteamNetConnection handle #2446924891 (userdata 0)
+Disassociating NetChan kamilaxaip @  (unknown) from Steam Net Connection handle #2446924891 (userdata 0)
+Summary of connection [#2446924891 UDP steamid:76561198794459638@95.32.159.242:1526 'kamilaxaip']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  63.6 pkts/sec  18.7 K/sec
+            Recv:  63.8 pkts/sec  22.7 K/sec
+            Ping:15ms    Max latency variance: 9.7ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:     14,890 pkts       2,861,809 bytes
+                Recv:     13,511 pkts       4,153,171 bytes
+                Recv w seq:     13,510 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:         80 pkts   0.59%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (10002 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                     9949       50        3        0        0        0        0        0        0
+                    99.5%     0.5%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               15ms   15ms   16ms   17ms   18ms
+            Connection quality histogram: (48 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     31      8      5      2      2      0      0      0      0
+                  64.6%  16.7%  10.4%   4.2%   4.2%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th
+              100%   99%   96%
+            Latency variance histogram: (13343 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                    9537    2579    1031     107      74      15
+                   71.5%   19.3%    7.7%    0.8%    0.6%    0.1%
+        Rate stats received from remote host 11.3s ago:
+            Sent:  47.5 pkts/sec  10.5 K/sec
+            Recv:  63.3 pkts/sec  10.4 K/sec
+            Ping:15ms    Max latency variance: 31.5ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        Lifetime stats received from remote host 11.7s ago:
+            Totals
+                Sent:     12,827 pkts       3,902,464 bytes
+                Recv:     14,148 pkts       2,670,592 bytes
+                Recv w seq:     14,146 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (9318 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                     9273       20       20        5        0        0        0        0        0
+                    99.5%     0.2%     0.2%     0.1%     0.0%     0.0%     0.0%     0.0%     0.0%
+          [S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[22:02:33.575] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

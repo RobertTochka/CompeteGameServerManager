@@ -1,0 +1,12 @@
+.
+No .vcds loaded or no scenes/scenes.vrman
+ResetBreakpadAppId: Universe is 1 (k_EUniversePublic)
+ResetBreakpadAppId: Setting dedicated server app id: 2347773
+Host activate: Idle (console)
+Certificate expires in 47h49m at 1752507670 (current time 1752335471), will renew in 45h49m
+Certificate expires in 47h39m at 1752507670 (current time 1752336071), will renew in 45h39m
+Certificate expires in 47h29m at 1752507670 (current time 1752336671), will renew in 45h29m
+Certificate expires in 47h19m at 1752507670 (current time 1752337271), will renew in 45h19m
+Certificate expires in 47h09m at 1752507670 (current time 1752337871), will renew in 45h09m
+Waited 4.0ms for SteamNetworkingSockets lock [ServiceThread]
+src/steamnetworkingsockets/clientlib/steamnetworkingsockets_lowlevel.cpp(2701): SteamnetworkingSockets service thread waited 545ms for lock!  This directly adds to network latency!  It could be a bug, but it's usually caused by general performance problem such as thread starvation or a debug output handler taking too long.

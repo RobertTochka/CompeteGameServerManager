@@ -1,0 +1,138 @@
+22:08:24 [INFO] (plugin:Managin plugin) Начинаю попытку отменить матч
+22:08:24 [INFO] (plugin:Managin plugin) Начинаю попытку отменить матч
+22:08:24 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+265.109375 Long frame (WarmupPeriod): 26.41ms elapsed, 26.11ms sim time, 1 ticks, 16967..16967.
+L 09/23/2025 - 22:08:24: World triggered "Warmup_End"
+"SourceTV<0><BOT><Unassigned>" OnPreResetRound => CTMDBG, team 0  will switch 0 265.41 
+"kamilaxaip<1><[U:1:834193910]><CT>" OnPreResetRound => CTMDBG, team 3  will switch 0 265.41 
+Using spawn points configuration 0xAA0BC7F9
+L 09/23/2025 - 22:08:24: Starting Freeze period
+L 09/23/2025 - 22:08:24: JSON_BEGIN{
+L 09/23/2025 - 22:08:24: "name": "round_stats",
+L 09/23/2025 - 22:08:24: "round_number" : "1",
+L 09/23/2025 - 22:08:24: "score_t" : "0",
+L 09/23/2025 - 22:08:24: "score_ct" : "0",
+L 09/23/2025 - 22:08:24: "map" : "killbox",
+L 09/23/2025 - 22:08:24: "server" : "Counter-Strike 2",
+L 09/23/2025 - 22:08:24: "fields" : "             accountid,   team,  money,  kills, deaths,assists,    dmg,    hsp,    kdr,    adr,    mvp,     ef,     ud,     3k,     4k,     5k,clutchk, firstk,pistolk,sniperk, blindk,  bombk,firedmg,uniquek,  dinks,chickenk"
+L 09/23/2025 - 22:08:24: "players" : {
+L 09/23/2025 - 22:08:24: "player_0" : "                   0,      0,  60000,      0,      0,      0,   0.00,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,0.000000,0.000000,      0,      0,      0"
+L 09/23/2025 - 22:08:24: "player_1" : "           834193910,      3,  60000,      0,      0,      0,   0.00,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,0.000000,0.000000,      0,      0,      0"
+L 09/23/2025 - 22:08:24: }}JSON_END
+L 09/23/2025 - 22:08:24: "kamilaxaip<1><[U:1:834193910]><CT>" picked up "knife"
+L 09/23/2025 - 22:08:24: "kamilaxaip<1><[U:1:834193910]><CT>" picked up "deagle"
+L 09/23/2025 - 22:08:24: "kamilaxaip<1><[U:1:834193910]><CT>" picked up "ak47"
+L 09/23/2025 - 22:08:24: World triggered "Match_Start" on "killbox"
+L 09/23/2025 - 22:08:24: MatchStatus: Team "CT" is unset.
+L 09/23/2025 - 22:08:24: MatchStatus: Team "TERRORIST" is unset.
+L 09/23/2025 - 22:08:24: MatchStatus: Score: 0:0 on map "killbox" RoundsPlayed: 0
+265.406250 Long frame (FreezePeriod): 31.17ms elapsed, 30.78ms sim time, 1 ticks, 16986..16986.
+BeginMatch
+Server asked to sleep for 9.993ms, but plat time advanced by 4.380ms.  (We woke up 5.613ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+L 09/23/2025 - 22:08:24: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+Disconnect client 'kamilaxaip' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 1 'kamilaxaip' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+CloseSteamNetConnection handle #1431830431 (userdata 0)
+Disassociating NetChan kamilaxaip @  (unknown) from Steam Net Connection handle #1431830431 (userdata 0)
+Summary of connection [#1431830431 UDP steamid:76561198794459638@95.32.159.242:1245 'kamilaxaip']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  63.8 pkts/sec   9.9 K/sec
+            Recv:  47.5 pkts/sec  10.7 K/sec
+            Ping:14ms    Max latency variance: 2.2ms
+            Quality: 97.9%  (Dropped:0.00%  WeirdSeq:2.10%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:     15,818 pkts       2,562,409 bytes
+                Recv:     12,165 pkts       2,688,362 bytes
+                Recv w seq:     12,164 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:        524 pkts   4.31%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch [S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+ :          0 pkts   0.00%
+            Ping histogram: (3404 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                     3387       17        0        0        0        0        0        0        0
+                    99.5%     0.5%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               14ms   15ms   15ms   17ms   17ms
+            Connection quality histogram: (50 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                      4      0      9     18     19      0      0      0      0
+                   8.0%   0.0%  18.0%  36.0%  38.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+               95%   94%   91%   90%
+            Latency variance histogram: (11234 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   10464     468     234      34      23      11
+                   93.1%    4.2%    2.1%    0.3%    0.2%    0.1%
+        Rate stats received from remote host 3.3s ago:
+            Sent:  47.8 pkts/sec  10.6 K/sec
+            Recv:  63.9 pkts/sec   9.7 K/sec
+            Ping:14ms    Max latency variance: 1.6ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        Lifetime stats received from remote host 24.2s ago:
+            Totals
+                Sent:     11,010 pkts       2,426,880 bytes
+                Recv:     14,281 pkts       2,310,144 bytes
+                Recv w seq:     14,279 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (3006 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                     2990       13        3        0        0        0        0        0        0
+                    99.5%     0.4%     0.1%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               14ms   15ms   15ms   16ms   17ms
+            Connection quality histogram: (47 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     47      0      0      0      0      0      0      0      0
+                 100.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th
+              100%  100%  100%
+            Latency variance histogram: (14259 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   13796     186      42      21     180      34
+                   96.8%    1.3%    0.3%    0.1%    1.3%    0.2%
+    
+[#1431830431 UDP steamid:76561198794459638@95.32.159.242:1245 'kamilaxaip'] closed by app, linger requested but not needed (1001) NETWORK_DISCONNECT_SHUTDOWN
+Removing Steam Net Connection for 95.32.159.242:1245, handle #1431830431
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 09/23/2025 - 22:08:25: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  remo[22:08:25.401] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

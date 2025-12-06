@@ -1,0 +1,70 @@
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+ requested but not needed (2039) NETWORK_DISCONNECT_KICKED
+Removing Steam Net Connection for 5.3.174.227:50586, handle #1061771013
+Setting shared equipment for 914169935
+Equipping 0 in slot 5 for team 2
+Setting shared equipment for 914169935
+Equipping 0 in slot 8 for team 2
+Setting shared equipment for 914169935
+Equipping 0 in slot 18 for team 2
+Setting shared equipment for 914169935
+Equipping 0 in slot 8 for team 3
+Setting shared equipment for 914169935
+Equipping 0 in slot 18 for team 3
+445.000000 UNEXPECTED LONG FRAME DETECTED: 16.00ms elapsed, 15.63ms sim time, 1 ticks, 28480..28480.  (Last amnesty was 'client_disconnected', 0.34s ago)
+446.656250 UNEXPECTED LONG FRAME DETECTED: 19.27ms elapsed, 18.94ms sim time, 1 ticks, 28586..28586.  (Last amnesty was 'client_disconnected', 2.00s ago)
+449.093750 UNEXPECTED LONG FRAME DETECTED: 19.47ms elapsed, 19.15ms sim time, 1 ticks, 28742..28742.  (Last amnesty was 'client_disconnected', 4.45s ago)
+467.406250 UNEXPECTED LONG FRAME DETECTED: 17.48ms elapsed, 17.15ms sim time, 1 ticks, 29914..29914.
+467.468750 UNEXPECTED LONG FRAME DETECTED: 28.93ms elapsed, 1.24ms sim time, 1 ticks, 29918..29918.
+468.937500 UNEXPECTED LONG FRAME DETECTED: 18.15ms elapsed, 17.80ms sim time, 1 ticks, 30012..30012.
+469.953125 UNEXPECTED LONG FRAME DETECTED: 21.56ms elapsed, 21.13ms sim time, 1 ticks, 30077..30077.
+473.500000 UNEXPECTED LONG FRAME DETECTED: 26.48ms elapsed, 1.37ms sim time, 1 ticks, 30304..30304.
+475.109375 UNEXPECTED LONG FRAME DETECTED: 19.20ms elapsed, 1.19ms sim time, 1 ticks, 30407..30407.
+475.921875 UNEXPECTED LONG FRAME DETECTED: 23.71ms elapsed, 1.13ms sim time, 1 ticks, 30459..30459.
+477.093750 UNEXPECTED LONG FRAME DETECTED: 29.53ms elapsed, 1.09ms sim time, 1 ticks, 30534..30534.
+482.000000 UNEXPECTED LONG FRAME DETECTED: 17.69ms elapsed, 16.95ms sim time, 1 ticks, 30848..30848.
+489.015625 UNEXPECTED LONG FRAME DETECTED: 23.60ms elapsed, 23.25ms sim time, 1 ticks, 31297..31297.
+489.156250 UNEXPECTED LONG FRAME DETECTED: 18.20ms elapsed, 17.78ms sim time, 1 ticks, 31306..31306.
+499.156250 UNEXPECTED LONG FRAME DETECTED: 21.22ms elapsed, 1.19ms sim time, 1 ticks, 31946..31946.
+502.203125 UNEXPECTED LONG FRAME DETECTED: 30.24ms elapsed, 1.31ms sim time, 1 ticks, 32141..32141.
+Server asked to sleep for 14.017ms, but plat time advanced by 5.845ms.  (We woke up 8.172ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "657_aim_map.dem":
+	Recording time 443.0,
+	Size 17794497 (627 per tick).
+	Animation data size 1958997 (69 per tick).
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 09/01/2025 - 21:21:19: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 09/01/2025 - 21:21:19: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write[21:21:20.159] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

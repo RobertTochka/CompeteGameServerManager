@@ -1,0 +1,138 @@
+21:43:52 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из @event: 0
+21:43:52 [INFO] (plugin:Managin plugin) Некорректный игрок
+21:43:52 [INFO] (plugin:Managin plugin) False
+21:43:52 [INFO] (plugin:Managin plugin) False
+21:43:52 [INFO] (plugin:Managin plugin) True
+21:43:52 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из UserId: 0
+21:43:52 [WARN] (plugin:Managin plugin) Не удалось получить SteamID при дисконнекте
+ symptom of a general performance problem such as thread starvation.
+76.515625 Long frame (FreezePeriod): 32.44ms elapsed, 2.44ms sim time, 1 ticks, 4897..4897.
+77.718750 Long frame (FreezePeriod): 20.59ms elapsed, 20.29ms sim time, 1 ticks, 4974..4974.
+77.906250 Long frame (FreezePeriod): 26.42ms elapsed, 26.07ms sim time, 1 ticks, 4986..4986.
+78.953125 Long frame (FreezePeriod): 15.95ms elapsed, 15.65ms sim time, 1 ticks, 5053..5053.
+80.593750 Long frame (FreezePeriod): 24.97ms elapsed, 2.93ms sim time, 1 ticks, 5158..5158.
+85.328125 Long frame (FreezePeriod): 33.17ms elapsed, 2.34ms sim time, 1 ticks, 5461..5461.
+85.625000 Long frame (FreezePeriod): 48.57ms elapsed, 2.78ms sim time, 1 ticks, 5480..5480.
+85.875000 Long frame (FreezePeriod): 16.12ms elapsed, 15.80ms sim time, 1 ticks, 5496..5496.
+88.828125 Long frame (FreezePeriod): 15.76ms elapsed, 15.29ms sim time, 1 ticks, 5685..5685.
+89.671875 Long frame (FreezePeriod): 30.34ms elapsed, 30.11ms sim time, 1 ticks, 5739..5739.
+90.750000 Long frame (FreezePeriod): 27.85ms elapsed, 27.59ms sim time, 1 ticks, 5808..5808.
+93.203125 Long frame (FreezePeriod): 20.37ms elapsed, 19.99ms sim time, 1 ticks, 5965..5965.
+93.531250 Long frame (FreezePeriod): 40.46ms elapsed, 2.43ms sim time, 1 ticks, 5986..5986.
+95.453125 Long frame (FreezePeriod): 17.04ms elapsed, 16.79ms sim time, 1 ticks, 6109..6109.
+97.359375 Long frame (FreezePeriod): 20.02ms elapsed, 3.19ms sim time, 1 ticks, 6231..6231.
+99.015625 Long frame (FreezePeriod): 27.87ms elapsed, 1.97ms sim time, 1 ticks, 6337..6337.
+101.234375 Long frame (FreezePeriod): 21.52ms elapsed, 2.26ms sim time, 1 ticks, 6479..6479.
+101.906250 Long frame (FreezePeriod): 26.10ms elapsed, 25.80ms sim time, 1 ticks, 6522..6522.
+102.968750 Long frame (FreezePeriod): 28.51ms elapsed, 28.26ms sim time, 1 ticks, 6590..6590.
+[#246416991 UDP steamid:76561198874435663@188.126.61.111:64371 'ИС'] recv queue overflow 100 messages already queued.
+[#246416991 UDP steamid:76561198874435663@188.126.61.111:64371 'ИС'] recv queue overflow 100 messages already queued.
+[#246416991 UDP steamid:76561198874435663@188.126.61.111:64371 'ИС'] recv queue overflow 100 messages already queued.
+106.218750 Long frame (FreezePeriod): 3037.23ms elapsed, 3036.77ms sim time, 1 ticks, 6798..6798.
+L 11/02/2025 - 21:43:52: Match pause is disabled - mp_unpause_match
+Netchan queued message new high water mark reached by ИС at 50 messages
+Netchan queued message new high water mark reached by ИС at 62 messages
+Netchan queued message new high water mark reached by ИС at 77 messages
+Netchan queued message new high water mark reached by ИС at 97 messages
+Netchan queued message new high water mark reached by ИС at 121 messages
+Netchan queued message new high water mark reached by ИС at 150 messages
+Netchan queued message new high water mark reached by ИС at 189 messages
+Netchan queued message new high water mark reached by ИС at 233 messages
+Netchan queued message new high water mark reached by ИС at 293 messages
+Netchan queued message new high water mark reached by ИС at 365 messages
+[Tick 6807]['ИС' depth=5 (6594..6598) ping=2ms, loss in/out = 0.26%/0.26%] CQ bloat: removed 93, max: 4, 1 ticks this frame
+Server asked to sleep for 13.120ms, but plat time advanced by 5.856ms.  (We woke up 7.264ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+[Tick 6808]['ИС' depth=5 (6596..6600) ping=2ms, loss in/out = 24.80%/24.80%] CQ bloat: removed 1, max: 4, 1 ticks this frame
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "851_aim_centros.dem":
+	Recording time 105.2,
+	Size 2377650 (352 per tick).
+	Animation data size 242480 (35 per tick).
+L 11/02/2025 - 21:43:52: "SourceTV<1><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+Disconnect client 'ИС' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 0 'ИС' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+CloseSteamNetConnection handle #246416991 (userdata 0)
+Disassociating NetChan ИС @  (unknown) from Steam Net Connection handle #246416991 (userdata 0)
+Summary of connection [#246416991 UDP steamid:76561198874435663@188.126.61.111:64371 'ИС']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  52.3 pkts/sec   8.9 K/sec
+            Recv:  63.7 pkts/sec  15.3 K/sec
+            Ping:2ms    Max latency variance: 19.7ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:      6,533 pkts       1,517,140 bytes
+                Recv:      6,863 pkts       1,725,319 bytes
+                Recv w seq:      6,852 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (6072 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                     6068        4        0        0        0        0        0        0        0
+                    99.9%     0.1%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+                2ms    2ms    2ms    3ms    4ms
+            Connection quality histogram: (21 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     21      0      0      0      0      0      0      0      0
+                 100.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th
+              100%  100%  100%
+            Latency variance histogram: (6849 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                    6730      35      20      29      32       3
+                   98.3%    0.5%    0.3%    0.4%    0.5%    0.0%
+        Rate stats received from remote host 9.1s ago:
+            Sent:  64.3 pkts/sec  15.2 K/sec
+            Recv:  63.7 pkts/sec  10.3 K/sec
+            Ping:2ms    Max latency variance: 4.6ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        No lifetime stats received from remote host
+    
+[#246416991 UDP steamid:76561198874435663@188.126.61.111:64371 'ИС'] closed by app, linger requested but not needed (1001) NETWORK_DISCONNECT_SHUTDOWN
+Removing Steam Net Connection for 188.126.61.111:64371, handle #246416991
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 11/02/2025 - 21:43:53: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 13 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 13 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 11/02/2025 - 21:43:53: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+[21:43:53.487] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

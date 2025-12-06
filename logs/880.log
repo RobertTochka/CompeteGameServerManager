@@ -1,0 +1,57 @@
+18:31:32 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из @event: 0
+18:31:32 [INFO] (plugin:Managin plugin) Некорректный игрок
+18:31:32 [INFO] (plugin:Managin plugin) False
+18:31:32 [INFO] (plugin:Managin plugin) False
+18:31:32 [INFO] (plugin:Managin plugin) True
+18:31:32 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из UserId: 0
+18:31:32 [WARN] (plugin:Managin plugin) Не удалось получить SteamID при дисконнекте
+ (WarmupPeriod): 23.93ms elapsed, 23.61ms sim time, 1 ticks, 18875..18875.
+295.593750 Long frame (WarmupPeriod): 32.34ms elapsed, 1.96ms sim time, 1 ticks, 18918..18918.
+296.859375 Long frame (WarmupPeriod): 17.60ms elapsed, 17.36ms sim time, 1 ticks, 18999..18999.
+297.406250 Long frame (WarmupPeriod): 16.37ms elapsed, 16.13ms sim time, 1 ticks, 19034..19034.
+298.125000 Long frame (WarmupPeriod): 23.94ms elapsed, 23.51ms sim time, 1 ticks, 19080..19080.
+299.734375 Long frame (WarmupPeriod): 24.88ms elapsed, 24.47ms sim time, 1 ticks, 19183..19183.
+307.140625 Long frame (WarmupPeriod): 18.57ms elapsed, 18.32ms sim time, 1 ticks, 19657..19657.
+307.500000 Long frame (WarmupPeriod): 18.28ms elapsed, 18.00ms sim time, 1 ticks, 19680..19680.
+310.500000 Long frame (WarmupPeriod): 15.71ms elapsed, 15.35ms sim time, 1 ticks, 19872..19872.
+311.250000 Long frame (WarmupPeriod): 18.43ms elapsed, 18.20ms sim time, 1 ticks, 19920..19920.
+313.703125 Long frame (WarmupPeriod): 15.68ms elapsed, 15.26ms sim time, 1 ticks, 20077..20077.
+320.203125 Long frame (WarmupPeriod): 29.44ms elapsed, 29.16ms sim time, 1 ticks, 20493..20493.
+322.156250 Long frame (WarmupPeriod): 37.54ms elapsed, 1.80ms sim time, 1 ticks, 20618..20618.
+326.156250 Long frame (WarmupPeriod): 50.58ms elapsed, 49.99ms sim time, 1 ticks, 20874..20874.
+330.656250 Long frame (WarmupPeriod): 29.31ms elapsed, 2.13ms sim time, 1 ticks, 21162..21162.
+333.890625 Long frame (WarmupPeriod): 15.79ms elapsed, 15.56ms sim time, 1 ticks, 21369..21369.
+334.343750 Long frame (WarmupPeriod): 34.15ms elapsed, 33.85ms sim time, 1 ticks, 21398..21398.
+334.718750 Long frame (WarmupPeriod): 16.85ms elapsed, 16.56ms sim time, 1 ticks, 21422..21422.
+335.750000 Long frame (WarmupPeriod): 16.99ms elapsed, 16.66ms sim time, 1 ticks, 21488..21488.
+343.093750 Long frame (WarmupPeriod): 18.12ms elapsed, 17.68ms sim time, 1 ticks, 21958..21958.
+345.484375 Long frame (WarmupPeriod): 32.56ms elapsed, 32.26ms sim time, 1 ticks, 22111..22111.
+345.687500 Long frame (WarmupPeriod): 26.78ms elapsed, 26.39ms sim time, 1 ticks, 22124..22124.
+345.906250 Long frame (WarmupPeriod): 15.56ms elapsed, 15.13ms sim time, 1 ticks, 22138..22138.
+346.703125 Long frame (WarmupPeriod): 18.58ms elapsed, 18.31ms sim time, 1 ticks, 22189..22189.
+348.406250 Long frame (WarmupPeriod): 24.98ms elapsed, 2.01ms sim time, 1 ticks, 22298..22298.
+350.031250 Long frame (WarmupPeriod): 32.78ms elapsed, 1.61ms sim time, 1 ticks, 22402..22402.
+351.156250 Long frame (WarmupPeriod): 43.97ms elapsed, 43.60ms sim time, 1 ticks, 22474..22474.
+351.875000 Long frame (WarmupPeriod): 20.66ms elapsed, 20.32ms sim time, 1 ticks, 22520..22520.
+352.718750 Long frame (WarmupPeriod): 27.04ms elapsed, 26.62ms sim time, 1 ticks, 22574..22574.
+363.265625 Long frame (WarmupPeriod): 22.00ms elapsed, 21.77ms sim time, 1 ticks, 23249..23249.
+363.796875 Long frame (WarmupPeriod): 38.46ms elapsed, 37.99ms sim time, 1 ticks, 23283..23283.
+365.968750 Long frame (WarmupPeriod): 41.51ms elapsed, 2.12ms sim time, 1 ticks, 23422..23422.
+369.750000 Long frame (WarmupPeriod): 15.79ms elapsed, 15.48ms sim time, 1 ticks, 23664..23664.
+373.000000 Long frame (WarmupPeriod): 24.79ms elapsed, 24.40ms sim time, 1 ticks, 23872..23872.
+375.687500 Long frame (WarmupPeriod): 24.75ms elapsed, 24.44ms sim time, 1 ticks, 24044..24044.
+Server asked to sleep for 12.905ms, but plat time advanced by 0.604ms.  (We woke up 12.302ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+L 11/14/2025 - 18:31:32: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[18:31:33.575] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

@@ -1,0 +1,72 @@
+20:13:38 [INFO] (plugin:Managin plugin) Сервер уведомлен о смене карты
+           0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    25841       38        0        0        0        0        0        0        0
+                    99.9%     0.1%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               11ms   11ms   11ms   12ms   13ms
+            Connection quality histogram: (83 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     83      0      0      0      0      0      0      0      0
+                 100.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%  100%  100%  100%
+            Latency variance histogram: (26858 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   26293     253     133      55     109      15
+                   97.9%    0.9%    0.5%    0.2%    0.4%    0.1%
+        Rate stats received from remote host 17.9s ago:
+            Sent:  63.8 pkts/sec  28.0 K/sec
+            Recv:  65.6 pkts/sec  20.3 K/sec
+            Ping:11ms    Max latency variance: 6.1ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        Lifetime stats received from remote host 58.4s ago:
+            Totals
+                Sent:     23,123 pkts      10,474,496 bytes
+                Recv:     22,937 pkts       5,784,576 bytes
+                Recv w seq:     22,935 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (22207 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    22187       19        1        0        0        0        0        0        0
+                    99.9%     0.1%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               11ms   11ms   11ms   12ms   14ms
+            Connection quality histogram: (71 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     71      0      0      0      0      0      0      0      0
+                 100.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%  100%  100%  100%
+            Latency variance histogram: (22930 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   20985    1171     610     110      50       4
+                   91.5%    5.1%    2.7%    0.5%    0.2%    0.0%
+    
+[#3417606244 UDP steamid:76561198407538532@5.165.66.245:50962 'AlphaPisos'] closed by app, entering linger state (2039) NETWORK_DISCONNECT_KICKED
+Removing Steam Net Connection for 5.165.66.245:50962, handle #3417606244
+441.078125 UNEXPECTED LONG FRAME DETECTED: 16.81ms elapsed, 16.50ms sim time, 1 ticks, 28229..28229.  (Last amnesty was 'client_disconnected', 2.44s ago)
+Server asked to sleep for 14.138ms, but plat time advanced by 3.196ms.  (We woke up 10.942ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "907_aim_centros.dem":
+	Recording time 436.9,
+	Size 14234967 (509 per tick).
+	Animation data size 1477941 (52 per tick).
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameSer[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[20:13:39.377] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

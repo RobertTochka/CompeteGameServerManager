@@ -1,0 +1,11 @@
+18:54:29 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из @event: 0
+18:54:29 [INFO] (plugin:Managin plugin) Некорректный игрок
+18:54:29 [INFO] (plugin:Managin plugin) False
+18:54:29 [INFO] (plugin:Managin plugin) False
+18:54:29 [INFO] (plugin:Managin plugin) True
+18:54:29 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из UserId: 0
+18:54:29 [WARN] (plugin:Managin plugin) Не удалось получить SteamID при дисконнекте
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[18:54:30.231] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

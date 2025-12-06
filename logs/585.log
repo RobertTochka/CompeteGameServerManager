@@ -1,0 +1,852 @@
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libengine2.so, got 0x55f061a726f0
+Using breakpad crash handler
+Setting breakpad minidump AppID = 2347773
+Forcing breakpad minidump interfaces to load
+Looking up breakpad interfaces from steamclient
+Calling BreakpadMiniDumpSystemInit
+
+Console initialized.
+Steam AppId(730), BreakpadId(2347771)
+InitSteamLogin_Internal: Initializing breakpad.
+Steam Universe is invalid, possibly asking before Steam was successfully initialized.
+ResetBreakpadAppId: Universe is 0 (k_EUniverseInvalid)
+ResetBreakpadAppId: Setting dedicated server app id: 2347773
+Loaded libSDL3.so.0, got 0x55f061b84080
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libtier0.so, got 0x55f061a5b8b0
+Visibility enabled.
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libfilesystem_stdio.so, got 0x55f061b84540
+USRLOCAL path not found!
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/liblocalize.so, got 0x55f061b97b90
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/librendersystemempty.so, got 0x55f061baa090
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libresourcesystem.so, got 0x55f061bbc9b0
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libschemasystem.so, got 0x55f061bcf2d0
+Trying to set dxlevel (111) which is higher than the card can support (110)!
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libmaterialsystem2.so, got 0x55f061be17d0
+---------------
+Path ID:             File Path:
+ADDONS               "/home/steam/cs2/game/csgo_addons/" 
+CONTENT              "/home/steam/cs2/content/csgo/addons/metamod/" 
+CONTENT              "/home/steam/cs2/content/csgo/" 
+CONTENT              "/home/steam/cs2/content/csgo_imported/" 
+CONTENT              "/home/steam/cs2/content/csgo_core/" 
+CONTENT              "/home/steam/cs2/content/core/" 
+CONTENTADDONS        "/home/steam/cs2/content/csgo_addons/" 
+CONTENTROOT          "/home/steam/cs2/content/" 
+DEFAULT_WRITE_PATH   "/home/steam/cs2/game/csgo/addons/metamod/" 
+EXECUTABLE_PATH      "/home/steam/cs2/game/bin/linuxsteamrt64/" 
+GAME                 "/home/steam/cs2/game/csgo/pak01.vpk" (vpk) /home/steam/cs2/game/csgo/pak01.vpk
+GAME                 "/home/steam/cs2/game/csgo_imported/pak01.vpk" (vpk) /home/steam/cs2/game/csgo_imported/pak01.vpk
+GAME                 "/home/steam/cs2/game/csgo_core/pak01.vpk" (vpk) /home/steam/cs2/game/csgo_core/pak01.vpk
+GAME                 "/home/steam/cs2/game/core/pak01.vpk" (vpk) /home/steam/cs2/game/core/pak01.vpk
+GAME                 "/home/steam/cs2/game/csgo/shaders_vulkan.vpk" (vpk) /home/steam/cs2/game/csgo/shaders_vulkan.vpk
+GAME                 "/home/steam/cs2/game/csgo_core/shaders_vulkan.vpk" (vpk) /home/steam/cs2/game/csgo_core/shaders_vulkan.vpk
+GAME                 "/home/steam/cs2/game/core/shaders_vulkan.vpk" (vpk) /home/steam/cs2/game/core/shaders_vulkan.vpk
+GAME                 "/home/steam/cs2/game/csgo/addons/metamod/" 
+GAME                 "/home/steam/cs2/game/csgo/" 
+GAME                 "/home/steam/cs2/game/csgo_imported/" 
+GAME                 "/home/steam/cs2/game/csgo_core/" 
+GAME                 "/home/steam/cs2/game/core/" 
+GAMEBIN              "/home/steam/cs2/game/csgo/addons/metamod/bin/linuxsteamrt64/" 
+GAMEBIN              "/home/steam/cs2/game/csgo/addons/metamod/bin/" 
+GAMEBIN              "/home/steam/cs2/game/csgo/bin/linuxsteamrt64/" 
+GAMEBIN              "/home/steam/cs2/game/csgo/bin/" 
+GAMEBIN              "/home/steam/cs2/game/csgo_imported/bin/linuxsteamrt64/" 
+GAMEBIN              "/home/steam/cs2/game/csgo_imported/bin/" 
+GAMEBIN              "/home/steam/cs2/game/csgo_core/bin/linuxsteamrt64/" 
+GAMEBIN              "/home/steam/cs2/game/csgo_core/bin/" 
+GAMEBIN              "/home/steam/cs2/game/core/bin/linuxsteamrt64/" 
+GAMEBIN              "/home/steam/cs2/game/core/bin/" 
+GAMEROOT             "/home/steam/cs2/game/" 
+MOD                  "/home/steam/cs2/game/csgo/pak01.vpk" (vpk) /home/steam/cs2/game/csgo/pak01.vpk
+MOD                  "/home/steam/cs2/game/csgo_imported/pak01.vpk" (vpk) /home/steam/cs2/game/csgo_imported/pak01.vpk
+MOD                  "/home/steam/cs2/game/csgo_core/pak01.vpk" (vpk) /home/steam/cs2/game/csgo_core/pak01.vpk
+MOD                  "/home/steam/cs2/game/csgo/" 
+MOD                  "/home/steam/cs2/game/csgo_imported/" 
+MOD                  "/home/steam/cs2/game/csgo_core/" 
+OFFICIAL_ADDONS      "/home/steam/cs2/game/csgo_community_addons/" 
+PLATFORM             "/home/steam/cs2/game/core/pak01.vpk" (vpk) /home/steam/cs2/game/core/pak01.vpk
+PLATFORM             "/home/steam/cs2/game/core/" 
+SHADER_SOURCE        "/home/steam/cs2/src/shaders/csgo/addons/metamod/" 
+SHADER_SOURCE        "/home/steam/cs2/src/shaders/csgo/" 
+SHADER_SOURCE        "/home/steam/cs2/src/shaders/csgo_imported/" 
+SHADER_SOURCE        "/home/steam/cs2/src/shaders/csgo_core/" 
+SHADER_SOURCE        "/home/steam/cs2/src/shaders/core/" 
+SHADER_SOURCE        "/home/steam/cs2/src/shaders/csgo_community_addons/" 
+SHADER_SOURCE_MOD    "/home/steam/cs2/src/shaders/csgo/addons/metamod/" 
+SHADER_SOURCE_ROOT   "/home/steam/cs2/src/shaders/" 
+command line arguments:
+-dedicated +hostport 27215 +map de_nuke sv_setsteamaccount CF96FF115AF2C82C9374A034FF18E719 -authkey AB4812231FDF1B99CDDE317137E0794D
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libmeshsystem.so, got 0x55f061bf4510
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libworldrenderer.so, got 0x55f061c06e30
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libpulse_system.so, got 0x55f061c19b70
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libvscript.so, got 0x55f061c2dd10
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libnetworksystem.so, got 0x55f061c40630
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libanimationsystem.so, got 0x55f061c55050
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libvphysics2.so, got 0x55f061c6b750
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libsoundsystem.so, got 0x55f061c7e070
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libscenesystem.so, got 0x55f061c94b90
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libv8system.so, got 0x55f061cab6b0
+Network System Initialized
+MOD desires lightbinner GPU but is unsupported by HW (SupportsCompute=0 CubeMapArrays=0)
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libserver_valve.so, got (nil)
+ failed to dlopen /home/steam/cs2/game/bin/linuxsteamrt64/libserver_valve.so error=/home/steam/cs2/game/bin/linuxsteamrt64/libserver_valve.so: cannot open shared object file: No such file or directory
+Loaded libserver_valve.so, got (nil)
+ failed to dlopen libserver_valve.so error=libserver_valve.so: cannot open shared object file: No such file or directory
+Loaded /home/steam/cs2/game/csgo/addons/metamod/bin/linuxsteamrt64/libserver.so, got 0x55f061cce580
+ failed to dlopen "/home/steam/cs2/game/bin/linuxsteamrt64/libserver_valve.so" error=/home/steam/cs2/game/bin/linuxsteamrt64/libserver_valve.so: cannot open shared object file: No such file or directory
+ failed to dlopen "libserver_valve.so" error=libserver_valve.so: cannot open shared object file: No such file or directory
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libengine2.so, got 0x55f061a726f0
+Physics Console Communications is not initialized
+Loaded /home/steam/cs2/game/csgo/bin/linuxsteamrt64/libhost.so, got 0x55f061cff900
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libscenefilecache.so, got 0x55f061d132a0
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libparticles.so, got 0x55f061d257a0
+Loaded /home/steam/cs2/game/csgo/bin/linuxsteamrt64/libmatchmaking.so, got 0x55f061d39140
+[15:18:32.858] CSSharp: Initializing
+[15:18:32.858] CSSharp: CoreConfig loaded.
+[15:18:32.858] CSSharp: Auto-update is not currently supported on this platform.
+[15:18:32.900] CSSharp: Copying bytes from disk for /home/steam/cs2/game/bin/linuxsteamrt64/libengine2.so
+[15:18:33.167] CSSharp: Copying bytes from disk for /home/steam/cs2/game/bin/linuxsteamrt64/../../csgo/bin/linuxsteamrt64//libserver.so
+[15:18:33.281] CSSharp: Globals loaded.
+[15:18:33.343] CSSharp: Initialized GameSystem.
+[15:18:33.343] CSSharp: Loading .NET runtime...
+[15:18:33.343] CSSharp: Loading hostfxr from /home/steam/cs2/game/csgo/addons/counterstrikesharp/dotnet/host/fxr/8.0.3/libhostfxr.so
+[15:18:33.344] CSSharp: .NET Runtime Initialised.
+[15:18:33.344] CSSharp: Loading CSS API, Runtime Config: /home/steam/cs2/game/csgo/addons/counterstrikesharp/api/CounterStrikeSharp.API.runtimeconfig.json
+No .vcds loaded or no scenes/scenes.vrman
+GameTypes: missing mapgroupsSP entry for game type/mode (custom/custom).
+GameTypes: missing mapgroupsSP entry for game type/mode (cooperative/cooperative).
+GameTypes: missing mapgroupsSP entry for game type/mode (cooperative/coopmission).
+15:18:33 [INFO] (cssharp:Core) CounterStrikeSharp is starting up...
+15:18:33 [INFO] (cssharp:CoreConfig) Successfully loaded core configuration
+15:18:33 [INFO] (cssharp:GameDataProvider) Successfully loaded 43 game data entries from /home/steam/cs2/game/csgo/addons/counterstrikesharp/gamedata/gamedata.json
+15:18:33 [INFO] (cssharp:Core) Loading Admins from /home/steam/cs2/game/csgo/addons/counterstrikesharp/configs/admins.json
+15:18:33 [WARN] (cssharp:AdminManager) Admin data file not found. Skipping admin data load.
+15:18:33 [INFO] (cssharp:Core) Loading Admin Groups from /home/steam/cs2/game/csgo/addons/counterstrikesharp/configs/admin_groups.json
+Admin groups file not found. Skipping admin groups load.
+15:18:33 [INFO] (cssharp:Core) Loading Admin Command Overrides from /home/steam/cs2/game/csgo/addons/counterstrikesharp/configs/admin_overrides.json
+Admin command overrides file not found. Skipping admin command overrides load.
+15:18:34 [INFO] (cssharp:PluginContext) Loading plugin CS2TestPlugin
+15:18:34 [INFO] (plugin:) УДАЛЕННЫЙ ХОСТ - compete.wtf
+15:18:34 [INFO] (plugin:Managin plugin) ============CS2TestPlugin is loaded============
+15:18:34 [INFO] (cssharp:PluginContext) Finished loading plugin Managin plugin
+[15:18:34.101] CSSharp: CounterStrikeSharp.API Loaded Successfully.
+[15:18:34.101] CSSharp: Hooks added.
+dlopen failed trying to load:
+steamclient.so
+with error:
+steamclient.so: cannot open shared object file: No such file or directory
+[S_API] SteamAPI_Init(): Loaded '/root/.steam/sdk64/steamclient.so' OK.  (First tried local 'steamclient.so')
+[META] Loaded 1 plugin.
+Event System loaded 94 events from file: vpk:/home/steam/cs2/game/core/pak01.vpk:resource/core.gameevents.
+Event System loaded 50 events from file: vpk:/home/steam/cs2/game/csgo/pak01.vpk:resource/game.gameevents.
+Event System loaded 146 events from file: vpk:/home/steam/cs2/game/csgo/pak01.vpk:./resource/mod.gameevents.
+CEntitySystem::BuildEntityNetworking (parallel build of server) took 53.018 msecs for 204 out of 284 classes
+[STARTUP] {2.455} server module init ok
+Failed loading resource "animation/skeletons/egg/pristine_egg_view.vnmskel_c" (ERROR_FILEOPEN: File not found)
+CHostStateMgr::QueueNewRequest( Idle (console), 1 )
+Source2Init OK
+HostStateRequest::Start(HSR_IDLE):  loop(console) id(1) addons() desc(Idle (console))
+SwitchToLoop console requested:  id [1] addons []
+Host activate: Idle (console)
+Loading map "de_nuke"
+CHostStateMgr::QueueNewRequest( Loading (de_nuke), 2 )
+Unknown command 'sv_minupdaterate'!
+Unknown command 'sv_maxupdaterate'!
+Unknown command 'tv_snapshotrate'!
+Unknown command 'tv_snapshotrate1'!
+Unknown command 'sv_maxusrcmdprocessticks'!
+Unknown command 'sv_max_dropped_packets_to_process'!
+Unknown command 'sv_qmm_record_delay_safe_sec'!
+Unknown command 'sv_qmm_disconnect_grace_time'!
+Unknown command 'sv_damage_print_enable'!
+Unknown command 'sv_qmm_abort_match_missing_player'!
+Unknown command 'sv_occlude_players'!
+Unknown command 'sv_force_transmit_players'!
+Unknown command 'sv_holiday_mode'!
+Server logging enabled.
+Unknown command 'sv_competitive_official_5v5'!
+Unknown command 'sv_maxcmdrate'!
+Unknown command 'sv_mincmdrate'!
+L 08/04/2025 - 15:18:35: server_cvar: "tv_advertise_watchable" "***PROTECTED***"
+Unknown command 'tv_relaytextchat'!
+Writing cfg/banned_user.cfg.
+Writing cfg/banned_ip.cfg.
+HostStateRequest::Start(HSR_GAME):  loop(levelload) id(2) addons() desc(Loading (de_nuke))
+SwitchToLoop levelload requested:  id [2] addons []
+SV:  Level loading started for 'de_nuke'
+CL:  CLoopModeLevelLoad::MaybeSwitchToGameLoop switching to "game" loopmode with addons ()
+SwitchToLoop game requested:  id [2] addons []
+SteamGameServer_Init()
+Setting breakpad minidump AppID = 730
+SteamInternal_SetMinidumpSteamID:  Caching Steam ID:  76561197960265728 [API loaded yes]
+SteamInternal_SetMinidumpSteamID:  Setting Steam ID:  76561197960265728
+Looking up breakpad interfaces from steamclient
+Calling BreakpadMiniDumpSystemInit
+SteamInternal_SetMinidumpSteamID:  Caching Steam ID:  76561197960265728 [API loaded yes]
+SteamInternal_SetMinidumpSteamID:  Setting Steam ID:  76561197960265728
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+Setting breakpad minidump AppID = 2347773
+Steam Universe valid after having been requested when invalid.  Universe is now 1
+ResetBreakpadAppId: Universe is 1 (k_EUniversePublic)
+ResetBreakpadAppId: Setting dedicated server app id: 2347773
+SteamGameServer_Init() OK, logging on to Steam
+****************************************************
+*                                                  *
+*  No Steam account token was specified.           *
+*  Logging into anonymous game server account.     *
+*  Connections will be restricted to LAN only.     *
+*                                                  *
+*  To create a game server account go to           *
+*  http://steamcommunity.com/dev/managegameservers *
+*                                                  *
+****************************************************
+CNetworkSystem::InitGameServer: SteamGameServerNetworking() OK
+Initialized low level socket/threading support.
+Set SteamNetworkingSockets P2P_STUN_ServerList to '' as per SteamNetworkingSocketsSerialized
+CNetworkGameServerBase::SetServerState (ss_dead -> ss_waitingforgamesessionmanifest)
+SV:  maxplayers set to 64
+Server logging data to file logs/2025_08_04_151835.log
+L 08/04/2025 - 15:18:35: Log file started (file "logs/2025_08_04_151835.log") (game "csgo") (version "10499")
+L 08/04/2025 - 15:18:35: Loading map "de_nuke"
+L 08/04/2025 - 15:18:35: server cvars start
+L 08/04/2025 - 15:18:35: "tv_enable_dynamic" = "false"
+L 08/04/2025 - 15:18:35: "tv_enable" = "true"
+L 08/04/2025 - 15:18:35: "tv_enable1" = "true"
+L 08/04/2025 - 15:18:35: "sv_cheats" = "false"
+L 08/04/2025 - 15:18:35: "sv_debug_overlays_broadcast" = "false"
+L 08/04/2025 - 15:18:35: "sv_voiceenable" = "true"
+L 08/04/2025 - 15:18:35: "sv_password" = ""
+L 08/04/2025 - 15:18:35: "sv_tags" = ""
+L 08/04/2025 - 15:18:35: "sv_steamgroup" = ""
+L 08/04/2025 - 15:18:35: "tv_password" = ""
+L 08/04/2025 - 15:18:35: "tv_password1" = ""
+L 08/04/2025 - 15:18:35: "tv_advertise_watchable" = "true"
+L 08/04/2025 - 15:18:35: "tv_relaypassword" = ""
+L 08/04/2025 - 15:18:35: "sv_alltalk" = "false"
+L 08/04/2025 - 15:18:35: "sv_airaccelerate" = "12.000000"
+L 08/04/2025 - 15:18:35: "sv_wateraccelerate" = "10.000000"
+L 08/04/2025 - 15:18:35: "sv_waterfriction" = "1.000000"
+L 08/04/2025 - 15:18:35: "sv_footsteps" = "1.000000"
+L 08/04/2025 - 15:18:35: "sv_rollspeed" = "200.000000"
+L 08/04/2025 - 15:18:35: "sv_rollangle" = "0.000000"
+L 08/04/2025 - 15:18:35: "sv_friction" = "5.200000"
+L 08/04/2025 - 15:18:35: "sv_bounce" = "0.000000"
+L 08/04/2025 - 15:18:35: "sv_stepsize" = "18.000000"
+L 08/04/2025 - 15:18:35: "sv_mover_pogofrequency" = "10.000000"
+L 08/04/2025 - 15:18:35: "sv_mover_pogodampingratio" = "1.000000"
+L 08/04/2025 - 15:18:35: "sv_mover_maxslope" = "0.700000"
+L 08/04/2025 - 15:18:35: "r_JeepViewDampenFreq" = "7.000000"
+L 08/04/2025 - 15:18:35: "r_JeepViewDampenDamp" = "1.000000"
+L 08/04/2025 - 15:18:35: "r_JeepViewZHeight" = "10.000000"
+L 08/04/2025 - 15:18:35: "r_AirboatViewDampenFreq" = "7.000000"
+L 08/04/2025 - 15:18:35: "r_AirboatViewDampenDamp" = "1.000000"
+L 08/04/2025 - 15:18:35: "r_AirboatViewZHeight" = "0.000000"
+L 08/04/2025 - 15:18:35: "sv_allchat" = "true"
+L 08/04/2025 - 15:18:35: "buddha" = "false"
+L 08/04/2025 - 15:18:35: "buddha_ignore_bots" = "false"
+L 08/04/2025 - 15:18:35: "buddha_reset_hp" = "1"
+L 08/04/2025 - 15:18:35: "mp_teamplay" = "false"
+L 08/04/2025 - 15:18:35: "mp_forcerespawn" = "true"
+L 08/04/2025 - 15:18:35: "decalfrequency" = "10.000000"
+L 08/04/2025 - 15:18:35: "mp_friendlyfire" = "false"
+L 08/04/2025 - 15:18:35: "sv_stopspeed" = "80.000000"
+L 08/04/2025 - 15:18:35: "sv_noclipaccelerate" = "5.000000"
+L 08/04/2025 - 15:18:35: "sv_noclipspeed" = "1200.000000"
+L 08/04/2025 - 15:18:35: "sv_noclipfriction" = "4.000000"
+L 08/04/2025 - 15:18:35: "sv_specaccelerate" = "5.000000"
+L 08/04/2025 - 15:18:35: "sv_specspeed" = "1200.000000"
+L 08/04/2025 - 15:18:35: "sv_specnoclip" = "true"
+L 08/04/2025 - 15:18:35: "sv_maxspeed" = "320.000000"
+L 08/04/2025 - 15:18:35: "sv_accelerate" = "5.500000"
+L 08/04/2025 - 15:18:35: "mp_fadetoblack" = "false"
+L 08/04/2025 - 15:18:35: "mp_weaponstay" = "false"
+L 08/04/2025 - 15:18:35: "sv_autobuyammo" = "false"
+L 08/04/2025 - 15:18:35: "mp_promoted_item_enabled" = "false"
+L 08/04/2025 - 15:18:35: "sv_accelerate_use_weapon_speed" = "true"
+L 08/04/2025 - 15:18:35: "sv_accelerate_debug_speed" = "false"
+L 08/04/2025 - 15:18:35: "cash_team_terrorist_win_bomb" = "3500"
+L 08/04/2025 - 15:18:35: "cash_team_elimination_hostage_map_t" = "1000"
+L 08/04/2025 - 15:18:35: "cash_team_elimination_hostage_map_ct" = "2000"
+L 08/04/2025 - 15:18:35: "cash_team_elimination_bomb_map" = "3250"
+L 08/04/2025 - 15:18:35: "cash_team_win_by_time_running_out_hostage" = "3250"
+L 08/04/2025 - 15:18:35: "cash_team_win_by_time_running_out_bomb" = "3250"
+L 08/04/2025 - 15:18:35: "cash_team_win_by_defusing_bomb" = "3250"
+L 08/04/2025 - 15:18:35: "cash_team_win_by_hostage_rescue" = "3500"
+L 08/04/2025 - 15:18:35: "cash_team_loser_bonus" = "1400"
+L 08/04/2025 - 15:18:35: "cash_team_loser_bonus_consecutive_rounds" = "500"
+L 08/04/2025 - 15:18:35: "cash_team_winner_bonus_consecutive_rounds" = "0"
+L 08/04/2025 - 15:18:35: "cash_team_rescued_hostage" = "0"
+L 08/04/2025 - 15:18:35: "cash_team_hostage_alive" = "0"
+L 08/04/2025 - 15:18:35: "cash_team_planted_bomb_but_defused" = "600"
+L 08/04/2025 - 15:18:35: "cash_team_hostage_interaction" = "500"
+L 08/04/2025 - 15:18:35: "cash_team_bonus_shorthanded" = "0"
+L 08/04/2025 - 15:18:35: "cash_player_killed_teammate" = "-300"
+L 08/04/2025 - 15:18:35: "cash_player_killed_enemy_factor" = "1.000000"
+L 08/04/2025 - 15:18:35: "cash_player_killed_enemy_default" = "300"
+L 08/04/2025 - 15:18:35: "cash_player_bomb_planted" = "300"
+L 08/04/2025 - 15:18:35: "cash_player_bomb_defused" = "300"
+L 08/04/2025 - 15:18:35: "cash_player_rescued_hostage" = "1000"
+L 08/04/2025 - 15:18:35: "cash_player_interact_with_hostage" = "150"
+L 08/04/2025 - 15:18:35: "cash_player_damage_hostage" = "-30"
+L 08/04/2025 - 15:18:35: "cash_player_killed_hostage" = "-1000"
+L 08/04/2025 - 15:18:35: "cash_player_respawn_amount" = "0"
+L 08/04/2025 - 15:18:35: "cash_player_get_killed" = "0"
+L 08/04/2025 - 15:18:35: "cash_team_per_dead_enemy" = "50"
+L 08/04/2025 - 15:18:35: "sv_competitive_minspec" = "true"
+L 08/04/2025 - 15:18:35: "mp_teammates_are_enemies" = "false"
+L 08/04/2025 - 15:18:35: "mp_buy_anywhere" = "0"
+L 08/04/2025 - 15:18:35: "mp_buy_during_immunity" = "0"
+L 08/04/2025 - 15:18:35: "sv_kick_ban_duration" = "15.000000"
+L 08/04/2025 - 15:18:35: "sv_deadtalk" = "false"
+L 08/04/2025 - 15:18:35: "sv_spec_hear" = "4"
+L 08/04/2025 - 15:18:35: "mp_c4timer" = "40"
+L 08/04/2025 - 15:18:35: "mp_roundtime" = "5.000000"
+L 08/04/2025 - 15:18:35: "mp_roundtime_hostage" = "0.000000"
+L 08/04/2025 - 15:18:35: "mp_roundtime_defuse" = "0.000000"
+L 08/04/2025 - 15:18:35: "mp_team_intro_time" = "6.500000"
+L 08/04/2025 - 15:18:35: "mp_freezetime" = "6"
+L 08/04/2025 - 15:18:35: "mp_limitteams" = "2"
+L 08/04/2025 - 15:18:35: "mp_timelimit" = "0.000000"
+L 08/04/2025 - 15:18:35: "mp_fraglimit" = "0"
+L 08/04/2025 - 15:18:35: "nextmode" = ""
+L 08/04/2025 - 15:18:35: "nextlevel" = ""
+L 08/04/2025 - 15:18:35: "sv_teamid_overhead_always_prohibit" = "false"
+L 08/04/2025 - 15:18:35: "sv_show_team_equipment_prohibit" = "false"
+L 08/04/2025 - 15:18:35: "sv_teamid_overhead" = "true"
+L 08/04/2025 - 15:18:35: "mp_autoteambalance" = "true"
+L 08/04/2025 - 15:18:35: "mp_maxrounds" = "0"
+L 08/04/2025 - 15:18:35: "mp_winlimit" = "0"
+L 08/04/2025 - 15:18:35: "mp_tournament" = "false"
+L 08/04/2025 - 15:18:35: "sv_gravity" = "800.000000"
+L 08/04/2025 - 15:18:35: "sv_vote_issue_kick_allowed" = "true"
+L 08/04/2025 - 15:18:35: "sv_vote_kick_ban_duration" = "15.000000"
+L 08/04/2025 - 15:18:35: "sv_vote_issue_loadbackup_allowed" = "true"
+L 08/04/2025 - 15:18:35: "sv_vote_issue_loadbackup_spec_only" = "false"
+L 08/04/2025 - 15:18:35: "sv_vote_issue_pause_match_spec_only" = "true"
+L 08/04/2025 - 15:18:35: "metamod_version" = "2.0.0-dev+1361"
+L 08/04/2025 - 15:18:35: server cvars end
+Created poll group for socket 'server'
+SDR RelayNetworkStatus:  avail=Attempting  config=Attempting  anyrelay=Not Attempted   (Attempt #1 to fetch config (only-if-cached) from https:/[15:18:35.292] CSSharp: CGameSystem::BuildGameSessionManifest
+[S_API FAIL] Tried to access Steam interface SteamUser023 before SteamAPI_Init succeeded.
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+/api.steampowered.com/ISteamApps/GetSDRConfig/v1?appid=730)
+AuthStatus (invalid):  Waiting  (Waiting for Steam login)
+Network socket 'server' opened on port 27215
+Initializing CSGO VScript Game System
+SV:  Executing server defaults
+SV:  Executing dedicated server config file
+[STARTUP] {3.495} created game rules
+GameTypes: could not find matching game mode value of "" in any game type.
+SV:  CGameRulesGameSystem::GameInit installed game rules
+LoadResponseSystem scripts/talker/response_rules.vrr - Start
+CResponseSystem:  scripts/talker/response_rules.vrr (7681 rules, 811 criteria, and 7681 responses)
+LoadResponseSystem scripts/talker/response_rules.vrr - Finish
+CPlayerVoiceListener::GameInit()
+Entry player was not found in surfaceproperties_footsteps.txt
+execing server_default.cfg
+execing server.cfg
+execing gamemode_competitive.cfg
+exec: couldn't exec '{*}cfg/gamemode_competitive_server.cfg', unable to read file
+L 08/04/2025 - 15:18:35: server_cvar: "cash_player_interact_with_hostage" "300"
+L 08/04/2025 - 15:18:35: server_cvar: "cash_team_elimination_hostage_map_t" "3000"
+L 08/04/2025 - 15:18:35: server_cvar: "cash_team_elimination_hostage_map_ct" "3000"
+L 08/04/2025 - 15:18:35: server_cvar: "cash_team_hostage_interaction" "600"
+L 08/04/2025 - 15:18:35: server_cvar: "cash_team_bonus_shorthanded" "1000"
+L 08/04/2025 - 15:18:35: server_cvar: "cash_team_rescued_hostage" "600"
+L 08/04/2025 - 15:18:35: server_cvar: "cash_team_win_by_defusing_bomb" "3500"
+L 08/04/2025 - 15:18:35: server_cvar: "cash_team_win_by_hostage_rescue" "2900"
+L 08/04/2025 - 15:18:35: server_cvar: "mp_freezetime" "15"
+L 08/04/2025 - 15:18:35: server_cvar: "mp_friendlyfire" "true"
+L 08/04/2025 - 15:18:35: server_cvar: "mp_maxrounds" "24"
+L 08/04/2025 - 15:18:35: server_cvar: "mp_roundtime" "1.920000"
+L 08/04/2025 - 15:18:35: server_cvar: "mp_roundtime_hostage" "1.920000"
+L 08/04/2025 - 15:18:35: server_cvar: "mp_roundtime_defuse" "1.920000"
+L 08/04/2025 - 15:18:35: server_cvar: "sv_deadtalk" "true"
+Unknown command 'mp_weapons_glow_on_ground'!
+Unknown command 'sv_gameinstructor_enable'!
+Model models/props/crates/csgo_drop_crate_gamma2.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_gamma.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_chroma3.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_26.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_22.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_wildfire.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_revolver.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_shadow.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_bloodhound.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_dangerzone.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_chroma2.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_32.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_31.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_30.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_chroma.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_vanguard.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_breakout.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_29.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_28.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_huntsman.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_phoenix.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_armsdeal3.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_winteroffensive.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_bravo.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_armsdeal2.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_armsdeal1.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_25.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_24.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_horizon.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_clutch.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_spectrum2.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_hydra.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_spectrum.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_23.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_27.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_glove.vmdl: sequence/animation name collision found "tools_preview"
+SV:  Spawn Server: de_nuke
+CSource2Server::ApplyGameSettings game settings payload received:
+  ::ExecGameTypeCfg {
+    map {
+      mapname de_nuke
+    }
+    launchoptions {
+      sv_setsteamaccount CF96FF115AF2C82C9374A034FF18E719
+      levelname de_nuke
+      mode dedicated
+      loadmap int( 1 = 0x1 )
+      changelevel int( 0 = 0x0 )
+      map de_nuke
+      mapgroup 
+      requires_attr 
+      requires_attr_value int( -1 = 0xFFFFFFFF )
+      requires_attr_reward 
+      reward_drop_list int( -1 = 0xFFFFFFFF )
+      numSlots int( 10 = 0xA )
+      c_game_type int( 0 = 0x0 )
+      c_game_mode int( 1 = 0x1 )
+      default_game_type int( 0 = 0x0 )
+      default_game_mode int( 0 = 0x0 )
+      ct_arms models/weapons/ct_arms_fbi.vmdl
+      t_arms models/weapons/t_arms_phoenix.vmdl
+      ct_models {
+         ctm_swat_variante
+         ctm_swat_variantf
+         ctm_swat_variantg
+         ctm_swat_varianth
+         ctm_swat_varianti
+      }
+      t_models {
+         tm_phoenix
+         tm_phoenix_variantA
+         tm_phoenix_variantB
+         tm_phoenix_variantC
+         tm_phoenix_variantD
+      }
+    }
+  }
+CNetworkGameServerBase::SetServerState (ss_waitingforgamesessionmanifest -> ss_loading)
+L 08/04/2025 - 15:18:38: Started:  ""
+SV:  Connection to Steam servers successful.
+SV:  ServerSteamID=[A:1:604146694:46607] (90272168692321286).
+[STARTUP] {6.548} logged on to Steam
+Got SDR network config.  Loaded revision 1753321443 OK
+SDR RelayNetworkStatus:  avail=Not Attempted  config=OK  anyrelay=Not Attempted   (No need for SDR client network access)
+Waited 5.2ms for SteamNetworkingSockets lock [Internal_SDR_LISTEN_PORT]
+Gameserver logged on to Steam, assigned identity steamid:90272168692321286
+AuthStatus (steamid:90272168692321286):  Attempting  (Requesting cert)
+Set SteamNetworkingSockets P2P_STUN_ServerList to '162.254.198.44:3478' as per SteamNetworkingSocketsSerialized
+SV:  VAC secure mode is activated.
+texturebase.cpp(3523):ResourceHandleToData( maps/de_nuke/lightmaps/direct_light_shadows.vtex ) failed! Falling back to error texture!
+texturebase.cpp(3523):ResourceHandleToData( maps/de_nuke/lightmaps/irradiance.vtex ) failed! Falling back to error texture!
+texturebase.cpp(3523):ResourceHandleToData( maps/de_nuke/lightmaps/directional_irradiance.vtex ) failed! Falling back to error texture!
+CWorldRendererMgr::ServiceWorldRequests long frame: 71.002063ms
+AuthStatus (steamid:90272168692321286):  OK  (OK)
+Certificate expires in 48h00m at 1754482718 (current time 1754309917), will renew in 46h00m
+GC Connection established for server version 2000587, instance idx 1
+[STARTUP] {6.878} activated session on GC
+Failed loading resource "maps/prefabs/misc/terrorist_team_intro_variant2/world_visibility.vvis_c" (ERROR_FILEOPEN: File not found)
+texturebase.cpp(3523):ResourceHandleToData( maps/prefabs/de_nuke/de_nuke_skybox02/lightmaps/direct_light_shadows.vtex ) failed! Falling back to error texture!
+texturebase.cpp(3523):ResourceHandleToData( maps/prefabs/de_nuke/de_nuke_skybox02/lightmaps/irradiance.vtex ) failed! Falling back to error texture!
+texturebase.cpp(3523):ResourceHandleToData( maps/prefabs/de_nuke/de_nuke_skybox02/lightmaps/directional_irradiance.vtex ) failed! Falling back to error texture!
+CNetworkGameServerBase::SetServerState (ss_loading -> ss_active)
+SV:  IGameSystem::LoopActivateAllSystems {
+HO:  IGameSystem::LoopActivateAllSystems {
+HO:  } IGameSystem::LoopActivateAllSystems done
+SV:  } IGameSystem::LoopActivateAllSystems done
+Created physics for de_nuke
+CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+SV:  64 player server started
+CSource2Server::GameServerSteamAPIActivated()
+CNetworkGameServerBase::SetServerState (ss_dead -> ss_waitingforgamesessionmanifest)
+HLTV:maxplayers set to 64
+Created poll group for socket 'hltv'
+Cannot create listen socket.  Failed to bind socket.  Error code 0x00000062.
+Cannot create listen socket.  Failed to bind socket.  Error code 0x00000062.
+Failed to open UDP network socket 'hltv'
+Starting SourceTV server listening on port 0, type non-relay
+GOTV[1] must be explicitly enabled (with -addhltv1) on this server. tv_enable1 0 to hide this message
+L 08/04/2025 - 15:18:38: "SourceTV<0><BOT><>" connected, address "(unknown)"
+ClientPutInServer create new player controller [SourceTV]
+L 08/04/2025 - 15:18:38: "SourceTV<0><BOT><>" entered the game
+[SourceTV] cl_interp_ratio='', LerpTime=0
+L 08/04/2025 - 15:18:38: "Baroud<1><BOT><>" connected, address "(unknown)"
+ClientPutInServer create new player controller [Baroud]
+L 08/04/2025 - 15:18:38: "Baroud<1><BOT><>" entered the game
+[Baroud] cl_interp_ratio='', LerpTime=0
+"Baroud<1><BOT><Unassigned>" ChangeTeam() CTMDBG , team 0, req team 2 willSwitch 0, 1.31 
+L 08/04/2025 - 15:18:38: "Baroud<1><BOT>" switched from team <Unassigned> to <TERRORIST>
+L 08/04/2025 - 15:18:38: World triggered "Game_Commencing"
+L 08/04/2025 - 15:18:38: "Baroud<1><BOT><TERRORIST>" picked up "knife"
+L 08/04/2025 - 15:18:38: "Baroud<1><BOT><TERRORIST>" picked up "glock"
+L 08/04/2025 - 15:18:38: "Specialist<2><BOT><>" connected, address "(unknown)"
+ClientPutInServer create new player controller [Specialist]
+L 08/04/2025 - 15:18:38: "Specialist<2><BOT><>" entered the game
+[Specialist] cl_interp_ratio='', LerpTime=0
+"Specialist<2><BOT><Unassigned>" ChangeTeam() CTMDBG , team 0, req team 3 willSwitch 0, 1.31 
+L 08/04/2025 - 15:18:38: "Specialist<2><BOT>" switched from team <Unassigned> to <CT>
+L 08/04/2025 - 15:18:38: "Specialist<2><BOT><CTИнициализация сервера
+Попытка получения конфига
+[15:18:39.231] CSSharp: Native a5901a5e was invoked on a non-main thread
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+>" picked up "knife"
+L 08/04/2025 - 15:18:38: "Specialist<2><BOT><CT>" picked up "hkp2000"
+Host activate: Loading (de_nuke)
+"SourceTV<0><BOT><Unassigned>" OnPreResetRound => CTMDBG, team 0  will switch 0 1.33 
+"Baroud<1><BOT><TERRORIST>" OnPreResetRound => CTMDBG, team 2  will switch 0 1.33 
+"Specialist<2><BOT><CT>" OnPreResetRound => CTMDBG, team 3  will switch 0 1.33 
+Using spawn points configuration 0xF69C53F9
+L 08/04/2025 - 15:18:38: Starting Freeze period
+L 08/04/2025 - 15:18:38: JSON_BEGIN{
+L 08/04/2025 - 15:18:38: "name": "round_stats",
+L 08/04/2025 - 15:18:38: "round_number" : "1",
+L 08/04/2025 - 15:18:38: "score_t" : "0",
+L 08/04/2025 - 15:18:38: "score_ct" : "0",
+L 08/04/2025 - 15:18:38: "map" : "de_nuke",
+L 08/04/2025 - 15:18:38: "server" : "Counter-Strike 2",
+L 08/04/2025 - 15:18:38: "fields" : "             accountid,   team,  money,  kills, deaths,assists,    dmg,    hsp,    kdr,    adr,    mvp,     ef,     ud,     3k,     4k,     5k,clutchk, firstk,pistolk,sniperk, blindk,  bombk,firedmg,uniquek,  dinks,chickenk"
+L 08/04/2025 - 15:18:38: "players" : {
+L 08/04/2025 - 15:18:38: "player_0" : "                   0,      0,  16000,      0,      0,      0,      0,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0"
+L 08/04/2025 - 15:18:38: "player_1" : "                   0,      2,  16000,      0,      0,      0,      0,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0"
+L 08/04/2025 - 15:18:38: "player_2" : "                   0,      3,  16000,      0,      0,      0,      0,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0"
+L 08/04/2025 - 15:18:38: }}JSON_END
+L 08/04/2025 - 15:18:38: "Baroud<1><BOT><TERRORIST>" picked up "knife"
+L 08/04/2025 - 15:18:38: "Baroud<1><BOT><TERRORIST>" picked up "glock"
+L 08/04/2025 - 15:18:38: "Specialist<2><BOT><CT>" picked up "knife"
+L 08/04/2025 - 15:18:38: "Specialist<2><BOT><CT>" picked up "hkp2000"
+L 08/04/2025 - 15:18:38: World triggered "Match_Start" on "de_nuke"
+L 08/04/2025 - 15:18:38: MatchStatus: Team "CT" is unset.
+L 08/04/2025 - 15:18:38: MatchStatus: Team "TERRORIST" is unset.
+L 08/04/2025 - 15:18:38: MatchStatus: Score: 0:0 on map "de_nuke" RoundsPlayed: -1
+SourceTV[0] broadcast active.
+1.328125 Long frame (WarmupPeriod): 78.32ms elapsed, 78.02ms sim time, 1 ticks, 85..85.
+1.406250 Long frame (WarmupPeriod): 16.57ms elapsed, 16.20ms sim time, 5 ticks, 86..90.
+1.437500 Long frame (WarmupPeriod): 26.60ms elapsed, 26.30ms sim time, 1 ticks, 92..92.
+1.734375 Long frame (WarmupPeriod): 19.09ms elapsed, 18.84ms sim time, 1 ticks, 111..111.
+1.890625 Long frame (WarmupPeriod): 23.73ms elapsed, 2.59ms sim time, 1 ticks, 121..121.
+2.015625 Long frame (WarmupPeriod): 36.50ms elapsed, 2.49ms sim time, 1 ticks, 129..129.
+CHostStateMgr::QueueNewRequest( Changelevel (am_grass2_d), 3 )
+SV:  CNetworkServerService::StartChangeLevel( (no landmark) )
+HostStateRequest::Start(HSR_GAME):  loop(levelload) id(3) addons(3489895135) desc(Changelevel (am_grass2_d))
+SwitchToLoop levelload requested:  id [3] addons [3489895135]
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+L 08/04/2025 - 15:18:39: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_LOOPDEACTIVATE (55)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+L 08/04/2025 - 15:18:39: Log file closed
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+ResetBreakpadAppId: Universe is 1 (k_EUniversePublic)
+ResetBreakpadAppId: Detected non external addon: 3489895135
+ResetBreakpadAppId: Setting dedicated server app id: 2347773
+Mounting addon '3489895135'
+No .vcds loaded or no scenes/scenes.vrman
+SV:  Level loading started for 'am_grass2_d'
+CL:  CLoopModeLevelLoad::MaybeSwitchToGameLoop switching to "game" loopmode with addons (3489895135)
+SwitchToLoop game requested:  id [3] addons [3489895135]
+CNetworkGameServerBase::SetServerState (ss_dead -> ss_waitingforgamesessionmanifest)
+SV:  maxplayers set to 64
+Server logging data to file logs/2025_08_04_151839.log
+L 08/04/2025 - 15:18:39: Log file started (file "logs/2025_08_04_151839.log") (game "csgo") (version "10499")
+L 08/04/2025 - 15:18:39: Loading map "am_grass2_d"
+L 08/04/2025 - 15:18:39: server cvars start
+L 08/04/2025 - 15:18:39: "tv_enable_dynamic" = "false"
+L 08/04/2025 - 15:18:39: "tv_enable" = "true"
+L 08/04/2025 - 15:18:39: "tv_enable1" = "true"
+L 08/04/2025 - 15:18:39: "sv_cheats" = "false"
+L 08/04/2025 - 15:18:39: "sv_debug_overlays_broadcast" = "false"
+L 08/04/2025 - 15:18:39: "sv_voiceenable" = "true"
+L 08/04/2025 - 15:18:39: "sv_password" = ""
+L 08/04/2025 - 15:18:39: "sv_tags" = ""
+L 08/04/2025 - 15:18:39: "sv_steamgroup" = ""
+L 08/04/2025 - 15:18:39: "tv_password" = ""
+L 08/04/2025 - 15:18:39: "tv_password1" = ""
+L 08/04/2025 - 15:18:39: "tv_advertise_watchable" = "true"
+L 08/04/2025 - 15:18:39: "tv_relaypassword" = ""
+L 08/04/2025 - 15:18:39: "sv_alltalk" = "false"
+L 08/04/2025 - 15:18:39: "sv_airaccelerate" = "12.000000"
+L 08/04/2025 - 15:18:39: "sv_wateraccelerate" = "10.000000"
+L 08/04/2025 - 15:18:39: "sv_waterfriction" = "1.000000"
+L 08/04/2025 - 15:18:39: "sv_footsteps" = "1.000000"
+L 08/04/2025 - 15:18:39: "sv_rollspeed" = "200.000000"
+L 08/04/2025 - 15:18:39: "sv_rollangle" = "0.000000"
+L 08/04/2025 - 15:18:39: "sv_friction" = "5.200000"
+L 08/04/2025 - 15:18:39: "sv_bounce" = "0.000000"
+L 08/04/2025 - 15:18:39: "sv_stepsize" = "18.000000"
+L 08/04/2025 - 15:18:39: "sv_mover_pogofrequency" = "10.000000"
+L 08/04/2025 - 15:18:39: "sv_mover_pogodampingratio" = "1.000000"
+L 08/04/2025 - 15:18:39: "sv_mover_maxslope" = "0.700000"
+L 08/04/2025 - 15:18:39: "r_JeepViewDampenFreq" = "7.000000"
+L 08/04/2025 - 15:18:39: "r_JeepViewDampenDamp" = "1.000000"
+L 08/04/2025 - 15:18:39: "r_JeepViewZHeight" = "10.000000"
+L 08/04/2025 - 15:18:39: "r_AirboatViewDampenFreq" = "7.000000"
+L 08/04/2025 - 15:18:39: "r_AirboatViewDampenDamp" = "1.000000"
+L 08/04/2025 - 15:18:39: "r_AirboatViewZHeight" = "0.000000"
+L 08/04/2025 - 15:18:39: "sv_allchat" = "true"
+L 08/04/2025 - 15:18:39: "buddha" = "false"
+L 08/04/2025 - 15:18:39: "buddha_ignore_bots" = "false"
+L 08/04/2025 - 15:18:39: "buddha_reset_hp" = "1"
+L 08/04/2025 - 15:18:39: "mp_teamplay" = "false"
+L 08/04/2025 - 15:18:39: "mp_forcerespawn" = "true"
+L 08/04/2025 - 15:18:39: "decalfrequency" = "10.000000"
+L 08/04/2025 - 15:18:39: "mp_friendlyfire" = "true"
+L 08/04/2025 - 15:18:39: "sv_stopspeed" = "80.000000"
+L 08/04/2025 - 15:18:39: "sv_noclipaccelerate" = "5.000000"
+L 08/04/2025 - 15:18:39: "sv_noclipspeed" = "1200.000000"
+L 08/04/2025 - 15:18:39: "sv_noclipfriction" = "4.000000"
+L 08/04/2025 - 15:18:39: "sv_specaccelerate" = "5.000000"
+L 08/04/2025 - 15:18:39: "sv_specspeed" = "1200.000000"
+L 08/04/2025 - 15:18:39: "sv_specnoclip" = "true"
+L 08/04/2025 - 15:18:39: "sv_maxspeed" = "320.000000"
+L 08/04/2025 - 15:18:39: "sv_accelerate" = "5.500000"
+L 08/04/2025 - 15:18:39: "mp_fadetoblack" = "false"
+L 08/04/2025 - 15:18:39: "mp_weaponstay" = "false"
+L 08/04/2025 - 15:18:39: "sv_autobuyammo" = "false"
+L 08/04/2025 - 15:18:39: "mp_promoted_item_enabled" = "false"
+L 08/04/2025 - 15:18:39: "sv_accelerate_use_weapon_speed" = "true"
+L 08/04/2025 - 15:18:39: "sv_accelerate_debug_speed" = "false"
+L 08/04/2025 - 15:18:39: "cash_team_terrorist_win_bomb" = "3500"
+L 08/04/2025 - 15:18:39: "cash_team_elimination_hostage_map_t" = "3000"
+L 08/04/2025 - 15:18:39: "cash_team_elimination_hostage_map_ct" = "3000"
+L 08/04/2025 - 15:18:39: "cash_team_elimination_bomb_map" = "3250"
+L 08/04/2025 - 15:18:39: "cash_team_win_by_time_running_out_hostage" = "3250"
+L 08/04/2025 - 15:18:39: "cash_team_win_by_time_running_out_bomb" = "3250"
+L 08/04/2025 - 15:18:39: "cash_team_win_by_defusing_bomb" = "3500"
+L 08/04/2025 - 15:18:39: "cash_team_win_by_hostage_rescue" = "2900"
+L 08/04/2025 - 15:18:39: "cash_team_loser_bonus" = "1400"
+L 08/04/2025 - 15:18:39: "cash_team_loser_bonus_consecutive_rounds" = "500"
+L 08/04/2025 - 15:18:39: "cash_team_winner_bonus_consecutive_rounds" = "0"
+L 08/04/2025 - 15:18:39: "cash_team_rescued_hostage" = "600"
+L 08/04/2025 - 15:18:39: "cash_team_hostage_alive" = "0"
+L 08/04/2025 - 15:18:39: "cash_team_planted_bomb_but_defused" = "600"
+L 08/04/2025 - 15:18:39: "cash_team_hostage_interaction" = "600"
+L 08/04/2025 - 15:18:39: "cash_team_bonus_shorthanded" = "1000"
+L 08/04/2025 - 15:18:39: "cash_player_killed_teammate" = "-300"
+L 08/04/2025 - 15:18:39: "cash_player_killed_enemy_factor" = "1.000000"
+L 08/04/2025 - 15:18:39: "cash_player_killed_enemy_default" = "300"
+L 08/04/2025 - 15:18:39: "cash_player_bomb_planted" = "300"
+L 08/04/2025 - 15:18:39: "cash_player_bomb_defused" = "300"
+L 08/04/2025 - 15:18:39: "cash_player_rescued_hostage" = "1000"
+L 08/04/2025 - 15:18:39: "cash_player_interact_with_hostage" = "300"
+L 08/04/2025 - 15:18:39: "cash_player_damage_hostage" = "-30"
+L 08/04/2025 - 15:18:39: "cash_player_killed_hostage" = "-1000"
+L 08/04/2025 - 15:18:39: "cash_player_respawn_amount" = "0"
+L 08/04/2025 - 15:18:39: "cash_player_get_killed" = "0"
+L 08/04/2025 - 15:18:39: "cash_team_per_dead_enemy" = "50"
+L 08/04/2025 - 15:18:39: "sv_competitive_minspec" = "true"
+L 08/04/2025 - 15:18:39: "mp_teammates_are_enemies" = "false"
+L 08/04/2025 - 15:18:39: "mp_buy_anywhere" = "0"
+L 08/04/2025 - 15:18:39: "mp_buy_during_immunity" = "0"
+L 08/04/2025 - 15:18:39: "sv_kick_ban_duration" = "15.000000"
+L 08/04/2025 - 15:18:39: "sv_deadtalk" = "true"
+L 08/04/2025 - 15:18:39: "sv_spec_hear" = "4"
+L 08/04/2025 - 15:18:39: "mp_c4timer" = "40"
+L 08/04/2025 - 15:18:39: "mp_roundtime" = "1.920000"
+L 08/04/2025 - 15:18:39: "mp_roundtime_hostage" = "1.920000"
+L 08/04/2025 - 15:18:39: "mp_roundtime_defuse" = "1.920000"
+L 08/04/2025 - 15:18:39: "mp_team_intro_time" = "6.500000"
+L 08/04/2025 - 15:18:39: "mp_freezetime" = "15"
+L 08/04/2025 - 15:18:39: "mp_limitteams" = "2"
+L 08/04/2025 - 15:18:39: "mp_timelimit" = "0.000000"
+L 08/04/2025 - 15:18:39: "mp_fraglimit" = "0"
+L 08/04/2025 - 15:18:39: "nextmode" = ""
+L 08/04/2025 - 15:18:39: "nextlevel" = ""
+L 08/04/2025 - 15:18:39: "sv_teamid_overhead_always_prohibit" = "false"
+L 08/04/2025 - 15:18:39: "sv_show_team_equipment_prohibit" = "false"
+L 08/04/2025 - 15:18:39: "sv_teamid_overhead" = "true"
+L 08/04/2025 - 15:18:39: "mp_autoteambalance" = "true"
+L 08/04/2025 - 15:18:39: "mp_maxrounds" = "24"
+L 08/04/2025 - 15:18:39: "mp_winlimit" = "0"
+L 08/04/2025 - 15:18:39: "mp_tournament" = "false"
+L 08/04/2025 - 15:18:39: "sv_gravity" = "800.000000"
+L 08/04/2025 - 15:18:39: "sv_vote_issue_kick_allowed" = "true"
+L 08/04/2025 - 15:18:39: "sv_vote_kick_ban_duration" = "15.000000"
+L 08/04/2025 - 15:18:39: "sv_vote_issue_loadbackup_allowed" = "true"
+L 08/04/2025 - 15:18:39: "sv_vote_issue_loadbackup_spec_only" = "false"
+L 08/04/2025 - 15:18:39: "sv_vote_issue_pause_match_spec_only" = "true"
+L 08/04/2025 - 15:18:39: "metamod_version" = "2.0.0-dev+1361"
+L 08/04/2025 - 15:18:39: server cvars end
+Network socket 'server' opened on port 27215
+Initializing CSGO VScript Game System
+L 08/04/2025 - 15:18:39: server_cvar: "mp_friendl[15:18:39.846] CSSharp: CGameSystem::BuildGameSessionManifest
+yfire" "false"
+L 08/04/2025 - 15:18:39: server_cvar: "cash_team_elimination_hostage_map_t" "1000"
+L 08/04/2025 - 15:18:39: server_cvar: "cash_team_elimination_hostage_map_ct" "2000"
+L 08/04/2025 - 15:18:39: server_cvar: "cash_team_win_by_defusing_bomb" "3250"
+L 08/04/2025 - 15:18:39: server_cvar: "cash_team_win_by_hostage_rescue" "3500"
+L 08/04/2025 - 15:18:39: server_cvar: "cash_team_rescued_hostage" "0"
+L 08/04/2025 - 15:18:39: server_cvar: "cash_team_hostage_interaction" "500"
+L 08/04/2025 - 15:18:39: server_cvar: "cash_team_bonus_shorthanded" "0"
+L 08/04/2025 - 15:18:39: server_cvar: "cash_player_interact_with_hostage" "150"
+L 08/04/2025 - 15:18:39: server_cvar: "sv_deadtalk" "false"
+L 08/04/2025 - 15:18:39: server_cvar: "mp_roundtime" "5.000000"
+L 08/04/2025 - 15:18:39: server_cvar: "mp_roundtime_hostage" "0.000000"
+L 08/04/2025 - 15:18:39: server_cvar: "mp_roundtime_defuse" "0.000000"
+L 08/04/2025 - 15:18:39: server_cvar: "mp_freezetime" "6"
+L 08/04/2025 - 15:18:39: server_cvar: "mp_maxrounds" "0"
+SV:  Executing server defaults
+SV:  Executing dedicated server config file
+GameTypes: could not find matching game mode value of "" in any game type.
+SV:  CGameRulesGameSystem::GameInit installed game rules
+CPlayerVoiceListener::GameInit()
+execing server_default.cfg
+execing server.cfg
+execing gamemode_competitive.cfg
+exec: couldn't exec '{*}cfg/gamemode_competitive_server.cfg', unable to read file
+exec: couldn't exec '{*}cfg/maps/am_grass2_d.cfg', unable to read file
+L 08/04/2025 - 15:18:39: server_cvar: "cash_player_interact_with_hostage" "300"
+L 08/04/2025 - 15:18:39: server_cvar: "cash_team_elimination_hostage_map_t" "3000"
+L 08/04/2025 - 15:18:39: server_cvar: "cash_team_elimination_hostage_map_ct" "3000"
+L 08/04/2025 - 15:18:39: server_cvar: "cash_team_hostage_interaction" "600"
+L 08/04/2025 - 15:18:39: server_cvar: "cash_team_bonus_shorthanded" "1000"
+L 08/04/2025 - 15:18:39: server_cvar: "cash_team_rescued_hostage" "600"
+L 08/04/2025 - 15:18:39: server_cvar: "cash_team_win_by_defusing_bomb" "3500"
+L 08/04/2025 - 15:18:39: server_cvar: "cash_team_win_by_hostage_rescue" "2900"
+L 08/04/2025 - 15:18:39: server_cvar: "mp_freezetime" "15"
+L 08/04/2025 - 15:18:39: server_cvar: "mp_friendlyfire" "true"
+L 08/04/2025 - 15:18:39: server_cvar: "mp_maxrounds" "24"
+L 08/04/2025 - 15:18:39: server_cvar: "mp_roundtime" "1.920000"
+L 08/04/2025 - 15:18:39: server_cvar: "mp_roundtime_hostage" "1.920000"
+L 08/04/2025 - 15:18:39: server_cvar: "mp_roundtime_defuse" "1.920000"
+L 08/04/2025 - 15:18:39: server_cvar: "sv_deadtalk" "true"
+Unknown command 'mp_weapons_glow_on_ground'!
+Unknown command 'sv_gameinstructor_enable'!
+Model models/props/crates/csgo_drop_crate_community_29.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_28.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_27.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_26.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_clutch.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_spectrum2.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_hydra.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_spectrum.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_glove.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_gamma2.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_gamma.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_chroma3.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_wildfire.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_revolver.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_shadow.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_bloodhound.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_chroma2.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_armsdeal3.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_winteroffensive.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_bravo.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_armsdeal2.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_armsdeal1.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_chroma.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_vanguard.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_breakout.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_huntsman.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_phoenix.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_horizon.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_25.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_24.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_23.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_22.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_dangerzone.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_32.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_31.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_30.vmdl: sequence/animation name collision found "tools_preview"
+SV:  Spawn Server: am_grass2_d
+CSource2Server::ApplyGameSettings game settings payload received:
+  ::ExecGameTypeCfg {
+    map {
+      mapname am_grass2_d
+    }
+    launchoptions {
+      customgamemode 3489895135
+      levelname am_grass2_d
+      mode dedicated
+      loadmap int( 1 = 0x1 )
+      changelevel int( 1 = 0x1 )
+      map am_grass2_d
+      mapgroup 
+      requires_attr 
+      requires_attr_value int( -1 = 0xFFFFFFFF )
+      requires_attr_reward 
+      reward_drop_list int( -1 = 0xFFFFFFFF )
+      numSlots int( 10 = 0xA )
+      c_game_type int( 0 = 0x0 )
+      c_game_mode int( 1 = 0x1 )
+      default_game_type int( -1 = 0xFFFFFFFF )
+      default_game_mode int( -1 = 0xFFFFFFFF )
+      ct_arms 
+      t_arms 
+    }
+  }
+CNetworkGameServerBase::SetServerState (ss_waitingforgamesessionmanifest -> ss_loading)
+L 08/04/2025 - 15:18:41: Started:  ""
+Failed to mount world vpk file maps/am_grass2_d.vpk, file could not be found.
+Disconnected from server: NETWORK_DISCONNECT_CLIENT_NO_MAP (am_grass2_d)
+SV:  Server shutting down: NETWORK_DISCONNECT_CLIENT_NO_MAP (64)
+CNetworkGameServerBase::SetServerState (ss_loading -> ss_dead)
+L 08/04/2025 - 15:18:41: Log file closed
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CHostStateMgr::QueueNewRequest( Idle (console), 4 )
+SV:  IGameSystem::LoopActivateAllSystems {
+HO:  IGameSystem::LoopActivateAllSystems {
+HO:  } IGameSystem::LoopActivateAllSystems done
+SV:  } IGameSystem::LoopActivateAllSystems done
+Host activate: Changelevel (am_grass2_d)
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+HostStateRequest::Start(HSR_IDLE):  loop(console) id(4) addons() desc(Idle (console))
+SwitchToLoop console requested:  id [4] addons []
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 08/04/2025 - 15:20:38: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Unmounting addon '3489895135'
+Addon unloaded, unloading sound resources.
+ResetBreakpadAppId: Universe is 1 (k_EUniversePublic)
+ResetBreakpadAppId: Setting dedicated server app id: 2347773
+No .vcds loaded or no scenes/scenes.vrman
+Host activate: Idle (console)

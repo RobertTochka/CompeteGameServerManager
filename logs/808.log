@@ -1,0 +1,70 @@
+19:20:02 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+19:20:10 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из @event: 0
+19:20:10 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из UserId: 0
+19:20:10 [WARN] (plugin:Managin plugin) Не удалось получить SteamID при дисконнекте
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+256.390625 Long frame (FreezePeriod): 45.38ms elapsed, 38.05ms sim time, 5 ticks, 16405..16409.
+256.437500 Long frame (FreezePeriod): 28.38ms elapsed, 27.84ms sim time, 3 ticks, 16410..16412.
+256.453125 Long frame (FreezePeriod): 27.47ms elapsed, 7.62ms sim time, 1 ticks, 16413..16413.
+Steam Net connection #320675212 UDP steamid:76561198874435663@95.32.240.104:50267 'ИС' problem detected locally, reason 5003: Connection dropped
+Netchan 'ИС' closed unexpectedly: Connection dropped
+CloseSteamNetConnection handle #320675212 (userdata 1)
+Disassociating NetChan ИС @ 95.32.240.104:50267 (95.32.240.104:50267) from Steam Net Connection handle #320675212 (userdata 1)
+SteamNetworkingSockets lock held for 7.8ms.  (Performance warning.)  CloseConnection,SendUDPacket
+This is usually a symptom of a general performance problem such as thread starvation.
+Removing Steam Net Connection for 95.32.240.104:50267, handle #320675212
+Disconnect client 'ИС' from server: NETWORK_DISCONNECT_TIMEDOUT
+L 10/12/2025 - 19:20:01: "ИС<4><[U:1:914169935]><TERRORIST>" disconnected (reason "NETWORK_DISCONNECT_TIMEDOUT")
+L 10/12/2025 - 19:20:01: "ИС<4><[U:1:914169935]><TERRORIST>" triggered "Dropped_The_Bomb"
+L 10/12/2025 - 19:20:01: "ИС<4><[U:1:914169935]><TERRORIST>" [-520 -2224 -163] committed suicide with "world"
+Client 4 'ИС' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+SV:  Dropped client 'ИС' from server(29): NETWORK_DISCONNECT_TIMEDOUT
+L 10/12/2025 - 19:20:01: "ИС<4><STEAM_ID_PENDING><TERRORIST>" left buyzone with [ ]
+256.484375 Long frame (FreezePeriod): 106.49ms elapsed, 106.05ms sim time, 2 ticks, 16414..16415.
+256.578125 Long frame (FreezePeriod): 85.19ms elapsed, 84.41ms sim time, 6 ticks, 16416..16421.
+256.671875 Long frame (FreezePeriod): 35.19ms elapsed, 34.27ms sim time, 6 ticks, 16422..16427.
+256.750000 Long frame (FreezePeriod): 18.17ms elapsed, 17.73ms sim time, 1 ticks, 16432..16432.
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 10 )
+HostStateRequest::Start(HSR_QUIT)
+256.812500 Long frame (FreezePeriod): 18.70ms elapsed, 18.34ms sim time, 1 ticks, 16436..16436.
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "808_de_ancient.dem":
+	Recording time 239.0,
+	Size 8153913 (533 per tick).
+	Animation data size 656669 (42 per tick).
+L 10/12/2025 - 19:20:10: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+SteamNetworkingSockets lock held for 7.7ms.  (Performance warning.)  CloseListenSocket,RemoveFromPollGroup,DestroyTransport,IRawUDPSocket::Close
+This is usually a symptom of a general performance problem such as thread starvation.
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 10/12/2025 - 19:20:10: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGa[19:20:11.374] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

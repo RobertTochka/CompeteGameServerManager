@@ -1,0 +1,256 @@
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libengine2.so, got 0x55c3f3348510
+Using breakpad crash handler
+Setting breakpad minidump AppID = 2347773
+Forcing breakpad minidump interfaces to load
+Looking up breakpad interfaces from steamclient
+Calling BreakpadMiniDumpSystemInit
+
+Console initialized.
+Steam AppId(730), BreakpadId(2347771)
+InitSteamLogin_Internal: Initializing breakpad.
+Steam Universe is invalid, possibly asking before Steam was successfully initialized.
+ResetBreakpadAppId: Universe is 0 (k_EUniverseInvalid)
+ResetBreakpadAppId: Setting dedicated server app id: 2347773
+Loaded libSDL3.so.0, got 0x55c3f3459500
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libtier0.so, got 0x55c3f33274b0
+Visibility enabled.
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libfilesystem_stdio.so, got 0x55c3f34599c0
+USRLOCAL path not found!
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/liblocalize.so, got 0x55c3f346bee0
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/librendersystemempty.so, got 0x55c3f347dfe0
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libresourcesystem.so, got 0x55c3f3490500
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libschemasystem.so, got 0x55c3f34a2600
+Trying to set dxlevel (111) which is higher than the card can support (110)!
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libmaterialsystem2.so, got 0x55c3f34bef60
+---------------
+Path ID:             File Path:
+ADDONS               "/home/steam/cs2/game/csgo_addons/" 
+CONTENT              "/home/steam/cs2/content/csgo/addons/metamod/" 
+CONTENT              "/home/steam/cs2/content/csgo/" 
+CONTENT              "/home/steam/cs2/content/csgo_imported/" 
+CONTENT              "/home/steam/cs2/content/csgo_core/" 
+CONTENT              "/home/steam/cs2/content/core/" 
+CONTENTADDONS        "/home/steam/cs2/content/csgo_addons/" 
+CONTENTROOT          "/home/steam/cs2/content/" 
+DEFAULT_WRITE_PATH   "/home/steam/cs2/game/csgo/addons/metamod/" 
+EXECUTABLE_PATH      "/home/steam/cs2/game/bin/linuxsteamrt64/" 
+GAME                 "/home/steam/cs2/game/csgo/pak01.vpk" (vpk) /home/steam/cs2/game/csgo/pak01.vpk
+GAME                 "/home/steam/cs2/game/csgo_imported/pak01.vpk" (vpk) /home/steam/cs2/game/csgo_imported/pak01.vpk
+GAME                 "/home/steam/cs2/game/csgo_core/pak01.vpk" (vpk) /home/steam/cs2/game/csgo_core/pak01.vpk
+GAME                 "/home/steam/cs2/game/core/pak01.vpk" (vpk) /home/steam/cs2/game/core/pak01.vpk
+GAME                 "/home/steam/cs2/game/csgo/shaders_vulkan.vpk" (vpk) /home/steam/cs2/game/csgo/shaders_vulkan.vpk
+GAME                 "/home/steam/cs2/game/csgo_core/shaders_vulkan.vpk" (vpk) /home/steam/cs2/game/csgo_core/shaders_vulkan.vpk
+GAME                 "/home/steam/cs2/game/core/shaders_vulkan.vpk" (vpk) /home/steam/cs2/game/core/shaders_vulkan.vpk
+GAME                 "/home/steam/cs2/game/csgo/addons/metamod/" 
+GAME                 "/home/steam/cs2/game/csgo/" 
+GAME                 "/home/steam/cs2/game/csgo_imported/" 
+GAME                 "/home/steam/cs2/game/csgo_core/" 
+GAME                 "/home/steam/cs2/game/core/" 
+GAMEBIN              "/home/steam/cs2/game/csgo/addons/metamod/bin/linuxsteamrt64/" 
+GAMEBIN              "/home/steam/cs2/game/csgo/addons/metamod/bin/" 
+GAMEBIN              "/home/steam/cs2/game/csgo/bin/linuxsteamrt64/" 
+GAMEBIN              "/home/steam/cs2/game/csgo/bin/" 
+GAMEBIN              "/home/steam/cs2/game/csgo_imported/bin/linuxsteamrt64/" 
+GAMEBIN              "/home/steam/cs2/game/csgo_imported/bin/" 
+GAMEBIN              "/home/steam/cs2/game/csgo_core/bin/linuxsteamrt64/" 
+GAMEBIN              "/home/steam/cs2/game/csgo_core/bin/" 
+GAMEBIN              "/home/steam/cs2/game/core/bin/linuxsteamrt64/" 
+GAMEBIN              "/home/steam/cs2/game/core/bin/" 
+GAMEROOT             "/home/steam/cs2/game/" 
+MOD                  "/home/steam/cs2/game/csgo/pak01.vpk" (vpk) /home/steam/cs2/game/csgo/pak01.vpk
+MOD                  "/home/steam/cs2/game/csgo_imported/pak01.vpk" (vpk) /home/steam/cs2/game/csgo_imported/pak01.vpk
+MOD                  "/home/steam/cs2/game/csgo_core/pak01.vpk" (vpk) /home/steam/cs2/game/csgo_core/pak01.vpk
+MOD                  "/home/steam/cs2/game/csgo/" 
+MOD                  "/home/steam/cs2/game/csgo_imported/" 
+MOD                  "/home/steam/cs2/game/csgo_core/" 
+OFFICIAL_ADDONS      "/home/steam/cs2/game/csgo_community_addons/" 
+PLATFORM             "/home/steam/cs2/game/core/pak01.vpk" (vpk) /home/steam/cs2/game/core/pak01.vpk
+PLATFORM             "/home/steam/cs2/game/core/" 
+SHADER_SOURCE        "/home/steam/cs2/src/shaders/csgo/addons/metamod/" 
+SHADER_SOURCE        "/home/steam/cs2/src/shaders/csgo/" 
+SHADER_SOURCE        "/home/steam/cs2/src/shaders/csgo_imported/" 
+SHADER_SOURCE        "/home/steam/cs2/src/shaders/csgo_core/" 
+SHADER_SOURCE        "/home/steam/cs2/src/shaders/core/" 
+SHADER_SOURCE        "/home/steam/cs2/src/shaders/csgo_community_addons/" 
+SHADER_SOURCE_MOD    "/home/steam/cs2/src/shaders/csgo/addons/metamod/" 
+SHADER_SOURCE_ROOT   "/home/steam/cs2/src/shaders/" 
+command line arguments:
+-dedicated +hostport 27015 +map de_nuke sv_setsteamaccount CF96FF115AF2C82C9374A034FF18E719 +host_workshop_collection 3515634736 -authkey AB4812231FDF1B99CDDE317137E0794D
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libmeshsystem.so, got 0x55c3f34d18a0
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libworldrenderer.so, got 0x55c3f34e39a0
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libpulse_system.so, got 0x55c3f34f62e0
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libvscript.so, got 0x55c3f350a4a0
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libnetworksystem.so, got 0x55c3f351c5a0
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libanimationsystem.so, got 0x55c3f3530bc0
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libvphysics2.so, got 0x55c3f3546ec0
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libsoundsystem.so, got 0x55c3f3559c20
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libscenesystem.so, got 0x55c3f3570340
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libv8system.so, got 0x55c3f3586220
+Network System Initialized
+MOD desires lightbiner GPU but is unsupported by HW (SupportsCompute=0 CubeMapArrays=0)
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libserver_valve.so, got (nil)
+ failed to dlopen /home/steam/cs2/game/bin/linuxsteamrt64/libserver_valve.so error=/home/steam/cs2/game/bin/linuxsteamrt64/libserver_valve.so: cannot open shared object file: No such file or directory
+Loaded libserver_valve.so, got (nil)
+ failed to dlopen "/home/steam/cs2/game/bin/linuxsteamrt64/libserver_valve.so" error=/home/steam/cs2/game/bin/linuxsteamrt64/libserver_valve.so: cannot open shared object file: No such file or directory
+ failed to dlopen "libserver_valve.so" error=libserver_valve.so: cannot open shared object file: No such file or directory
+ failed to dlopen libserver_valve.so error=libserver_valve.so: cannot open shared object file: No such file or directory
+Loaded /home/steam/cs2/game/csgo/addons/metamod/bin/linuxsteamrt64/libserver.so, got 0x55c3f35a8060
+Physics Console Communications is not initialized
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libengine2.so, got 0x55c3f3348510
+Loaded /home/steam/cs2/game/csgo/bin/linuxsteamrt64/libhost.so, got 0x55c3f35d9120
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libscenefilecache.so, got 0x55c3f35ec6c0
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libparticles.so, got 0x55c3f35fe7c0
+Loaded /home/steam/cs2/game/csgo/bin/linuxsteamrt64/libmatchmaking.so, got 0x55c3f3611940
+[19:41:03.331] CSSharp: CoreConfig loaded.
+[19:41:03.331] CSSharp: AutoUpdate enabled, checking for gamedata updates from http://gamedata.cssharp.dev
+[19:41:03.331] CSSharp: Initializing
+[19:41:03.993] CSSharp: Gamedata is up to date, ETag: "c3789cba6d1df8cdb957a908e482ad12"
+[19:41:04.028] CSSharp: Copying bytes from disk for /home/steam/cs2/game/bin/linuxsteamrt64/libengine2.so
+[19:41:04.194] CSSharp: Copying bytes from disk for /home/steam/cs2/game/bin/linuxsteamrt64/../../csgo/bin/linuxsteamrt64//libserver.so
+[19:41:04.233] CSSharp: Globals loaded.
+[19:41:04.255] CSSharp: Loading .NET runtime...
+[19:41:04.255] CSSharp: Loading hostfxr from /home/steam/cs2/game/csgo/addons/counterstrikesharp/dotnet/host/fxr/8.0.3/libhostfxr.so
+[19:41:04.256] CSSharp: .NET Runtime Initialised.
+[19:41:04.256] CSSharp: Loading CSS API, Runtime Config: /home/steam/cs2/game/csgo/addons/counterstrikesharp/api/CounterStrikeSharp.API.runtimeconfig.json
+No .vcds loaded or no scenes/scenes.vrman
+GameTypes: missing mapgroupsSP entry for game type/mode (custom/custom).
+GameTypes: missing mapgroupsSP entry for game type/mode (cooperative/cooperative).
+GameTypes: missing mapgroupsSP entry for game type/mode (cooperative/coopmission).
+19:41:04 [INFO] (cssharp:Core) CounterStrikeSharp is starting up...
+19:41:04 [INFO] (cssharp:CoreConfig) Successfully loaded core configuration
+19:41:04 [INFO] (cssharp:GameDataProvider) Successfully loaded 42 game data entries from /home/steam/cs2/game/csgo/addons/counterstrikesharp/gamedata/gamedata.json
+19:41:04 [INFO] (cssharp:Core) Loading Admins from /home/steam/cs2/game/csgo/addons/counterstrikesharp/configs/admins.json
+19:41:04 [WARN] (cssharp:AdminManager) Admin data file not found. Skipping admin data load.
+19:41:04 [INFO] (cssharp:Core) Loading Admin Groups from /home/steam/cs2/game/csgo/addons/counterstrikesharp/configs/admin_groups.json
+Admin groups file not found. Skipping admin groups load.
+19:41:04 [INFO] (cssharp:Core) Loading Admin Command Overrides from /home/steam/cs2/game/csgo/addons/counterstrikesharp/configs/admin_overrides.json
+Admin command overrides file not found. Skipping admin command overrides load.
+[19:41:04.719] CSSharp: CounterStrikeSharp.API Loaded Successfully.
+[19:41:04.721] CSSharp: Initialized GameSystem.
+[19:41:04.721] CSSharp: Hooks added.
+dlopen failed trying to load:
+steamclient.so
+with error:
+steamclient.so: cannot open shared object file: No such file or directory
+[S_API] SteamAPI_Init(): Loaded '/root/.steam/sdk64/steamclient.so' OK.  (First tried local 'steamclient.so')
+[META] Loaded 1 plugin.
+Event System loaded 93 events from file: vpk:/home/steam/cs2/game/core/pak01.vpk:resource/core.gameevents.
+Event System loaded 50 events from file: vpk:/home/steam/cs2/game/csgo/pak01.vpk:resource/game.gameevents.
+Event System loaded 147 events from file: vpk:/home/steam/cs2/game/csgo/pak01.vpk:./resource/mod.gameevents.
+CEntitySystem::BuildEntityNetworking (parallel build of server) took 49.590 msecs for 205 out of 286 classes
+[STARTUP] {3.005} server module init ok
+CHostStateMgr::QueueNewRequest( Idle (console), 1 )
+Source2Init OK
+HostStateRequest::Start(HSR_IDLE):  loop(console) id(1) addons() desc(Idle (console))
+SwitchToLoop console requested:  id [1] addons []
+Host activate: Idle (console)
+Loading map "de_nuke"
+CHostStateMgr::QueueNewRequest( Loading (de_nuke), 2 )
+HostStateRequest::Start(HSR_GAME):  loop(levelload) id(2) addons() desc(Loading (de_nuke))
+SwitchToLoop levelload requested:  id [2] addons []
+SV:  Level loading started for 'de_nuke'
+CL:  CLoopModeLevelLoad::MaybeSwitchToGameLoop switching to "game" loopmode with addons ()
+SwitchToLoop game requested:  id [2] addons []
+SteamGameServer_Init()
+Setting breakpad minidump AppID = 730
+SteamInternal_SetMinidumpSteamID:  Caching Steam ID:  76561197960265728 [API loaded yes]
+SteamInternal_SetMinidumpSteamID:  Setting Steam ID:  76561197960265728
+Looking up breakpad interfaces from steamclient
+Calling BreakpadMiniDumpSystemInit
+SteamInternal_SetMinidumpSteamID:  Caching Steam ID:  76561197960265728 [API loaded yes]
+SteamInternal_SetMinidumpSteamID:  Setting Steam ID:  76561197960265728
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+Setting breakpad minidump AppID = 2347773
+[19:41:05.853] CSSharp: CGameSystem::BuildGameSessionManifest
+[S_API FAIL] Tried to access Steam interface SteamUser023 before SteamAPI_Init succeeded.
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+Steam Universe valid after having been requested when invalid.  Universe is now 1
+ResetBreakpadAppId: Universe is 1 (k_EUniversePublic)
+ResetBreakpadAppId: Setting dedicated server app id: 2347773
+SteamGameServer_Init() OK, logging on to Steam
+****************************************************
+*                                                  *
+*  No Steam account token was specified.           *
+*  Logging into anonymous game server account.     *
+*  Connections will be restricted to LAN only.     *
+*                                                  *
+*  To create a game server account go to           *
+*  http://steamcommunity.com/dev/managegameservers *
+*                                                  *
+****************************************************
+CNetworkSystem::InitGameServer: SteamGameServerNetworking() OK
+Initialized low level socket/threading support.
+Set SteamNetworkingSockets P2P_STUN_ServerList to '' as per SteamNetworkingSocketsSerialized
+CNetworkGameServerBase::SetServerState (ss_dead -> ss_waitingforgamesessionmanifest)
+SV:  maxplayers set to 64
+Server is hibernating
+ResetGameConVarsToDefaults
+CSource2Server::ApplyGameSettings game settings payload received:
+  ::ExecGameTypeCfg {
+    map {
+      mapname de_nuke
+    }
+    launchoptions {
+      sv_setsteamaccount CF96FF115AF2C82C9374A034FF18E719
+      levelname de_nuke
+      mode dedicated
+      loadmap int( 1 = 0x1 )
+      changelevel int( 0 = 0x0 )
+      map de_nuke
+      mapgroup 
+      requires_attr 
+      requires_attr_value int( -1 = 0xFFFFFFFF )
+      requires_attr_reward 
+      reward_drop_list int( -1 = 0xFFFFFFFF )
+      numSlots int( 10 = 0xA )
+      c_game_type int( 0 = 0x0 )
+      c_game_mode int( 1 = 0x1 )
+      default_game_type int( 0 = 0x0 )
+      default_game_mode int( 0 = 0x0 )
+      ct_arms models/weapons/ct_arms_fbi.vmdl
+      t_arms models/weapons/t_arms_phoenix.vmdl
+      ct_models {
+         ctm_swat_variante
+         ctm_swat_variantf
+         ctm_swat_variantg
+         ctm_swat_varianth
+         ctm_swat_varianti
+      }
+      t_models {
+         tm_phoenix
+         tm_phoenix_variantA
+         tm_phoenix_variantB
+         tm_phoenix_variantC
+         tm_phoenix_variantD
+      }
+    }
+  }
+Created poll group for socket 'server'
+SDR RelayNetworkStatus:  avail=Attempting  config=Attempting  anyrelay=Not Attempted   (Attempt #1 to fetch config (only-if-cached) from https://api.steampowered.com/ISteamApps/GetSDRConfig/v1?appid=730)
+AuthStatus (invalid):  Waiting  (Waiting for Steam login)
+Network socket 'server' opened on port 27015
+Initializing CSGO VScript Game System
+SV:  Executing server defaults
+SV:  Executing dedicated server config file
+[STARTUP] {3.543} created game rules
+GameTypes: could not find matching game mode value of "" in any game type.
+SV:  CGameRulesGameSystem::GameInit installed game rules
+LoadResponseSystem scripts/talker/response_rules.vrr - Start
+CResponseSystem:  scripts/talker/response_rules.vrr (7681 rules, 811 criteria, and 7681 responses)
+LoadResponseSystem scripts/talker/response_rules.vrr - Finish
+CPlayerVoiceListener::GameInit()
+Entry player was not found in surfaceproperties_footsteps.txt
+exec: couldn't exec '{*}cfg/skill1.cfg', unable to read file
+execing server_default.cfg
+execing server.cfg
+execing gamemode_competitive.cfg
+exec: couldn't exec '{*}cfg/gamemode_competitive_server.cfg', unable to read file
+Unknown command 'mp_weapons_glow_on_ground'!
+Unknown command 'sv_gameinstructor_enable'!
+Socket bind failed (Address already in use)
+Model models/props/crates/csgo_drop_crate_community_22.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_dangerzone.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_32.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_horizon.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_clutch.vmdl: sequence/animation name collision found "tools_previ
+Process exited with code null

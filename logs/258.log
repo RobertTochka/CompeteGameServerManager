@@ -1,0 +1,89 @@
+XPECTED LONG FRAME DETECTED: 28.47ms elapsed, 0.11ms sim time, 1 ticks, 3522..3522.
+57.031250 UNEXPECTED LONG FRAME DETECTED: 36.14ms elapsed, 0.13ms sim time, 1 ticks, 3650..3650.
+60.484375 UNEXPECTED LONG FRAME DETECTED: 19.68ms elapsed, 0.10ms sim time, 1 ticks, 3871..3871.
+65.093750 UNEXPECTED LONG FRAME DETECTED: 32.19ms elapsed, 0.11ms sim time, 1 ticks, 4166..4166.
+76.671875 UNEXPECTED LONG FRAME DETECTED: 39.77ms elapsed, 0.11ms sim time, 1 ticks, 4907..4907.
+116.140625 UNEXPECTED LONG FRAME DETECTED: 31.01ms elapsed, 0.12ms sim time, 1 ticks, 7433..7433.
+120.828125 UNEXPECTED LONG FRAME DETECTED: 27.58ms elapsed, 0.11ms sim time, 1 ticks, 7733..7733.
+122.937500 UNEXPECTED LONG FRAME DETECTED: 24.11ms elapsed, 0.11ms sim time, 1 ticks, 7868..7868.
+125.406250 UNEXPECTED LONG FRAME DETECTED: 22.43ms elapsed, 0.11ms sim time, 1 ticks, 8026..8026.
+153.343750 UNEXPECTED LONG FRAME DETECTED: 29.73ms elapsed, 0.10ms sim time, 1 ticks, 9814..9814.
+190.890625 UNEXPECTED LONG FRAME DETECTED: 26.91ms elapsed, 0.10ms sim time, 1 ticks, 12217..12217.
+197.109375 UNEXPECTED LONG FRAME DETECTED: 23.52ms elapsed, 0.12ms sim time, 1 ticks, 12615..12615.
+201.093750 UNEXPECTED LONG FRAME DETECTED: 21.23ms elapsed, 0.12ms sim time, 1 ticks, 12870..12870.
+201.781250 UNEXPECTED LONG FRAME DETECTED: 67.62ms elapsed, 0.10ms sim time, 1 ticks, 12914..12914.
+232.765625 UNEXPECTED LONG FRAME DETECTED: 23.07ms elapsed, 0.10ms sim time, 1 ticks, 14897..14897.
+235.890625 UNEXPECTED LONG FRAME DETECTED: 32.17ms elapsed, 0.13ms sim time, 1 ticks, 15097..15097.
+239.359375 UNEXPECTED LONG FRAME DETECTED: 19.29ms elapsed, 0.11ms sim time, 1 ticks, 15319..15319.
+240.640625 UNEXPECTED LONG FRAME DETECTED: 27.78ms elapsed, 0.11ms sim time, 1 ticks, 15401..15401.
+241.093750 UNEXPECTED LONG FRAME DETECTED: 36.02ms elapsed, 0.10ms sim time, 1 ticks, 15430..15430.
+251.609375 UNEXPECTED LONG FRAME DETECTED: 22.82ms elapsed, 0.10ms sim time, 1 ticks, 16103..16103.
+270.671875 UNEXPECTED LONG FRAME DETECTED: 21.53ms elapsed, 0.11ms sim time, 1 ticks, 17323..17323.
+276.921875 UNEXPECTED LONG FRAME DETECTED: 21.92ms elapsed, 0.11ms sim time, 1 ticks, 17723..17723.
+280.562500 UNEXPECTED LONG FRAME DETECTED: 23.11ms elapsed, 0.11ms sim time, 1 ticks, 17956..17956.
+291.156250 UNEXPECTED LONG FRAME DETECTED: 19.66ms elapsed, 0.10ms sim time, 1 ticks, 18634..18634.
+295.421875 UNEXPECTED LONG FRAME DETECTED: 21.77ms elapsed, 0.11ms sim time, 1 ticks, 18907..18907.
+300.031250 UNEXPECTED LONG FRAME DETECTED: 32.64ms elapsed, 0.11ms sim time, 1 ticks, 19202..19202.
+303.859375 UNEXPECTED LONG FRAME DETECTED: 22.03ms elapsed, 0.10ms sim time, 1 ticks, 19447..19447.
+310.781250 UNEXPECTED LONG FRAME DETECTED: 27.27ms elapsed, 0.10ms sim time, 1 ticks, 19890..19890.
+314.812500 UNEXPECTED LONG FRAME DETECTED: 21.82ms elapsed, 0.18ms sim time, 1 ticks, 20148..20148.
+316.421875 UNEXPECTED LONG FRAME DETECTED: 28.57ms elapsed, 0.11ms sim time, 1 ticks, 20251..20251.
+316.765625 UNEXPECTED LONG FRAME DETECTED: 26.62ms elapsed, 0.10ms sim time, 1 ticks, 20273..20273.
+331.890625 UNEXPECTED LONG FRAME DETECTED: 26.92ms elapsed, 0.11ms sim time, 1 ticks, 21241..21241.
+347.093750 UNEXPECTED LONG FRAME DETECTED: 34.08ms elapsed, 0.10ms sim time, 1 ticks, 22214..22214.
+352.921875 UNEXPECTED LONG FRAME DETECTED: 20.67ms elapsed, 0.13ms sim time, 1 ticks, 22587..22587.
+354.296875 UNEXPECTED LONG FRAME DETECTED: 25.08ms elapsed, 0.10ms sim time, 1 ticks, 22675..22675.
+360.218750 UNEXPECTED LONG FRAME DETECTED: 22.17ms elapsed, 0.11ms sim time, 1 ticks, 23054..23054.
+363.468750 UNEXPECTED LONG FRAME DETECTED: 24.24ms elapsed, 0.09ms sim time, 1 ticks, 23262..23262.
+399.812500 UNEXPECTED LONG FRAME DETECTED: 22.21ms elapsed, 0.11ms sim time, 1 ticks, 25588..25588.
+422.093750 UNEXPECTED LONG FRAME DETECTED: 43.32ms elapsed, 0.23ms sim time, 1 ticks, 27014..27014.
+SIGTERM received while server hibernating.
+CHostStateMgr::QueueNewRequest( Quitting, 3 )
+HostStateRequest::Start(HSR_QUIT)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active ->[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+ ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code 0

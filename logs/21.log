@@ -1,0 +1,80 @@
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+ 1 ticks, 27214..27214.
+427.578125 Long frame (WarmupPeriod): 25.29ms elapsed, 24.95ms sim time, 1 ticks, 27365..27365.
+427.750000 Long frame (WarmupPeriod): 25.89ms elapsed, 25.55ms sim time, 1 ticks, 27376..27376.
+430.062500 Long frame (WarmupPeriod): 17.87ms elapsed, 17.56ms sim time, 1 ticks, 27524..27524.
+431.593750 Long frame (WarmupPeriod): 23.33ms elapsed, 23.01ms sim time, 1 ticks, 27622..27622.
+436.343750 Long frame (WarmupPeriod): 18.78ms elapsed, 18.30ms sim time, 1 ticks, 27926..27926.
+437.187500 Long frame (WarmupPeriod): 16.93ms elapsed, 16.62ms sim time, 1 ticks, 27980..27980.
+438.015625 Long frame (WarmupPeriod): 17.29ms elapsed, 16.93ms sim time, 1 ticks, 28033..28033.
+439.453125 Long frame (WarmupPeriod): 22.79ms elapsed, 22.38ms sim time, 1 ticks, 28125..28125.
+439.546875 Long frame (WarmupPeriod): 20.71ms elapsed, 2.46ms sim time, 1 ticks, 28131..28131.
+439.687500 Long frame (WarmupPeriod): 17.92ms elapsed, 17.49ms sim time, 1 ticks, 28140..28140.
+442.171875 Long frame (WarmupPeriod): 20.03ms elapsed, 2.35ms sim time, 1 ticks, 28299..28299.
+444.718750 Long frame (WarmupPeriod): 21.87ms elapsed, 21.57ms sim time, 1 ticks, 28462..28462.
+446.718750 Long frame (WarmupPeriod): 40.56ms elapsed, 1.81ms sim time, 1 ticks, 28590..28590.
+448.562500 Long frame (WarmupPeriod): 15.65ms elapsed, 15.35ms sim time, 1 ticks, 28708..28708.
+448.656250 Long frame (WarmupPeriod): 16.27ms elapsed, 15.92ms sim time, 1 ticks, 28714..28714.
+448.921875 Long frame (WarmupPeriod): 23.14ms elapsed, 22.85ms sim time, 1 ticks, 28731..28731.
+449.765625 Long frame (WarmupPeriod): 20.22ms elapsed, 2.14ms sim time, 1 ticks, 28785..28785.
+450.093750 Long frame (WarmupPeriod): 23.95ms elapsed, 1.78ms sim time, 1 ticks, 28806..28806.
+450.125000 Long frame (WarmupPeriod): 28.66ms elapsed, 28.28ms sim time, 2 ticks, 28807..28808.
+450.187500 Long frame (WarmupPeriod): 16.62ms elapsed, 16.33ms sim time, 1 ticks, 28812..28812.
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 3 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+L 04/22/2025 - 20:10:50: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 04/22/2025 - 20:10:50: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRL[20:10:51.102] CSSharp: CGameSystem::Shutdown
+OCAL!
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code null

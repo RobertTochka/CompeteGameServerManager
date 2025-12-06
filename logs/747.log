@@ -1,0 +1,65 @@
+22:18:30 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[#3907730494 UDP steamid:76561198794459638@95.32.159.242:1161 'kamilaxaip'] 20 reply timeouts, last recv 10185.8ms ago.  Sending keepalive.
+[#3907730494 UDP steamid:76561198794459638@95.32.159.242:1161 'kamilaxaip'] 20 reply timeouts, last recv 10386.3ms ago.  Sending keepalive.
+[#3907730494 UDP steamid:76561198794459638@95.32.159.242:1161 'kamilaxaip'] 21 reply timeouts, last recv 10390.6ms ago.  Sending keepalive.
+[#3907730494 UDP steamid:76561198794459638@95.32.159.242:1161 'kamilaxaip'] Timed out.  10562.6ms since last recv, 10000.8ms since timeout started, 21 consecutive failures
+[#3907730494 UDP steamid:76561198794459638@95.32.159.242:1161 'kamilaxaip'] problem detected locally (5003): Connection dropped
+[Tick 6749]['kamilaxaip' empty starved x896=14000.0ms ping=14ms, loss in/out = 0.00%/0.00%] generating substitute command 4528 from 4528
+Steam Net connection #3907730494 UDP steamid:76561198794459638@95.32.159.242:1161 'kamilaxaip' problem detected locally, reason 5003: Connection dropped
+Netchan 'kamilaxaip' closed unexpectedly: Connection dropped
+CloseSteamNetConnection handle #3907730494 (userdata 0)
+Disassociating NetChan kamilaxaip @ 95.32.159.242:1161 (95.32.159.242:1161) from Steam Net Connection handle #3907730494 (userdata 0)
+Removing Steam Net Connection for 95.32.159.242:1161, handle #3907730494
+Disconnect client 'kamilaxaip' from server: NETWORK_DISCONNECT_TIMEDOUT
+L 09/23/2025 - 22:18:30: "kamilaxaip<3><[U:1:834193910]><TERRORIST>" disconnected (reason "NETWORK_DISCONNECT_TIMEDOUT")
+"kamilaxaip<3><[U:1:834193910]><TERRORIST>" ChangeTeam() CTMDBG , team 2, req team 0 willSwitch 0, 105.52 
+L 09/23/2025 - 22:18:30: "kamilaxaip<3><[U:1:834193910]>" switched from team <TERRORIST> to <Unassigned>
+Client 3 'kamilaxaip' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+SV:  Dropped client 'kamilaxaip' from server(29): NETWORK_DISCONNECT_TIMEDOUT
+105.515625 Long frame (client_disconnected): 32.58ms elapsed, 32.16ms sim time, 1 ticks, 6753..6753.
+Server asked to sleep for 12.553ms, but plat time advanced by 6.427ms.  (We woke up 6.127ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "747_aim_map1v1cfg.dem":
+	Recording time 104.4,
+	Size 1915530 (286 per tick).
+	Animation data size 75972 (11 per tick).
+L 09/23/2025 - 22:18:31: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 09/23/2025 - 22:18:31: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 09/23/2025 - 22:18:31: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path US[22:18:32.173] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

@@ -1,0 +1,177 @@
+ empty starved x1=15.6ms ping=26ms, loss in/out = 0.25%/0.25%] LATE Recv usercmd 22946.  Margin: 13.1ms net +-1 queue = -2.5 total
+[Tick 29299]['Robert.' empty starved x4=62.5ms ping=26ms, loss in/out = 0.25%/0.25%] generating substitute command 22956 from 22956
+[Tick 29307]['Robert.' empty starved x11=171.9ms ping=26ms, loss in/out = 0.18%/0.18%] LATE Recv usercmd 22954.  Margin: 11.9ms net +-3 queue =-35.0 total
+[Tick 29307]['Robert.' empty starved x11=171.9ms ping=26ms, loss in/out = 0.18%/0.18%] LATE Recv usercmd 22955.  Margin: 10.1ms net +-2 queue =-21.1 total
+[Tick 29307]['Robert.' empty starved x11=171.9ms ping=26ms, loss in/out = 0.18%/0.18%] LATE Recv usercmd 22956.  Margin:  4.6ms net +-1 queue =-11.0 total
+[Tick 29314]['Robert.' depth=5 (22962..22966) ping=26ms, loss in/out = 0.18%/0.18%] CQ bloat: removed 1, max: 4, 1 ticks this frame
+[Tick 29325]['Robert.' empty starved x1=15.6ms ping=26ms, loss in/out = 0.14%/0.14%] LATE Recv usercmd 22972.  Margin: 22.8ms net +-1 queue =  7.2 total
+458.296875 UNEXPECTED LONG FRAME DETECTED: 30.68ms elapsed, 30.37ms sim time, 1 ticks, 29331..29331.  (Last amnesty was 'FrameRateSpikeDump', 1.05s ago)
+Framerate spike report
+FrameTotal:   30.81ms, tolerance:    3.07ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+ 28.65ms   92.98%   28.65ms  Server PackEntities
+  0.43ms    1.39%    0.43ms  NPCs
+  0.34ms    1.11%    0.35ms  UserCommands
+  0.29ms    0.93%    0.29ms  Server Animation
+  0.18ms    0.58%   30.41ms  Server Simulation
+  0.14ms    0.45%   30.70ms  Unaccounted
+  0.13ms    0.41%    1.35ms  Server Game
+  0.11ms    0.36%    0.11ms  Server LateWake
+  0.10ms    0.34%    0.11ms  Server CheckTransmit
+  0.08ms    0.26%    0.08ms  CS# On Frame
+  0.07ms    0.24%    0.08ms  Server Physics
+
+[Tick 29336]['Robert.' depth=5 (22986..22990) ping=26ms, loss in/out = 0.10%/0.10%] CQ bloat: removed 2, max: 4, 1 ticks this frame
+[Tick 29337]['Robert.' depth=5 (22990..22994) ping=26ms, loss in/out = 0.10%/0.10%] CQ bloat: removed 3, max: 4, 1 ticks this frame
+458.406250 Long frame (FrameRateSpikeDump): 20.18ms elapsed, 2.00ms sim time, 1 ticks, 29338..29338.
+458.953125 Long frame (FrameRateSpikeDump): 34.62ms elapsed, 1.70ms sim time, 1 ticks, 29373..29373.
+459.250000 UNEXPECTED LONG FRAME DETECTED: 28.59ms elapsed, 28.32ms sim time, 1 ticks, 29392..29392.  (Last amnesty was 'FrameRateSpikeDump', 0.18s ago)
+Framerate spike report
+FrameTotal:   28.71ms, tolerance:    2.86ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+ 26.87ms   93.57%   26.87ms  Server Animation
+  0.31ms    1.07%    0.33ms  UserCommands
+  0.24ms    0.84%    0.24ms  NPCs
+  0.19ms    0.66%    0.19ms  Server PackEntities
+  0.18ms    0.62%   28.34ms  Server Simulation
+  0.17ms    0.58%   27.82ms  Server Game
+  0.13ms    0.44%   28.61ms  Unaccounted
+  0.11ms    0.37%    0.11ms  Server LateWake
+  0.09ms    0.32%    0.11ms  Server Physics
+  0.09ms    0.30%    0.09ms  Server CheckTransmit
+  0.05ms    0.16%    0.11ms  Frame Boundary
+
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 3 )
+HostStateRequest::Start(HSR_QUIT)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+Disconnect client 'Robert.' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 2 'Robert.' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+Server is hibernating
+ResetGameConVarsToDefaults
+CloseSteamNetConnection handle #3478996609 (userdata 0)
+Disassociating NetChan Robert. @  (unknown) from Steam Net Connection handle #3478996609 (userdata 0)
+Summary of connection [#3478996609 UDP steamid:76561198993436077@46.164.220.142:2051 'Robert.']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  63.0 pkts/sec  10.1 K/sec
+            Recv:  61.4 pkts/sec  16.1 K/sec
+            Ping:26ms    Max latency variance: 10.9ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:     24,245 pkts       4,308,341 bytes
+                Recv:     24,566 pkts       6,124,503 bytes
+                Recv w seq:     24,565 pkts
+                Dropped   :         30 pkts   0.12%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (13076 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                       33    12969       62       10        2        0        0        0        0
+                     0.3%    99.2%     0.5%     0.1%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               26ms   27ms   27ms   29ms   34ms
+            Connection quality histogram: (86 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     78      3      5      0      0      0      0      0      0
+                  90.7%   3.5%   5.8%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%  100%   98%   98%
+            Latency variance histogram: (24509 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   18843    3605    1164     538     235     124
+                   76.9%   14.7%    4.7%    2.2%    1.0%    0.5%
+        Rate stats received from remote host 11.7s ago:
+            Sent:  63.3 pkts/sec  16.8 K/sec
+            Recv:  62.9 pkts/sec  10.1 K/sec
+            Ping:26ms    Max latency variance: 3.3ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        Lifetime stats received from remote host 72.8s ago:
+            Totals
+                Sent:     20,046 pkts       4,880,384 bytes
+                Recv:     19,631 pkts       3,512,320 bytes
+                Recv w seq:     19,629 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (10366 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                      165    10187       12        1        1        0        0        0        0
+                     1.6%    98.3%     0.1%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               26ms   27ms   27ms   29ms   33ms
+            Connection quality histogram: (64 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     64      0      0      0      0      0      0      0      0
+                 100.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%  100%  100%  100%
+            Latency variance histogram: (19571 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   18822     645      77      13      12       2
+                   96.2%    3.3%    0.4%    0.1%    0.1%    0.0%
+    
+[#3478996609 UDP steamid:76561198993436077@46.164.220.142:2051 'Robert.'] closed by app, linger requested but not needed (1001) NETWORK_DISCONNECT_SHUTDOWN
+Removing Steam Net Connection for 46.164.220.142:2051, handle #3478996609
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[19:17:50.647] CSSharp: CGameSystem::Shutdown
+()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code null

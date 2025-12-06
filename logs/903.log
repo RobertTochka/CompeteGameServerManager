@@ -1,0 +1,73 @@
+00:06:18 [INFO] (plugin:Managin plugin) Инициализация сервера завершена
+00:06:18 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из @event: 0
+00:06:18 [INFO] (plugin:Managin plugin) Некорректный игрок
+00:06:18 [INFO] (plugin:Managin plugin) False
+00:06:18 [INFO] (plugin:Managin plugin) False
+00:06:18 [INFO] (plugin:Managin plugin) True
+00:06:18 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из UserId: 0
+00:06:18 [WARN] (plugin:Managin plugin) Не удалось получить SteamID при дисконнекте
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+e": "round_stats",
+L 11/26/2025 - 00:06:18: "round_number" : "1",
+L 11/26/2025 - 00:06:18: "score_t" : "0",
+L 11/26/2025 - 00:06:18: "score_ct" : "0",
+L 11/26/2025 - 00:06:18: "map" : "de_nuke",
+L 11/26/2025 - 00:06:18: "server" : "Counter-Strike 2",
+L 11/26/2025 - 00:06:18: "fields" : "             accountid,   team,  money,  kills, deaths,assists,    dmg,    hsp,    kdr,    adr,    mvp,     ef,     ud,     3k,     4k,     5k,clutchk, firstk,pistolk,sniperk, blindk,  bombk,firedmg,uniquek,  dinks,chickenk"
+L 11/26/2025 - 00:06:18: "players" : {
+L 11/26/2025 - 00:06:18: "player_0" : "                   0,      0,  16000,      0,      0,      0,   0.00,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,0.000000,0.000000,      0,      0,      0"
+L 11/26/2025 - 00:06:18: "player_1" : "                   0,      2,  16000,      0,      0,      0,   0.00,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,0.000000,0.000000,      0,      0,      0"
+L 11/26/2025 - 00:06:18: "player_2" : "                   0,      3,  16000,      0,      0,      0,   0.00,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,0.000000,0.000000,      0,      0,      0"
+L 11/26/2025 - 00:06:18: }}JSON_END
+L 11/26/2025 - 00:06:18: "Rouchard<1><BOT><TERRORIST>" picked up "knife"
+L 11/26/2025 - 00:06:18: "Rouchard<1><BOT><TERRORIST>" picked up "glock"
+L 11/26/2025 - 00:06:18: "Enforcer<2><BOT><CT>" picked up "knife"
+L 11/26/2025 - 00:06:18: "Enforcer<2><BOT><CT>" picked up "hkp2000"
+L 11/26/2025 - 00:06:18: World triggered "Match_Start" on "de_nuke"
+L 11/26/2025 - 00:06:18: MatchStatus: Team "CT" is unset.
+L 11/26/2025 - 00:06:18: MatchStatus: Team "TERRORIST" is unset.
+L 11/26/2025 - 00:06:18: MatchStatus: Score: 0:0 on map "de_nuke" RoundsPlayed: -1
+GC Connection established for server version 2000682, instance idx 1
+[STARTUP] {6.485} activated session on GC
+SourceTV[0] broadcast active.
+1.250000 Long frame (WarmupPeriod): 70.43ms elapsed, 70.17ms sim time, 1 ticks, 80..80.
+1.328125 Long frame (WarmupPeriod): 20.48ms elapsed, 20.24ms sim time, 1 ticks, 85..85.
+Server asked to sleep for 13.634ms, but plat time advanced by 3.298ms.  (We woke up 10.336ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 3 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+L 11/26/2025 - 00:06:18: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 11/26/2025 - 00:06:18: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 13 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 13 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::G[00:06:18.949] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

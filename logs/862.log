@@ -1,0 +1,4 @@
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[20:17:44.977] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

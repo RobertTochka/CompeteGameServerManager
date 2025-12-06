@@ -1,0 +1,98 @@
+ED: 27.15ms elapsed, 0.15ms sim time, 1 ticks, 15145..15145.  (Last amnesty was 'FrameRateSpikeDump', 3.79s ago)
+Framerate spike report
+FrameTotal:    0.91ms, tolerance:    2.71ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.39ms   42.63%   27.38ms  Unaccounted
+  0.17ms   18.62%    0.17ms  Server Simulation
+  0.16ms   17.55%    0.16ms  Server LateWake
+  0.05ms    5.97%    0.14ms  Frame Boundary
+  0.05ms    5.77%    0.05ms  Client Input/Output
+  0.03ms    3.23%    0.04ms  EventFrameBoundary_t
+  0.02ms    2.52%    0.04ms  Client Rendering
+  0.02ms    2.22%    0.02ms  Present_RenderDevice
+  0.01ms    0.57%    0.01ms  Jobs/Coroutines
+  0.00ms    0.39%    0.00ms  GraphicsMisc
+  0.00ms    0.26%    0.00ms  Server Send Networking
+
+239.390625 UNEXPECTED LONG FRAME DETECTED: 57.40ms elapsed, 0.12ms sim time, 1 ticks, 15321..15321.  (Last amnesty was 'FrameRateSpikeDump', 2.01s ago)
+Framerate spike report
+FrameTotal:    0.56ms, tolerance:    5.74ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.17ms   30.08%   57.44ms  Unaccounted
+  0.14ms   25.33%    0.15ms  Server Simulation
+  0.11ms   18.80%    0.11ms  Server LateWake
+  0.05ms    9.66%    0.11ms  Frame Boundary
+  0.03ms    6.10%    0.03ms  Client Input/Output
+  0.02ms    3.76%    0.03ms  EventFrameBoundary_t
+  0.02ms    3.32%    0.02ms  Client Rendering
+  0.00ms    0.88%    0.00ms  Jobs/Coroutines
+  0.00ms    0.71%    0.00ms  GraphicsMisc
+  0.00ms    0.60%    0.00ms  Present_RenderDevice
+  0.00ms    0.36%    0.00ms  Server Send Networking
+
+241.953125 UNEXPECTED LONG FRAME DETECTED: 36.05ms elapsed, 0.13ms sim time, 1 ticks, 15485..15485.  (Last amnesty was 'FrameRateSpikeDump', 1.77s ago)
+Framerate spike report
+FrameTotal:    0.58ms, tolerance:    3.61ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.17ms   29.95%   36.10ms  Unaccounted
+  0.15ms   25.34%    0.15ms  Server Simulation
+  0.12ms   21.01%    0.12ms  Server LateWake
+  0.05ms    7.94%    0.10ms  Frame Boundary
+  0.03ms    5.82%    0.03ms  Client Input/Output
+  0.02ms    3.48%    0.03ms  EventFrameBoundary_t
+  0.02ms    3.46%    0.02ms  Client Rendering
+  0.01ms    0.97%    0.01ms  Jobs/Coroutines
+  0.00ms    0.73%    0.00ms  GraphicsMisc
+  0.00ms    0.52%    0.00ms  Present_RenderDevice
+  0.00ms    0.39%    0.00ms  Server Send Networking
+
+250.812500 UNEXPECTED LONG FRAME DETECTED: 31.01ms elapsed, 0.14ms sim time, 1 ticks, 16052..16052.
+Framerate spike report
+FrameTotal:    0.71ms, tolerance:    3.10ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.25ms   35.15%   31.11ms  Unaccounted
+  0.16ms   22.42%    0.16ms  Server Simulation
+  0.14ms   19.78%    0.14ms  Server LateWake
+  0.06ms    8.17%    0.12ms  Frame Boundary
+  0.04ms    5.35%    0.04ms  Client Input/Output
+  0.02ms    3.26%    0.03ms  Client Rendering
+  0.02ms    3.26%    0.03ms  EventFrameBoundary_t
+  0.01ms    0.84%    0.01ms  Jobs/Coroutines
+  0.00ms    0.66%    0.00ms  GraphicsMisc
+  0.00ms    0.42%    0.00ms  Present_RenderDevice
+  0.00ms    0.30%    0.00ms  Server Send Networking
+
+272.562500 UNEXPECTED LONG FRAME DETECTED: 27.66ms elapsed, 0.15ms sim time, 1 ticks, 17444..17444.
+Framerate spike report
+FrameTotal:    0.74ms, tolerance:    2.77ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.25ms   33.68%   27.76ms  Unaccounted
+  0.17ms   23.60%    0.17ms  Server LateWake
+  0.15ms   20.87%    0.17ms  Server Simulation
+  0.05ms    6.83%    0.11ms  Frame Boundary
+  0.04ms    5.21%    0.04ms  Client Input/Output
+  0.02ms    2.93%    0.02ms  Client Rendering
+  0.02ms    2.80%    0.03ms  EventFrameBoundary_t
+  0.01ms    1.84%    0.01ms  Steam
+  0.00ms    0.62%    0.00ms  Jobs/Coroutines
+  0.00ms    0.45%    0.00ms  GraphicsMisc
+  0.00ms    0.44%    0.00ms  Present_RenderDevice
+
+SIGTERM received while server hibernating.
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerB[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[19:53:14.407] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

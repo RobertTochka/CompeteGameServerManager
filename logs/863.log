@@ -1,0 +1,88 @@
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[20:21:31.665] CSSharp: CGameSystem::Shutdown
+et Connection for 95.32.201.136:3110, handle #3492778604
+Disconnect client '[DM]QDAST' from server: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Client 0 '[DM]QDAST' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+Server is hibernating
+ResetGameConVarsToDefaults
+CSource2Server::ApplyGameSettings game settings payload received:
+  ::ExecGameTypeCfg {
+    map {
+      mapname aim_centros
+    }
+    launchoptions {
+      customgamemode 3568677994
+      levelname aim_centros
+      mode dedicated
+      loadmap int( 1 = 0x1 )
+      changelevel int( 1 = 0x1 )
+      map aim_centros
+      mapgroup 
+      requires_attr 
+      requires_attr_value int( -1 = 0xFFFFFFFF )
+      requires_attr_reward 
+      reward_drop_list int( -1 = 0xFFFFFFFF )
+      numSlots int( 10 = 0xA )
+      c_game_type int( 0 = 0x0 )
+      c_game_mode int( 1 = 0x1 )
+      default_game_type int( -1 = 0xFFFFFFFF )
+      default_game_mode int( -1 = 0xFFFFFFFF )
+      ct_arms 
+      t_arms 
+    }
+  }
+SV:  Dropped client '[DM]QDAST' from server(2): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+148.468750 UNEXPECTED LONG FRAME DETECTED: 19.43ms elapsed, 0.12ms sim time, 1 ticks, 9502..9502.  (Last amnesty was 'client_disconnected', 1.94s ago)
+149.812500 UNEXPECTED LONG FRAME DETECTED: 20.51ms elapsed, 0.31ms sim time, 1 ticks, 9588..9588.  (Last amnesty was 'client_disconnected', 3.29s ago)
+163.859375 UNEXPECTED LONG FRAME DETECTED: 44.67ms elapsed, 0.14ms sim time, 1 ticks, 10487..10487.
+170.734375 UNEXPECTED LONG FRAME DETECTED: 27.19ms elapsed, 0.18ms sim time, 1 ticks, 10927..10927.
+172.312500 UNEXPECTED LONG FRAME DETECTED: 32.51ms elapsed, 0.13ms sim time, 1 ticks, 11028..11028.
+172.468750 UNEXPECTED LONG FRAME DETECTED: 28.36ms elapsed, 0.14ms sim time, 1 ticks, 11038..11038.
+179.062500 UNEXPECTED LONG FRAME DETECTED: 31.56ms elapsed, 0.12ms sim time, 1 ticks, 11460..11460.
+185.359375 UNEXPECTED LONG FRAME DETECTED: 21.09ms elapsed, 0.15ms sim time, 1 ticks, 11863..11863.
+187.515625 UNEXPECTED LONG FRAME DETECTED: 20.30ms elapsed, 0.24ms sim time, 1 ticks, 12001..12001.
+188.000000 UNEXPECTED LONG FRAME DETECTED: 32.66ms elapsed, 32.33ms sim time, 1 ticks, 12032..12032.
+198.843750 UNEXPECTED LONG FRAME DETECTED: 38.69ms elapsed, 0.15ms sim time, 1 ticks, 12726..12726.
+Server asked to sleep for 15.036ms, but plat time advanced by 12.391ms.  (We woke up 2.645ms early)
+SIGTERM received while server hibernating.
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 13 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 13 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+Requested non-existent write path USRLOCAL!
+MainLoop returning
+CSharedEdictChangeInfo high water mark 625
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vsnap!
+Forgot to re
+Process exited with code null

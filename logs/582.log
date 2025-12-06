@@ -1,0 +1,57 @@
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+NG FRAME DETECTED: 31.23ms elapsed, 0.08ms sim time, 1 ticks, 23192..23192.
+365.625000 UNEXPECTED LONG FRAME DETECTED: 25.77ms elapsed, 0.09ms sim time, 1 ticks, 23400..23400.
+369.703125 UNEXPECTED LONG FRAME DETECTED: 28.38ms elapsed, 0.10ms sim time, 1 ticks, 23661..23661.
+374.234375 UNEXPECTED LONG FRAME DETECTED: 23.00ms elapsed, 0.09ms sim time, 1 ticks, 23951..23951.
+377.578125 UNEXPECTED LONG FRAME DETECTED: 19.72ms elapsed, 0.09ms sim time, 1 ticks, 24165..24165.
+387.921875 UNEXPECTED LONG FRAME DETECTED: 46.23ms elapsed, 0.08ms sim time, 1 ticks, 24827..24827.
+391.531250 UNEXPECTED LONG FRAME DETECTED: 29.27ms elapsed, 0.08ms sim time, 1 ticks, 25058..25058.
+395.000000 UNEXPECTED LONG FRAME DETECTED: 40.81ms elapsed, 0.09ms sim time, 1 ticks, 25280..25280.
+398.843750 UNEXPECTED LONG FRAME DETECTED: 28.36ms elapsed, 0.10ms sim time, 1 ticks, 25526..25526.
+Server asked to sleep for 14.948ms, but plat time advanced by 4.018ms.  (We woke up 10.930ms early)
+SIGTERM received while server hibernating.
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+[META] Failed to load plugin addons/counterstrikesharp/bin/linuxsteamrt64/counterstrikesharp: /home/steam/cs2/game/csgo/addons/counterstrikesharp/bin/linuxsteamrt64/counterstrikesharp.so: undefined symbol: _ZN24CUtlMemoryBlockAllocator5PurgeEv
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+Requested non-existent write path USRLOCAL!
+MainLoop returning
+CSharedEdictChangeInfo high water mark 473
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code 0

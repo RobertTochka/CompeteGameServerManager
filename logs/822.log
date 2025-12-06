@@ -1,0 +1,8 @@
+20:42:03 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+20:42:06 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из @event: 0
+20:42:07 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из UserId: 0
+20:42:07 [WARN] (plugin:Managin plugin) Не удалось получить SteamID при дисконнекте
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[20:42:08.088] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

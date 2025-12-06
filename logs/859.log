@@ -1,0 +1,172 @@
+s
+  0.16ms    7.36%    0.16ms  Server LateWake
+  0.10ms    4.72%    0.90ms  Server Game
+  0.07ms    3.13%    0.07ms  Server Physics
+  0.05ms    2.59%    0.05ms  NavMesh
+  0.05ms    2.24%    0.10ms  Frame Boundary
+  0.05ms    2.18%    0.05ms  Animation
+
+[Tick 27640]['[DM]QDAST' empty starved x1=15.6ms ping=16ms, loss in/out = 0.61%/0.61%] LATE Recv usercmd 26899.  Margin:  5.5ms net +-1 queue =-10.1 total
+432.484375 UNEXPECTED LONG FRAME DETECTED: 19.86ms elapsed, 19.59ms sim time, 1 ticks, 27679..27679.  (Last amnesty was 'FrameRateSpikeDump', 4.43s ago)
+Framerate spike report
+FrameTotal:   19.98ms, tolerance:    1.99ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+ 18.05ms   90.33%   18.09ms  Server Animation
+  0.40ms    1.99%   19.61ms  Server Simulation
+  0.30ms    1.52%    0.44ms  UserCommands
+  0.27ms    1.35%    0.27ms  Server PackEntities
+  0.13ms    0.64%   19.87ms  Unaccounted
+  0.11ms    0.57%   18.77ms  Server Game
+  0.11ms    0.57%    0.11ms  Server LateWake
+  0.11ms    0.56%    0.43ms  Server Send Networking
+  0.11ms    0.56%    0.12ms  Server Physics
+  0.07ms    0.33%    0.07ms  Animation
+  0.05ms    0.27%    0.09ms  Frame Boundary
+
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+Disconnect client '[DM]QDAST' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 0 '[DM]QDAST' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+Server is hibernating
+ResetGameConVarsToDefaults
+CSource2Server::ApplyGameSettings game settings payload received:
+  ::ExecGameTypeCfg {
+    map {
+      mapname aim_map1v1cfg
+    }
+    launchoptions {
+      customgamemode 3418431100
+      levelname aim_map1v1cfg
+      mode dedicated
+      loadmap int( 1 = 0x1 )
+      changelevel int( 1 = 0x1 )
+      map aim_map1v1cfg
+      mapgroup 
+      requires_attr 
+      requires_attr_value int( -1 = 0xFFFFFFFF )
+      requires_attr_reward 
+      reward_drop_list int( -1 = 0xFFFFFFFF )
+      numSlots int( 10 = 0xA )
+      c_game_type int( 0 = 0x0 )
+      c_game_mode int( 1 = 0x1 )
+      default_game_type int( -1 = 0xFFFFFFFF )
+      default_game_mode int( -1 = 0xFFFFFFFF )
+      ct_arms 
+      t_arms 
+    }
+  }
+CloseSteamNetConnection handle #733999733 (userdata 0)
+Disassociating NetChan [DM]QDAST @  (unknown) from Steam Net Connection handle #733999733 (userdata 0)
+Summary of connection [#733999733 UDP steamid:76561199180617881@95.32.201.136:3099 '[DM]QDAST']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  63.8 pkts/sec  16.7 K/sec
+            Recv:  63.6 pkts/sec  35.6 K/sec
+            Ping:16ms    Max latency variance: 22.1ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:     26,918 pkts       6,619,308 bytes
+                Recv:     27,139 pkts      13,880,138 bytes
+                Recv w seq:     27,135 pkts
+                Dropped   :         33 pkts   0.12%
+                OutOfOrder:        178 pkts   0.66%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (24799 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    19081     5325      193       51       26       18       29       41       35
+                    76.9%    21.5%     0.8%     0.2%     0.1%     0.1%     0.1%     0.2%     0.1%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               17ms   19ms   25ms   40ms   52ms
+            Connection quality histogram: (86 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75 [S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+   <50   dead
+                     46     24      6      8      2      0      0      0      0
+                  53.5%  27.9%   7.0%   9.3%   2.3%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%   99%   95%   94%
+            Latency variance histogram: (26785 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   20020    1723    2227    1498    1154     163
+                   74.7%    6.4%    8.3%    5.6%    4.3%    0.6%
+        Rate stats received from remote host 10.8s ago:
+            Sent:  64.0 pkts/sec  35.9 K/sec
+            Recv:  63.4 pkts/sec  16.4 K/sec
+            Ping:22ms    Max latency variance: 26.2ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        Lifetime stats received from remote host 71.6s ago:
+            Totals
+                Sent:     22,589 pkts      11,464,704 bytes
+                Recv:     22,349 pkts       5,450,752 bytes
+                Recv w seq:     22,347 pkts
+                Dropped   :          6 pkts   0.03%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (20046 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    15507     4436       97        3        0        0        1        0        2
+                    77.4%    22.1%     0.5%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               17ms   19ms   24ms   38ms   45ms
+            Connection quality histogram: (71 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     69      1      1      0      0      0      0      0      0
+                  97.2%   1.4%   1.4%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%  100%  100%   99%
+            Latency variance histogram: (22328 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   13156    4480    3318     954     382      38
+                   58.9%   20.1%   14.9%    4.3%    1.7%    0.2%
+    
+[#733999733 UDP steamid:76561199180617881@95.32.201.136:3099 '[DM]QDAST'] closed by app, linger requested but not needed (1001) NETWORK_DISCONNECT_SHUTDOWN
+Removing Steam Net Connection for 95.32.201.136:3099, handle #733999733
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 13 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 13 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+Requested non-existent write path USRLOCAL!
+MainLoop returning
+CSharedEdictChangeI[20:06:00.206] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

@@ -1,0 +1,55 @@
+d, 27.06ms sim time, 1 ticks, 6806..6806.
+109.531250 Long frame (WarmupPeriod): 21.98ms elapsed, 1.67ms sim time, 1 ticks, 7010..7010.
+111.375000 Long frame (WarmupPeriod): 18.76ms elapsed, 18.49ms sim time, 1 ticks, 7128..7128.
+111.859375 Long frame (WarmupPeriod): 19.20ms elapsed, 1.58ms sim time, 1 ticks, 7159..7159.
+123.734375 Long frame (WarmupPeriod): 21.35ms elapsed, 21.09ms sim time, 1 ticks, 7919..7919.
+125.609375 Long frame (WarmupPeriod): 24.84ms elapsed, 1.57ms sim time, 1 ticks, 8039..8039.
+131.921875 Long frame (WarmupPeriod): 32.54ms elapsed, 1.48ms sim time, 1 ticks, 8443..8443.
+134.546875 Long frame (WarmupPeriod): 16.51ms elapsed, 16.28ms sim time, 1 ticks, 8611..8611.
+137.625000 Long frame (WarmupPeriod): 24.61ms elapsed, 24.36ms sim time, 1 ticks, 8808..8808.
+138.500000 Long frame (WarmupPeriod): 20.06ms elapsed, 19.84ms sim time, 1 ticks, 8864..8864.
+141.593750 Long frame (WarmupPeriod): 15.51ms elapsed, 15.30ms sim time, 1 ticks, 9062..9062.
+141.859375 Long frame (WarmupPeriod): 18.64ms elapsed, 18.41ms sim time, 1 ticks, 9079..9079.
+144.187500 Long frame (WarmupPeriod): 35.79ms elapsed, 1.75ms sim time, 1 ticks, 9228..9228.
+145.046875 Long frame (WarmupPeriod): 15.82ms elapsed, 15.55ms sim time, 1 ticks, 9283..9283.
+147.078125 Long frame (WarmupPeriod): 28.53ms elapsed, 1.93ms sim time, 1 ticks, 9413..9413.
+147.609375 Long frame (WarmupPeriod): 18.33ms elapsed, 18.05ms sim time, 1 ticks, 9447..9447.
+147.953125 Long frame (WarmupPeriod): 15.55ms elapsed, 15.03ms sim time, 1 ticks, 9469..9469.
+152.125000 Long frame (WarmupPeriod): 15.59ms elapsed, 15.19ms sim time, 1 ticks, 9736..9736.
+152.187500 Long frame (WarmupPeriod): 15.56ms elapsed, 15.30ms sim time, 1 ticks, 9740..9740.
+161.562500 Long frame (WarmupPeriod): 19.81ms elapsed, 19.57ms sim time, 1 ticks, 10340..10340.
+163.578125 Long frame (WarmupPeriod): 25.10ms elapsed, 1.66ms sim time, 1 ticks, 10469..10469.
+164.703125 Long frame (WarmupPeriod): 29.97ms elapsed, 29.73ms sim time, 1 ticks, 10541..10541.
+167.515625 Long frame (WarmupPeriod): 18.25ms elapsed, 18.02ms sim time, 1 ticks, 10721..10721.
+171.890625 Long frame (WarmupPeriod): 19.55ms elapsed, 1.66ms sim time, 1 ticks, 11001..11001.
+172.921875 Long frame (WarmupPeriod): 16.17ms elapsed, 15.93ms sim time, 1 ticks, 11067..11067.
+180.546875 Long frame (WarmupPeriod): 33.37ms elapsed, 1.49ms sim time, 1 ticks, 11555..11555.
+181.296875 Long frame (WarmupPeriod): 29.00ms elapsed, 1.55ms sim time, 1 ticks, 11603..11603.
+'Strapper' took 6.1ms to execute 1 commands, backlog is 0 commands
+192.890625 Long frame (WarmupPeriod): 20.16ms elapsed, 19.91ms sim time, 1 ticks, 12345..12345.
+193.046875 Long frame (WarmupPeriod): 15.81ms elapsed, 15.54ms sim time, 1 ticks, 12355..12355.
+194.390625 Long frame (WarmupPeriod): 27.52ms elapsed, 1.87ms sim time, 1 ticks, 12441..12441.
+206.984375 Long frame (WarmupPeriod): 15.68ms elapsed, 15.43ms sim time, 1 ticks, 13247..13247.
+219.828125 Long frame (WarmupPeriod): 15.54ms elapsed, 15.21ms sim time, 1 ticks, 14069..14069.
+223.281250 Long frame (WarmupPeriod): 18.98ms elapsed, 18.76ms sim time, 1 ticks, 14290..14290.
+224.203125 Long frame (WarmupPeriod): 26.60ms elapsed, 1.58ms sim time, 1 ticks, 14349..14349.
+227.109375 Long frame (WarmupPeriod): 16.30ms elapsed, 15.95ms sim time, 1 ticks, 14535..14535.
+229.453125 Long frame (WarmupPeriod): 20.62ms elapsed, 20.41ms sim time, 1 ticks, 14685..14685.
+233.984375 Long frame (WarmupPeriod): 29.17ms elapsed, 1.60ms sim time, 1 ticks, 14975..14975.
+238.703125 Long frame (WarmupPeriod): 28.44ms elapsed, 1.57ms sim time, 1 ticks, 15277..15277.
+240.031250 Long frame (WarmupPeriod): 17.47ms elapsed, 17.04ms sim time, 1 ticks, 15362..15362.
+246.093750 Long frame (WarmupPeriod): 21.01ms elapsed, 1.84ms sim time, 1 ticks, 15750..15750.
+254.875000 Long frame (WarmupPeriod): 18.19ms elapsed, 17.96ms sim time, 1 ticks, 16312..16312.
+257.062500 Long frame (WarmupPeriod): 19.13ms elapsed, 18.84ms sim time, 1 ticks, 16452..16452.
+Server asked to sleep for 12.685ms, but plat time advanced by 4.914ms.  (We woke up 7.771ms early)
+SIG23:43:44 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из @event: 0
+23:43:44 [INFO] (plugin:Managin plugin) Некорректный игрок
+23:43:44 [INFO] (plugin:Managin plugin) False
+23:43:44 [INFO] (plugin:Managin plugin) False
+23:43:44 [INFO] (plugin:Managin plugin) True
+23:43:44 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из UserId: 0
+23:43:44 [WARN] (plugin:Managin plugin) Не удалось получить SteamID при дисконнекте
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[23:43:45.015] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

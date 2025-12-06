@@ -1,0 +1,75 @@
+21:47:05 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+r team 2
+Setting shared equipment for 914169935
+Equipping 0 in slot 8 for team 3
+Setting shared equipment for 914169935
+Equipping 0 in slot 18 for team 3
+120.296875 Long frame (RoundOver): 20.08ms elapsed, 1.96ms sim time, 1 ticks, 7699..7699.
+[#2138411367 UDP steamid:76561198407538532@5.3.162.141:61714 'AlphaPisos'] closed by peer (1002): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Steam Net connection #2138411367 UDP steamid:76561198407538532@5.3.162.141:61714 'AlphaPisos' closed by peer, reason 1002: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Netchan 'AlphaPisos' closed unexpectedly: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+CloseSteamNetConnection handle #2138411367 (userdata 0)
+Disassociating NetChan AlphaPisos @ 5.3.162.141:61714 (5.3.162.141:61714) from Steam Net Connection handle #2138411367 (userdata 0)
+Removing Steam Net Connection for 5.3.162.141:61714, handle #2138411367
+Disconnect client 'AlphaPisos' from server: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+L 09/04/2025 - 21:47:04: "AlphaPisos<3><[U:1:447272804]><TERRORIST>" disconnected (reason "NETWORK_DISCONNECT_DISCONNECT_BY_USER")
+L 09/04/2025 - 21:47:04: "AlphaPisos<3><[U:1:447272804]><TERRORIST>" triggered "Dropped_The_Bomb"
+L 09/04/2025 - 21:47:04: "AlphaPisos<3><[U:1:447272804]><TERRORIST>" [-1947 -965 -416] committed suicide with "world"
+Client 3 'AlphaPisos' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+SV:  Dropped client 'AlphaPisos' from server(2): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+L 09/04/2025 - 21:47:04: "AlphaPisos<3><STEAM_ID_PENDING><TERRORIST>" left buyzone with [ ]
+121.750000 Long frame (RoundOver): 171.45ms elapsed, 171.17ms sim time, 1 ticks, 7792..7792.
+Server asked to sleep for 13.410ms, but plat time advanced by 7.057ms.  (We woke up 6.353ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 3 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "674_de_nuke.dem":
+	Recording time 120.6,
+	Size 4422468 (572 per tick).
+	Animation data size 501321 (64 per tick).
+L 09/04/2025 - 21:47:05: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 09/04/2025 - 21:47:06: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched Event[21:47:06.463] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

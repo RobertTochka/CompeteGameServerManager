@@ -1,0 +1,65 @@
+21:30:00 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+Start"
+VProfLite started.
+[Tick 11584]['ИС' empty starved x1=15.6ms ping=9ms, loss in/out = 0.00%/0.00%] LATE Recv usercmd 4631.  Margin:  0.8ms net +-1 queue =-14.8 total
+[Tick 11590]['ИС' empty starved x4=62.5ms ping=9ms, loss in/out = 0.00%/0.00%] generating substitute command 4637 from 4637
+[Tick 11592]['ИС' empty starved x5=78.1ms ping=9ms, loss in/out = 0.00%/0.00%] LATE Recv usercmd 4635.  Margin: 12.6ms net +-3 queue =-34.3 total
+[Tick 11592]['ИС' empty starved x5=78.1ms ping=9ms, loss in/out = 0.00%/0.00%] LATE Recv usercmd 4636.  Margin: 12.5ms net +-2 queue =-18.7 total
+[Tick 11592]['ИС' empty starved x5=78.1ms ping=9ms, loss in/out = 0.00%/0.00%] LATE Recv usercmd 4637.  Margin: 12.5ms net +-1 queue = -3.1 total
+[#3295248488 UDP steamid:76561198874435663@45.8.88.247:59991 'ИС'] closed by peer (1002): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Steam Net connection #3295248488 UDP steamid:76561198874435663@45.8.88.247:59991 'ИС' closed by peer, reason 1002: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Netchan 'ИС' closed unexpectedly: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+CloseSteamNetConnection handle #3295248488 (userdata 1)
+Disassociating NetChan ИС @ 45.8.88.247:59991 (45.8.88.247:59991) from Steam Net Connection handle #3295248488 (userdata 1)
+Removing Steam Net Connection for 45.8.88.247:59991, handle #3295248488
+Disconnect client 'ИС' from server: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+L 08/30/2025 - 21:30:00: "ИС<1><[U:1:914169935]><CT>" disconnected (reason "NETWORK_DISCONNECT_DISCONNECT_BY_USER")
+L 08/30/2025 - 21:30:00: "ИС<1><[U:1:914169935]><CT>" [5576 -3488 -120] committed suicide with "world"
+L 08/30/2025 - 21:30:00: World triggered "SFUI_Notice_Round_Draw" (CT "0") (T "0")
+L 08/30/2025 - 21:30:00: Team "CT" scored "0" with "1" players
+L 08/30/2025 - 21:30:00: Team "TERRORIST" scored "0" with "1" players
+L 08/30/2025 - 21:30:00: MatchStatus: Team "CT" is unset.
+L 08/30/2025 - 21:30:00: MatchStatus: Team "TERRORIST" is unset.
+L 08/30/2025 - 21:30:00: MatchStatus: Score: 0:0 on map "aim_minecraft" RoundsPlayed: 0
+L 08/30/2025 - 21:30:00: World triggered "Round_End"
+Client 1 'ИС' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+SV:  Dropped client 'ИС' from server(2): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+183.062500 Long frame (RoundOver): 17.12ms elapsed, 16.85ms sim time, 1 ticks, 11716..11716.
+Server asked to sleep for 13.643ms, but plat time advanced by 2.626ms.  (We woke up 11.017ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "652_aim_minecraft.dem":
+	Recording time 175.9,
+	Size 3436445 (305 per tick).
+	Animation data size 422347 (37 per tick).
+L 08/30/2025 - 21:30:00: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 08/30/2025 - 21:30:01: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem[21:30:01.371] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

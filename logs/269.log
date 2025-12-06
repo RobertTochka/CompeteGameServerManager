@@ -1,0 +1,90 @@
+20ms elapsed, 0.10ms sim time, 1 ticks, 322..322.  (Last amnesty was 'TerminateRound', 3.16s ago)
+11.484375 UNEXPECTED LONG FRAME DETECTED: 29.09ms elapsed, 0.10ms sim time, 1 ticks, 735..735.
+18.812500 UNEXPECTED LONG FRAME DETECTED: 24.16ms elapsed, 0.10ms sim time, 1 ticks, 1204..1204.
+23.843750 UNEXPECTED LONG FRAME DETECTED: 33.09ms elapsed, 0.10ms sim time, 1 ticks, 1526..1526.
+66.953125 UNEXPECTED LONG FRAME DETECTED: 26.44ms elapsed, 0.09ms sim time, 1 ticks, 4285..4285.
+82.218750 UNEXPECTED LONG FRAME DETECTED: 23.44ms elapsed, 0.11ms sim time, 1 ticks, 5262..5262.
+90.500000 UNEXPECTED LONG FRAME DETECTED: 24.13ms elapsed, 0.10ms sim time, 1 ticks, 5792..5792.
+93.265625 UNEXPECTED LONG FRAME DETECTED: 25.93ms elapsed, 0.11ms sim time, 1 ticks, 5969..5969.
+97.062500 UNEXPECTED LONG FRAME DETECTED: 21.69ms elapsed, 0.10ms sim time, 1 ticks, 6212..6212.
+98.734375 UNEXPECTED LONG FRAME DETECTED: 25.82ms elapsed, 0.09ms sim time, 1 ticks, 6319..6319.
+101.937500 UNEXPECTED LONG FRAME DETECTED: 25.87ms elapsed, 0.11ms sim time, 1 ticks, 6524..6524.
+107.718750 UNEXPECTED LONG FRAME DETECTED: 25.30ms elapsed, 0.08ms sim time, 1 ticks, 6894..6894.
+125.875000 UNEXPECTED LONG FRAME DETECTED: 29.77ms elapsed, 0.10ms sim time, 1 ticks, 8056..8056.
+128.796875 UNEXPECTED LONG FRAME DETECTED: 40.35ms elapsed, 0.10ms sim time, 1 ticks, 8243..8243.
+133.000000 UNEXPECTED LONG FRAME DETECTED: 30.75ms elapsed, 0.09ms sim time, 1 ticks, 8512..8512.
+150.062500 UNEXPECTED LONG FRAME DETECTED: 35.34ms elapsed, 0.11ms sim time, 1 ticks, 9604..9604.
+171.953125 UNEXPECTED LONG FRAME DETECTED: 21.70ms elapsed, 0.09ms sim time, 1 ticks, 11005..11005.
+200.187500 UNEXPECTED LONG FRAME DETECTED: 37.24ms elapsed, 0.11ms sim time, 1 ticks, 12812..12812.
+217.000000 UNEXPECTED LONG FRAME DETECTED: 23.09ms elapsed, 0.09ms sim time, 1 ticks, 13888..13888.
+234.281250 UNEXPECTED LONG FRAME DETECTED: 43.76ms elapsed, 0.11ms sim time, 1 ticks, 14994..14994.
+242.625000 UNEXPECTED LONG FRAME DETECTED: 29.12ms elapsed, 0.10ms sim time, 1 ticks, 15528..15528.
+249.390625 UNEXPECTED LONG FRAME DETECTED: 40.22ms elapsed, 0.11ms sim time, 1 ticks, 15961..15961.
+250.484375 UNEXPECTED LONG FRAME DETECTED: 22.18ms elapsed, 0.11ms sim time, 1 ticks, 16031..16031.
+262.750000 UNEXPECTED LONG FRAME DETECTED: 23.51ms elapsed, 0.17ms sim time, 1 ticks, 16816..16816.
+271.765625 UNEXPECTED LONG FRAME DETECTED: 21.83ms elapsed, 0.10ms sim time, 1 ticks, 17393..17393.
+273.671875 UNEXPECTED LONG FRAME DETECTED: 38.70ms elapsed, 0.11ms sim time, 1 ticks, 17515..17515.
+274.875000 UNEXPECTED LONG FRAME DETECTED: 24.81ms elapsed, 0.10ms sim time, 1 ticks, 17592..17592.
+287.765625 UNEXPECTED LONG FRAME DETECTED: 23.78ms elapsed, 0.09ms sim time, 1 ticks, 18417..18417.
+291.078125 UNEXPECTED LONG FRAME DETECTED: 32.94ms elapsed, 0.09ms sim time, 1 ticks, 18629..18629.
+293.359375 UNEXPECTED LONG FRAME DETECTED: 29.13ms elapsed, 0.11ms sim time, 1 ticks, 18775..18775.
+321.500000 UNEXPECTED LONG FRAME DETECTED: 24.62ms elapsed, 0.09ms sim time, 1 ticks, 20576..20576.
+338.093750 UNEXPECTED LONG FRAME DETECTED: 20.37ms elapsed, 0.10ms sim time, 1 ticks, 21638..21638.
+359.343750 UNEXPECTED LONG FRAME DETECTED: 30.99ms elapsed, 0.09ms sim time, 1 ticks, 22998..22998.
+360.890625 UNEXPECTED LONG FRAME DETECTED: 26.14ms elapsed, 0.10ms sim time, 1 ticks, 23097..23097.
+364.312500 UNEXPECTED LONG FRAME DETECTED: 25.88ms elapsed, 0.10ms sim time, 1 ticks, 23316..23316.
+385.578125 UNEXPECTED LONG FRAME DETECTED: 25.18ms elapsed, 0.10ms sim time, 1 ticks, 24677..24677.
+401.703125 UNEXPECTED LONG FRAME DETECTED: 26.07ms elapsed, 0.11ms sim time, 1 ticks, 25709..25709.
+408.953125 UNEXPECTED LONG FRAME DETECTED: 27.30ms elapsed, 0.11ms sim time, 1 ticks, 26173..26173.
+412.343750 UNEXPECTED LONG FRAME DETECTED: 22.03ms elapsed, 0.12ms sim time, 1 ticks, 26390..26390.
+SIGTERM received while server hibernating.
+CHostStateMgr::QueueNewRequest( Quitting, 3 )
+HostStateRequest::Start(HSR_QUIT)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_d[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+ead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+Requested non-existent write path USRLOCAL!
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code 0

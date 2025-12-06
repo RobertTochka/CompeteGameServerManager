@@ -1,0 +1,2554 @@
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libengine2.so, got 0x55f8b98d1bc0
+Using breakpad crash handler
+Setting breakpad minidump AppID = 2347773
+Forcing breakpad minidump interfaces to load
+Looking up breakpad interfaces from steamclient
+Calling BreakpadMiniDumpSystemInit
+
+Console initialized.
+Steam AppId(730), BreakpadId(2347771)
+InitSteamLogin_Internal: Initializing breakpad.
+Steam Universe is invalid, possibly asking before Steam was successfully initialized.
+ResetBreakpadAppId: Universe is 0 (k_EUniverseInvalid)
+ResetBreakpadAppId: Setting dedicated server app id: 2347773
+Loaded libSDL3.so.0, got 0x55f8b99e3720
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libtier0.so, got 0x55f8b98bb8b0
+Visibility enabled.
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libfilesystem_stdio.so, got 0x55f8b99e3ef0
+USRLOCAL path not found!
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/liblocalize.so, got 0x55f8b99f7540
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/librendersystemempty.so, got 0x55f8b9a09a40
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libresourcesystem.so, got 0x55f8b9a1c360
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libschemasystem.so, got 0x55f8b9a2ec80
+Trying to set dxlevel (111) which is higher than the card can support (110)!
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libmaterialsystem2.so, got 0x55f8b9a41180
+---------------
+Path ID:             File Path:
+ADDONS               "/home/steam/cs2/game/csgo_addons/" 
+CONTENT              "/home/steam/cs2/content/csgo/addons/metamod/" 
+CONTENT              "/home/steam/cs2/content/csgo/" 
+CONTENT              "/home/steam/cs2/content/csgo_imported/" 
+CONTENT              "/home/steam/cs2/content/csgo_core/" 
+CONTENT              "/home/steam/cs2/content/core/" 
+CONTENTADDONS        "/home/steam/cs2/content/csgo_addons/" 
+CONTENTROOT          "/home/steam/cs2/content/" 
+DEFAULT_WRITE_PATH   "/home/steam/cs2/game/csgo/addons/metamod/" 
+EXECUTABLE_PATH      "/home/steam/cs2/game/bin/linuxsteamrt64/" 
+GAME                 "/home/steam/cs2/game/csgo/pak01.vpk" (vpk) /home/steam/cs2/game/csgo/pak01.vpk
+GAME                 "/home/steam/cs2/game/csgo_imported/pak01.vpk" (vpk) /home/steam/cs2/game/csgo_imported/pak01.vpk
+GAME                 "/home/steam/cs2/game/csgo_core/pak01.vpk" (vpk) /home/steam/cs2/game/csgo_core/pak01.vpk
+GAME                 "/home/steam/cs2/game/core/pak01.vpk" (vpk) /home/steam/cs2/game/core/pak01.vpk
+GAME                 "/home/steam/cs2/game/csgo/shaders_vulkan.vpk" (vpk) /home/steam/cs2/game/csgo/shaders_vulkan.vpk
+GAME                 "/home/steam/cs2/game/csgo_core/shaders_vulkan.vpk" (vpk) /home/steam/cs2/game/csgo_core/shaders_vulkan.vpk
+GAME                 "/home/steam/cs2/game/core/shaders_vulkan.vpk" (vpk) /home/steam/cs2/game/core/shaders_vulkan.vpk
+GAME                 "/home/steam/cs2/game/csgo/addons/metamod/" 
+GAME                 "/home/steam/cs2/game/csgo/" 
+GAME                 "/home/steam/cs2/game/csgo_imported/" 
+GAME                 "/home/steam/cs2/game/csgo_core/" 
+GAME                 "/home/steam/cs2/game/core/" 
+GAMEBIN              "/home/steam/cs2/game/csgo/addons/metamod/bin/linuxsteamrt64/" 
+GAMEBIN              "/home/steam/cs2/game/csgo/addons/metamod/bin/" 
+GAMEBIN              "/home/steam/cs2/game/csgo/bin/linuxsteamrt64/" 
+GAMEBIN              "/home/steam/cs2/game/csgo/bin/" 
+GAMEBIN              "/home/steam/cs2/game/csgo_imported/bin/linuxsteamrt64/" 
+GAMEBIN              "/home/steam/cs2/game/csgo_imported/bin/" 
+GAMEBIN              "/home/steam/cs2/game/csgo_core/bin/linuxsteamrt64/" 
+GAMEBIN              "/home/steam/cs2/game/csgo_core/bin/" 
+GAMEBIN              "/home/steam/cs2/game/core/bin/linuxsteamrt64/" 
+GAMEBIN              "/home/steam/cs2/game/core/bin/" 
+GAMEROOT             "/home/steam/cs2/game/" 
+MOD                  "/home/steam/cs2/game/csgo/pak01.vpk" (vpk) /home/steam/cs2/game/csgo/pak01.vpk
+MOD                  "/home/steam/cs2/game/csgo_imported/pak01.vpk" (vpk) /home/steam/cs2/game/csgo_imported/pak01.vpk
+MOD                  "/home/steam/cs2/game/csgo_core/pak01.vpk" (vpk) /home/steam/cs2/game/csgo_core/pak01.vpk
+MOD                  "/home/steam/cs2/game/csgo/" 
+MOD                  "/home/steam/cs2/game/csgo_imported/" 
+MOD                  "/home/steam/cs2/game/csgo_core/" 
+OFFICIAL_ADDONS      "/home/steam/cs2/game/csgo_community_addons/" 
+PLATFORM             "/home/steam/cs2/game/core/pak01.vpk" (vpk) /home/steam/cs2/game/core/pak01.vpk
+PLATFORM             "/home/steam/cs2/game/core/" 
+SHADER_SOURCE        "/home/steam/cs2/src/shaders/csgo/addons/metamod/" 
+SHADER_SOURCE        "/home/steam/cs2/src/shaders/csgo/" 
+SHADER_SOURCE        "/home/steam/cs2/src/shaders/csgo_imported/" 
+SHADER_SOURCE        "/home/steam/cs2/src/shaders/csgo_core/" 
+SHADER_SOURCE        "/home/steam/cs2/src/shaders/core/" 
+SHADER_SOURCE        "/home/steam/cs2/src/shaders/csgo_community_addons/" 
+SHADER_SOURCE_MOD    "/home/steam/cs2/src/shaders/csgo/addons/metamod/" 
+SHADER_SOURCE_ROOT   "/home/steam/cs2/src/shaders/" 
+command line arguments:
+-dedicated +hostport 27415 +map de_nuke sv_setsteamaccount CF96FF115AF2C82C9374A034FF18E719 -authkey AB4812231FDF1B99CDDE317137E0794D
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libmeshsystem.so, got 0x55f8b9a53ec0
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libworldrenderer.so, got 0x55f8b9a667e0
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libpulse_system.so, got 0x55f8b9a79520
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libvscript.so, got 0x55f8b9a8dae0
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libnetworksystem.so, got 0x55f8b9a9ffe0
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libanimationsystem.so, got 0x55f8b9ab4a00
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libvphysics2.so, got 0x55f8b9acb100
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libsoundsystem.so, got 0x55f8b9adda20
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libscenesystem.so, got 0x55f8b9af4960
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libv8system.so, got 0x55f8b9b0b480
+Network System Initialized
+MOD desires lightbinner GPU but is unsupported by HW (SupportsCompute=0 CubeMapArrays=0)
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libserver_valve.so, got (nil)
+ failed to dlopen "/home/steam/cs2/game/bin/linuxsteamrt64/libserver_valve.so" error=/home/steam/cs2/game/bin/linuxsteamrt64/libserver_valve.so: cannot open shared object file: No such file or directory
+ failed to dlopen "libserver_valve.so" error=libserver_valve.so: cannot open shared object file: No such file or directory
+ failed to dlopen /home/steam/cs2/game/bin/linuxsteamrt64/libserver_valve.so error=/home/steam/cs2/game/bin/linuxsteamrt64/libserver_valve.so: cannot open shared object file: No such file or directory
+Loaded libserver_valve.so, got (nil)
+ failed to dlopen libserver_valve.so error=libserver_valve.so: cannot open shared object file: No such file or directory
+Loaded /home/steam/cs2/game/csgo/addons/metamod/bin/linuxsteamrt64/libserver.so, got 0x55f8b9b2e350
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libengine2.so, got 0x55f8b98d1bc0
+Physics Console Communications is not initialized
+Loaded /home/steam/cs2/game/csgo/bin/linuxsteamrt64/libhost.so, got 0x55f8b9b5faf0
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libscenefilecache.so, got 0x55f8b9b73070
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libparticles.so, got 0x55f8b9b85990
+Loaded /home/steam/cs2/game/csgo/bin/linuxsteamrt64/libmatchmaking.so, got 0x55f8b9b99330
+[20:06:06.038] CSSharp: Initializing
+[20:06:06.039] CSSharp: CoreConfig loaded.
+[20:06:06.039] CSSharp: Auto-update is not currently supported on this platform.
+[20:06:06.093] CSSharp: Copying bytes from disk for /home/steam/cs2/game/bin/linuxsteamrt64/libengine2.so
+[20:06:06.518] CSSharp: Copying bytes from disk for /home/steam/cs2/game/bin/linuxsteamrt64/../../csgo/bin/linuxsteamrt64//libserver.so
+[20:06:06.641] CSSharp: Globals loaded.
+[20:06:06.701] CSSharp: Initialized GameSystem.
+[20:06:06.701] CSSharp: Loading .NET runtime...
+[20:06:06.701] CSSharp: Loading hostfxr from /home/steam/cs2/game/csgo/addons/counterstrikesharp/dotnet/host/fxr/8.0.3/libhostfxr.so
+[20:06:06.701] CSSharp: .NET Runtime Initialised.
+[20:06:06.701] CSSharp: Loading CSS API, Runtime Config: /home/steam/cs2/game/csgo/addons/counterstrikesharp/api/CounterStrikeSharp.API.runtimeconfig.json
+No .vcds loaded or no scenes/scenes.vrman
+GameTypes: missing mapgroupsSP entry for game type/mode (custom/custom).
+GameTypes: missing mapgroupsSP entry for game type/mode (cooperative/cooperative).
+GameTypes: missing mapgroupsSP entry for game type/mode (cooperative/coopmission).
+20:06:07 [INFO] (cssharp:Core) CounterStrikeSharp is starting up...
+20:06:07 [INFO] (cssharp:CoreConfig) Successfully loaded core configuration
+20:06:07 [INFO] (cssharp:GameDataProvider) Successfully loaded 44 game data entries from /home/steam/cs2/game/csgo/addons/counterstrikesharp/gamedata/gamedata.json
+20:06:07 [INFO] (cssharp:Core) Loading Admins from /home/steam/cs2/game/csgo/addons/counterstrikesharp/configs/admins.json
+20:06:07 [WARN] (cssharp:AdminManager) Admin data file not found. Skipping admin data load.
+20:06:07 [INFO] (cssharp:Core) Loading Admin Groups from /home/steam/cs2/game/csgo/addons/counterstrikesharp/configs/admin_groups.json
+Admin groups file not found. Skipping admin groups load.
+20:06:07 [INFO] (cssharp:Core) Loading Admin Command Overrides from /home/steam/cs2/game/csgo/addons/counterstrikesharp/configs/admin_overrides.json
+Admin command overrides file not found. Skipping admin command overrides load.
+20:06:07 [INFO] (cssharp:PluginContext) Loading plugin CS2TestPlugin
+20:06:07 [INFO] (plugin:) УДАЛЕННЫЙ ХОСТ - compete.wtf
+20:06:07 [INFO] (plugin:Managin plugin) ============CS2TestPlugin is loaded============
+20:06:07 [INFO] (plugin:Managin plugin) Применение стандартного конфига
+Инициализация сервера
+Попытка получения конфига
+20:06:07 [INFO] (plugin:Managin plugin) ================Первая карта - de_mirage
+20:06:07 [INFO] (cssharp:PluginContext) Finished loading plugin Managin plugin
+Инициализация сервера завершена
+[20:06:07.858] CSSharp: CounterStrikeSharp.API Loaded Successfully.
+[20:06:07.858] CSSharp: Hooks added.
+dlopen failed trying to load:
+steamclient.so
+with error:
+steamclient.so: cannot open shared object file: No such file or directory
+[S_API] SteamAPI_Init(): Loaded '/root/.steam/sdk64/steamclient.so' OK.  (First tried local 'steamclient.so')
+[META] Loaded 1 plugin.
+Event System loaded 94 events from file: vpk:/home/steam/cs2/game/core/pak01.vpk:resource/core.gameevents.
+Event System loaded 50 events from file: vpk:/home/steam/cs2/game/csgo/pak01.vpk:resource/game.gameevents.
+Event System loaded 146 events from file: vpk:/home/steam/cs2/game/csgo/pak01.vpk:./resource/mod.gameevents.
+CEntitySystem::BuildEntityNetworking (parallel build of server) took 92.436 msecs for 204 out of 285 classes
+[STARTUP] {4.666} server module init ok
+Failed loading resource "animation/skeletons/egg/pristine_egg_view.vnmskel_c" (ERROR_FILEOPEN: File not found)
+CHostStateMgr::QueueNewRequest( Idle (console), 1 )
+Source2Init OK
+HostStateRequest::Start(HSR_IDLE):  loop(console) id(1) addons() desc(Idle (console))
+SwitchToLoop console requested:  id [1] addons []
+Host activate: Idle (console)
+Loading map "de_nuke"
+CHostStateMgr::QueueNewRequest( Loading (de_nuke), 2 )
+Unknown command 'sv_minupdaterate'!
+Unknown command 'sv_maxupdaterate'!
+Unknown command 'tv_snapshotrate'!
+Unknown command 'tv_snapshotrate1'!
+Unknown command 'sv_maxusrcmdprocessticks'!
+Unknown command 'sv_max_dropped_packets_to_process'!
+Unknown command 'sv_qmm_record_delay_safe_sec'!
+Unknown command 'sv_qmm_disconnect_grace_time'!
+Unknown command 'sv_damage_print_enable'!
+Unknown command 'sv_qmm_abort_match_missing_player'!
+Unknown command 'sv_occlude_players'!
+Unknown command 'sv_force_transmit_players'!
+Unknown command 'sv_holiday_mode'!
+Server logging enabled.
+Unknown command 'sv_competitive_official_5v5'!
+Unknown command 'sv_maxcmdrate'!
+Unknown command 'sv_mincmdrate'!
+L 08/18/2025 - 20:06:09: server_cvar: "tv_advertise_watchable" "***PROTECTED***"
+Unknown command 'tv_relaytextchat'!
+Writing cfg/banned_user.cfg.
+Writing cfg/banned_ip.cfg.
+Can't changelevel, server not in a map
+HostStateRequest::Start(HSR_GAME):  loop(levelload) id(2) addons() desc(Loading (de_nuke))
+SwitchToLoop levelload requested:  id [2] addons []
+SV:  Level loading started for 'de_nuke'
+CL:  CLoopModeLevelLoad::MaybeSwitchToGameLoop switching to "game" loopmode with addons ()
+SwitchToLoop game requested:  id [2] addons []
+SteamGameServer_Init()
+Setting breakpad minidump AppID = 730
+SteamInternal_SetMinidumpSteamID:  Caching Steam ID:  76561197960265728 [API loaded yes]
+SteamInternal_SetMinidumpSteamID:  Setting Steam ID:  76561197960265728
+Looking up breakpad interfaces from steamclient
+Calling BreakpadMiniDumpSystemInit
+SteamInternal_SetMinidumpSteamID:  Caching Steam ID:  76561197960265728 [API loaded yes]
+SteamInternal_SetMinidumpSteamID:  Setting Steam ID:  76561197960265728
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+Setting breakpad minidump AppID = 2347773
+Steam Universe valid after having been requested when invalid.  Universe is now 1
+ResetBreakpadAppId: Universe is 1 (k_EUniversePublic)
+ResetBreakpadAppId: Setting dedicated server app id: 2347773
+SteamGameServer_Init() OK, logging on to Steam
+****************************************************
+*                                                  *
+*  No Steam account token was specified.           *
+*  Logging into anonymous game server account.     *
+*  Connections will be restricted to LAN only.     *
+*                                                  *
+*  To create a game server account go to           *
+*  http://steamcommunity.com/dev/managegameservers *
+*                                                  *
+****************************************************
+CNetworkSystem::InitGameServer: SteamGameServerNetworking() OK
+Initialized low level socket/threading support.
+Set SteamNetworkingSockets P2P_STUN_ServerList to '' as per SteamNetworkingSocketsSerialized
+CNetworkGameServerBase::SetServerState (ss_dead -> ss_waitingforgamesessionmanifest)
+SV:  maxplayers set to 64
+Server logging data to file logs/2025_08_18_200609.log
+L 08/18/2025 - 20:06:09: Log file started (file "logs/2025_08_18_200609.log") (game "csgo") (version "10521")
+L 08/18/2025 - 20:06:09: Loading map "de_nuke"
+L 08/18/2025 - 20:06:09: server cvars start
+L 08/18/2025 - 20:06:09: "tv_enable_dynamic" = "false"
+L 08/18/2025 - 20:06:09: "tv_enable" = "true"
+L 08/18/2025 - 20:06:09: "tv_enable1" = "true"
+L 08/18/2025 - 20:06:09: "sv_cheats" = "false"
+L 08/18/2025 - 20:06:09: "sv_debug_overlays_broadcast" = "false"
+L 08/18/2025 - 20:06:09: "sv_voiceenable" = "true"
+L 08/18/2025 - 20:06:09: "sv_password" = ""
+L 08/18/2025 - 20:06:09: "sv_tags" = ""
+L 08/18/2025 - 20:06:09: "sv_steamgroup" = ""
+L 08/18/2025 - 20:06:09: "tv_password" = ""
+L 08/18/2025 - 20:06:09: "tv_password1" = ""
+L 08/18/2025 - 20:06:09: "tv_advertise_watchable" = "true"
+L 08/18/2025 - 20:06:09: "tv_relaypassword" = ""
+L 08/18/2025 - 20:06:09: "sv_alltalk" = "false"
+L 08/18/2025 - 20:06:09: "sv_noclipfriction" = "4.000000"
+L 08/18/2025 - 20:06:09: "sv_specaccelerate" = "5.000000"
+L 08/18/2025 - 20:06:09: "sv_specspeed" = "1200.000000"
+L 08/18/2025 - 20:06:09: "sv_specnoclip" = "true"
+L 08/18/2025 - 20:06:09: "sv_maxspeed" = "320.000000"
+L 08/18/2025 - 20:06:09: "sv_accelerate" = "5.500000"
+L 08/18/2025 - 20:06:09: "sv_airaccelerate" = "12.000000"
+L 08/18/2025 - 20:06:09: "sv_wateraccelerate" = "10.000000"
+L 08/18/2025 - 20:06:09: "sv_waterfriction" = "1.000000"
+L 08/18/2025 - 20:06:09: "sv_footsteps" = "1.000000"
+L 08/18/2025 - 20:06:09: "sv_rollspeed" = "200.000000"
+L 08/18/2025 - 20:06:09: "sv_rollangle" = "0.000000"
+L 08/18/2025 - 20:06:09: "sv_friction" = "5.200000"
+L 08/18/2025 - 20:06:09: "sv_bounce" = "0.000000"
+L 08/18/2025 - 20:06:09: "sv_stepsize" = "18.000000"
+L 08/18/2025 - 20:06:09: "sv_mover_pogofrequency" = "10.000000"
+L 08/18/2025 - 20:06:09: "sv_mover_pogodampingratio" = "1.000000"
+L 08/18/2025 - 20:06:09: "sv_mover_maxslope" = "0.700000"
+L 08/18/2025 - 20:06:09: "r_JeepViewDampenFreq" = "7.000000"
+L 08/18/2025 - 20:06:09: "r_JeepViewDampenDamp" = "1.000000"
+L 08/18/2025 - 20:06:09: "r_JeepViewZHeight" = "10.000000"
+L 08/18/2025 - 20:06:09: "r_AirboatViewDampenFreq" = "7.000000"
+L 08/18/2025 - 20:06:09: "r_AirboatViewDampenDamp" = "1.000000"
+L 08/18/2025 - 20:06:09: "r_AirboatViewZHeight" = "0.000000"
+L 08/18/2025 - 20:06:09: "sv_allchat" = "true"
+L 08/18/2025 - 20:06:09: "buddha" = "false"
+L 08/18/2025 - 20:06:09: "buddha_ignore_bots" = "false"
+L 08/18/2025 - 20:06:09: "buddha_reset_hp" = "1"
+L 08/18/2025 - 20:06:09: "mp_teamplay" = "false"
+L 08/18/2025 - 20:06:09: "mp_forcerespawn" = "true"
+L 08/18/2025 - 20:06:09: "decalfrequency" = "10.000000"
+L 08/18/2025 - 20:06:09: "mp_friendlyfire" = "false"
+L 08/18/2025 - 20:06:09: "sv_stopspeed" = "80.000000"
+L 08/18/2025 - 20:06:09: "sv_noclipaccelerate" = "5.000000"
+L 08/18/2025 - 20:06:09: "sv_noclipspeed" = "1200.000000"
+L 08/18/2025 - 20:06:09: "mp_fadetoblack" = "false"
+L 08/18/2025 - 20:06:09: "mp_weaponstay" = "false"
+L 08/18/2025 - 20:06:09: "sv_autobuyammo" = "false"
+L 08/18/2025 - 20:06:09: "mp_promoted_item_enabled" = "false"
+L 08/18/2025 - 20:06:09: "sv_accelerate_use_weapon_speed" = "true"
+L 08/18/2025 - 20:06:09: "sv_accelerate_debug_speed" = "false"
+L 08/18/2025 - 20:06:09: "cash_team_terrorist_win_bomb" = "3500"
+L 08/18/2025 - 20:06:09: "cash_team_elimination_hostage_map_t" = "1000"
+L 08/18/2025 - 20:06:09: "cash_team_elimination_hostage_map_ct" = "2000"
+L 08/18/2025 - 20:06:09: "cash_team_elimination_bomb_map" = "3250"
+L 08/18/2025 - 20:06:09: "cash_team_win_by_time_running_out_hostage" = "3250"
+L 08/18/2025 - 20:06:09: "cash_team_win_by_time_running_out_bomb" = "3250"
+L 08/18/2025 - 20:06:09: "cash_team_win_by_defusing_bomb" = "3250"
+L 08/18/2025 - 20:06:09: "cash_team_win_by_hostage_rescue" = "3500"
+L 08/18/2025 - 20:06:09: "cash_team_loser_bonus" = "1400"
+L 08/18/2025 - 20:06:09: "cash_team_loser_bonus_consecutive_rounds" = "500"
+L 08/18/2025 - 20:06:09: "cash_team_winner_bonus_consecutive_rounds" = "0"
+L 08/18/2025 - 20:06:09: "cash_team_rescued_hostage" = "0"
+L 08/18/2025 - 20:06:09: "cash_team_hostage_alive" = "0"
+L 08/18/2025 - 20:06:09: "cash_team_planted_bomb_but_defused" = "600"
+L 08/18/2025 - 20:06:09: "cash_team_hostage_interaction" = "500"
+L 08/18/2025 - 20:06:09: "cash_team_bonus_shorthanded" = "0"
+L 08/18/2025 - 20:06:09: "cash_player_killed_teammate" = "-300"
+L 08/18/2025 - 20:06:09: "cash_player_killed_enemy_factor" = "1.000000"
+L 08/18/2025 - 20:06:09: "cash_player_killed_enemy_default" = "300"
+L 08/18/2025 - 20:06:09: "cash_player_bomb_planted" = "300"
+L 08/18/2025 - 20:06:09: "cash_player_bomb_defused" = "300"
+L 08/18/2025 - 20:06:09: "cash_player_rescued_hostage" = "1000"
+L 08/18/2025 - 20:06:09: "cash_player_interact_with_hostage" = "150"
+L 08/18/2025 - 20:06:09: "cash_player_damage_hostage" = "-30"
+L 08/18/2025 - 20:06:09: "cash_player_killed_hostage" = "-1000"
+L 08/18/2025 - 20:06:09: "cash_player_respawn_amount" = "0"
+L 08/18/2025 - 20:06:09: "cash_player_get_killed" = "0"
+L 08/18/2025 - 20:06:09: "cash_team_per_dead_enemy" = "50"
+L 08/18/2025 - 20:06:09: "sv_competitive_minspec" = "true"
+L 08/18/2025 - 20:06:09: "mp_teammates_are_enemies" = "false"
+L 08/18/2025 - 20:06:09: "mp_buy_anywhere" = "0"
+L 08/18/2025 - 20:06:09: "mp_buy_during_immunity" = "0"
+L 08/18/2025 - 20:06:09: "sv_kick_ban_duration" = "15.000000"
+L 08/18/2025 - 20:06:09: "sv_deadtalk" = "false"
+L 08/18/2025 - 20:06:09: "sv_spec_hear" = "4"
+L 08/18/2025 - 20:06:09: "mp_c4timer" = "40"
+L 08/18/2025 - 20:06:09: "mp_roundtime" = "5.000000"
+L 08/18/2025 - 20:06:09: "mp_roundtime_hostage" = "0.000000"
+L 08/18/2025 - 20:06:09: "mp_roundtime_defuse" = "0.000000"
+L 08/18/2025 - 20:06:09: "mp_team_intro_time" = "6.500000"
+L 08/18/2025 - 20:06:09: "mp_freezetime" = "6"
+L 08/18/2025 - 20:06:09: "mp_limitteams" = "2"
+L 08/18/2025 - 20:06:09: "mp_timelimit" = "0.000000"
+L 08/18/2025 - 20:06:09: "mp_fraglimit" = "0"
+L 08/18/2025 - 20:06:09: "nextmode" = ""
+L 08/18/2025 - 20:06:09: "nextlevel" = ""
+L 08/18/2025 - 20:06:09: "sv_teamid_overhead_always_prohibit" = "false"
+L 08/18/2025 - 20:06:09: "sv_show_team_equipment_prohibit" = "false"
+L 08/18/2025 - 20:06:09: "sv_teamid_overhead" = "true"
+L 08/18/2025 - 20:06:09: "mp_autoteambalance" = "true"
+L 08/18/2025 - 20:06:09: "mp_maxrounds" = "0"
+L 08/18/2025 - 20:06:09: "mp_winlimit" = "0"
+L 08/18/2025 - 20:06:09: "mp_tournament" = "false"
+L 08/18/2025 - 20:06:09: "sv_gravity" = "800.000000"
+L 08/18/2025 - 20:06:09: "sv_vote_issue_kick_allowed" = "true"
+L 08/18/2025 - 20:06:09: "sv_vote_kick_ban_duration" = "15.000000"
+L 08/18/2025 - 20:06:09: "sv_vote_issue_loadbackup_allowed" = "true"
+L 08/18/2025 - 20:06:09: "sv_vote_issue_loadbackup_spec_only" = "false"
+L 08/18/2025 - 20:06:09: "sv_vote_issue_pause_match_spec_only" = "true"
+L 08/18/2025 - 20:06:09: "metamod_version" = "2.0.0-dev+1364"
+L 08/18/2025 - 20:06:09: server cvars end
+Created poll group for socket 'server'
+SDR RelayNetworkStatus:  avail=Attempting  config=Attempting  anyrelay=Not Attempted   (Attempt #1 to fetch config (only-if-cached) from https:/[20:06:09.352] CSSharp: CGameSystem::BuildGameSessionManifest
+[S_API FAIL] Tried to access Steam interface SteamUser023 before SteamAPI_Init succeeded.
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+/api.steampowered.com/ISteamApps/GetSDRConfig/v1?appid=730)
+AuthStatus (invalid):  Waiting  (Waiting for Steam login)
+Network socket 'server' opened on port 27415
+Initializing CSGO VScript Game System
+SV:  Executing server defaults
+SV:  Executing dedicated server config file
+[STARTUP] {5.960} created game rules
+GameTypes: could not find matching game mode value of "" in any game type.
+SV:  CGameRulesGameSystem::GameInit installed game rules
+LoadResponseSystem scripts/talker/response_rules.vrr - Start
+CResponseSystem:  scripts/talker/response_rules.vrr (7681 rules, 811 criteria, and 7681 responses)
+LoadResponseSystem scripts/talker/response_rules.vrr - Finish
+CPlayerVoiceListener::GameInit()
+Entry player was not found in surfaceproperties_footsteps.txt
+execing server_default.cfg
+execing server.cfg
+execing gamemode_competitive.cfg
+exec: couldn't exec '{*}cfg/gamemode_competitive_server.cfg', unable to read file
+L 08/18/2025 - 20:06:09: server_cvar: "cash_player_interact_with_hostage" "300"
+L 08/18/2025 - 20:06:09: server_cvar: "cash_team_elimination_hostage_map_t" "3000"
+L 08/18/2025 - 20:06:09: server_cvar: "cash_team_elimination_hostage_map_ct" "3000"
+L 08/18/2025 - 20:06:09: server_cvar: "cash_team_hostage_interaction" "600"
+L 08/18/2025 - 20:06:09: server_cvar: "cash_team_bonus_shorthanded" "1000"
+L 08/18/2025 - 20:06:09: server_cvar: "cash_team_rescued_hostage" "600"
+L 08/18/2025 - 20:06:09: server_cvar: "cash_team_win_by_defusing_bomb" "3500"
+L 08/18/2025 - 20:06:09: server_cvar: "cash_team_win_by_hostage_rescue" "2900"
+L 08/18/2025 - 20:06:09: server_cvar: "mp_freezetime" "15"
+L 08/18/2025 - 20:06:09: server_cvar: "mp_friendlyfire" "true"
+L 08/18/2025 - 20:06:09: server_cvar: "mp_maxrounds" "24"
+L 08/18/2025 - 20:06:09: server_cvar: "mp_roundtime" "1.920000"
+L 08/18/2025 - 20:06:09: server_cvar: "mp_roundtime_hostage" "1.920000"
+L 08/18/2025 - 20:06:09: server_cvar: "mp_roundtime_defuse" "1.920000"
+L 08/18/2025 - 20:06:09: server_cvar: "sv_deadtalk" "true"
+Unknown command 'mp_weapons_glow_on_ground'!
+Unknown command 'sv_gameinstructor_enable'!
+Model models/props/crates/csgo_drop_crate_wildfire.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_revolver.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_shadow.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_bloodhound.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_chroma2.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_chroma.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_vanguard.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_breakout.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_huntsman.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_phoenix.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_armsdeal3.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_winteroffensive.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_bravo.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_armsdeal2.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_armsdeal1.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_hydra.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_32.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_31.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_30.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_spectrum.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_29.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_28.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_27.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_26.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_25.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_24.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_23.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_glove.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_22.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_dangerzone.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_gamma2.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_gamma.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_chroma3.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_horizon.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_clutch.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_spectrum2.vmdl: sequence/animation name collision found "tools_preview"
+SV:  Spawn Server: de_nuke
+CSource2Server::ApplyGameSettings game settings payload received:
+  ::ExecGameTypeCfg {
+    map {
+      mapname de_nuke
+    }
+    launchoptions {
+      sv_setsteamaccount CF96FF115AF2C82C9374A034FF18E719
+      levelname de_nuke
+      mode dedicated
+      loadmap int( 1 = 0x1 )
+      changelevel int( 0 = 0x0 )
+      map de_nuke
+      mapgroup 
+      requires_attr 
+      requires_attr_value int( -1 = 0xFFFFFFFF )
+      requires_attr_reward 
+      reward_drop_list int( -1 = 0xFFFFFFFF )
+      numSlots int( 10 = 0xA )
+      c_game_type int( 0 = 0x0 )
+      c_game_mode int( 1 = 0x1 )
+      default_game_type int( 0 = 0x0 )
+      default_game_mode int( 0 = 0x0 )
+      ct_arms models/weapons/ct_arms_fbi.vmdl
+      t_arms models/weapons/t_arms_phoenix.vmdl
+      ct_models {
+         ctm_swat_variante
+         ctm_swat_variantf
+         ctm_swat_variantg
+         ctm_swat_varianth
+         ctm_swat_varianti
+      }
+      t_models {
+         tm_phoenix
+         tm_phoenix_variantA
+         tm_phoenix_variantB
+         tm_phoenix_variantC
+         tm_phoenix_variantD
+      }
+    }
+  }
+CNetworkGameServerBase::SetServerState (ss_waitingforgamesessionmanifest -> ss_loading)
+L 08/18/2025 - 20:06:12: Started:  ""
+SV:  Connection to Steam servers successful.
+SV:  ServerSteamID=[A:1:2179570694:46759] (90272823102774278).
+[STARTUP] {9.444} logged on to Steam
+Got SDR network config.  Loaded revision 1753321443 OK
+SDR RelayNetworkStatus:  avail=Not Attempted  config=OK  anyrelay=Not Attempted   (No need for SDR client network access)
+Waited 4.8ms for SteamNetworkingSockets lock [Internal_SDR_LISTEN_PORT]
+Gameserver logged on to Steam, assigned identity steamid:90272823102774278
+AuthStatus (steamid:90272823102774278):  Attempting  (Requesting cert)
+Set SteamNetworkingSockets P2P_STUN_ServerList to '162.254.198.46:3478' as per SteamNetworkingSocketsSerialized
+SV:  VAC secure mode is activated.
+texturebase.cpp(3526):ResourceHandleToData( maps/de_nuke/lightmaps/direct_light_shadows.vtex ) failed! Falling back to error texture!
+texturebase.cpp(3526):ResourceHandleToData( maps/de_nuke/lightmaps/irradiance.vtex ) failed! Falling back to error texture!
+texturebase.cpp(3526):ResourceHandleToData( maps/de_nuke/lightmaps/directional_irradiance.vtex ) failed! Falling back to error texture!
+CWorldRendererMgr::ServiceWorldRequests long frame: 78.459232ms
+AuthStatus (steamid:90272823102774278):  OK  (OK)
+Certificate expires in 48h00m at 1755709572 (current time 1755536772), will renew in 46h00m
+Failed loading resource "maps/prefabs/misc/terrorist_team_intro_variant2/world_visibility.vvis_c" (ERROR_FILEOPEN: File not found)
+texturebase.cpp(3526):ResourceHandleToData( maps/prefabs/de_nuke/de_nuke_skybox02/lightmaps/direct_light_shadows.vtex ) failed! Falling back to error texture!
+texturebase.cpp(3526):ResourceHandleToData( maps/prefabs/de_nuke/de_nuke_skybox02/lightmaps/irradiance.vtex ) failed! Falling back to error texture!
+texturebase.cpp(3526):ResourceHandleToData( maps/prefabs/de_nuke/de_nuke_skybox02/lightmaps/directional_irradiance.vtex ) failed! Falling back to error texture!
+GC Connection established for server version 2000598, instance idx 1
+[STARTUP] {9.867} activated session on GC
+CNetworkGameServerBase::SetServerState (ss_loading -> ss_active)
+SV:  IGameSystem::LoopActivateAllSystems {
+HO:  IGameSystem::LoopActivateAllSystems {
+HO:  } IGameSystem::LoopActivateAllSystems done
+SV:  } IGameSystem::LoopActivateAllSystems done
+Created physics for de_nuke
+CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+SV:  64 player server started
+CSource2Server::GameServerSteamAPIActivated()
+CNetworkGameServerBase::SetServerState (ss_dead -> ss_waitingforgamesessionmanifest)
+HLTV:maxplayers set to 64
+Created poll group for socket 'hltv'
+Cannot create listen socket.  Failed to bind socket.  Error code 0x00000062.
+Cannot create listen socket.  Failed to bind socket.  Error code 0x00000062.
+Failed to open UDP network socket 'hltv'
+Starting SourceTV server listening on port 0, type non-relay
+GOTV[1] must be explicitly enabled (with -addhltv1) on this server. tv_enable1 0 to hide this message
+L 08/18/2025 - 20:06:13: "SourceTV<0><BOT><>" connected, address "(unknown)"
+ClientPutInServer create new player controller [SourceTV]
+L 08/18/2025 - 20:06:13: "SourceTV<0><BOT><>" entered the game
+[SourceTV] cl_interp_ratio='', LerpTime=0
+L 08/18/2025 - 20:06:13: "Krikey<1><BOT><>" connected, address "(unknown)"
+ClientPutInServer create new player controller [Krikey]
+L 08/18/2025 - 20:06:13: "Krikey<1><BOT><>" entered the game
+[Krikey] cl_interp_ratio='', LerpTime=0
+"Krikey<1><BOT><Unassigned>" ChangeTeam() CTMDBG , team 0, req team 2 willSwitch 0, 1.33 
+L 08/18/2025 - 20:06:13: "Krikey<1><BOT>" switched from team <Unassigned> to <TERRORIST>
+L 08/18/2025 - 20:06:13: World triggered "Game_Commencing"
+L 08/18/2025 - 20:06:13: "Krikey<1><BOT><TERRORIST>" picked up "knife"
+L 08/18/2025 - 20:06:13: "Krikey<1><BOT><TERRORIST>" picked up "glock"
+L 08/18/2025 - 20:06:13: "Jaques<2><BOT><>" connected, address "(unknown)"
+ClientPutInServer create new player controller [Jaques]
+L 08/18/2025 - 20:06:13: "Jaques<2><BOT><>" entered the game
+[Jaques] cl_interp_ratio='', LerpTime=0
+"Jaques<2><BOT><Unassigned>" ChangeTeam() CTMDBG , team 0, req team 3 willSwitch 0, 1.33 
+L 08/18/2025 - 20:06:13: "Jaques<2><BOT>" switched from team <Unassigned> to <CT>
+L 08/18/2025 - 20:06:13: "Jaques<2><BOT><CT>" picked up "knife"
+L 08/18/2025 - 20:06:13: "Jaques<2><BOT><CT>" picked up "hkp2000"
+Host activate: Loading (de_nuke)
+"SourceTV<0><BOT><Unassigned>" OnPreResetRound => CTMDBG, team 0  will switch 0 1.34 
+"Krikey<1><BOT><TERRORIST>" OnPreResetRound => CTMDBG, team 2  will switch 0 1.34 
+"Jaques<2><BOT><CT>" OnPreResetRound => CTMDBG, team 3  will switch 0 1.34 
+Using spawn points configuration 0xB1608298
+L 08/18/2025 - 20:06:13: Starting Freeze period
+L 08/18/2025 - 20:06:13: JSON_BEGIN{
+L 08/18/2025 - 20:06:13: "name": "round_stats",
+L 08/18/2025 - 20:06:13: "round_number" : "1",
+L 08/18/2025 - 20:06:13: "score_t" : "0",
+L 08/18/2025 - 20:06:13: "score_ct" : "0",
+L 08/18/2025 - 20:06:13: "map" : "de_nuke",
+L 08/18/2025 - 20:06:13: "server" : "Counter-Strike 2",
+L 08/18/2025 - 20:06:13: "fields" : "             accountid,   team,  money,  kills, deaths,assists,    dmg,    hsp,    kdr,    adr,    mvp,     ef,     ud,     3k,     4k,     5k,clutchk, firstk,pistolk,sniperk, blindk,  bombk,firedmg,uniquek,  dinks,chickenk"
+L 08/18/2025 - 20:06:13: "players" : {
+L 08/18/2025 - 20:06:13: "player_0" : "                   0,      0,  16000,      0,      0,      0,      0,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0"
+L 08/18/2025 - 20:06:13: "player_1" : "                   0,      2,  16000,      0,      0,      0,      0,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0"
+L 08/18/2025 - 20:06:13: "player_2" : "                   0,      3,  16000,      0,      0,      0,      0,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0"
+L 08/18/2025 - 20:06:13: }}JSON_END
+L 08/18/2025 - 20:06:13: "Krikey<1><BOT><TERRORIST>" picked up "knife"
+L 08/18/2025 - 20:06:13: "Krikey<1><BOT><TERRORIST>" picked up "glock"
+L 08/18/2025 - 20:06:13: "Jaques<2><BOT><CT>" picked up "knife"
+L 08/18/2025 - 20:06:13: "Jaques<2><BOT><CT>" picked up "hkp2000"
+L 08/18/2025 - 20:06:13: World triggered "Match_Start" on "de_nuke"
+L 08/18/2025 - 20:06:13: MatchStatus: Team "CT" is unset.
+L 08/18/2025 - 20:06:13: MatchStatus: Team "TERRORIST" is unset.
+L 08/18/2025 - 20:06:13: MatchStatus: Score: 0:0 on map "de_nuke" RoundsPlayed: -1
+SourceTV[0] broadcast active.
+1.343750 Long frame (WarmupPeriod): 43.30ms elapsed, 42.97ms sim time, 1 ticks, 86..86.
+L 08/18/2025 - 20:06:15: World triggered "Warmup_Start"
+Accepting Steam Net connection #308847792 UDP steamid:76561199180617881@77.45.229.235:56668
+Sending S2C_CHALLENGE [0 auth 3] to 77.45.229.235:56668
+Receiving C2S_CONNECT [protocol 14095 0 auth 3] from 77.45.229.235:56668
+CNetworkGameServerBase::ConnectClient( name='[DM]QDAST', remote='77.45.229.235:56668' )
+Creating NetChan for user 3 '[DM]QDAST' @ 77.45.229.235:56668
+Associating NetChan [DM]QDAST @ 77.45.229.235:56668 (77.45.229.235:56668) with Steam Net Connection handle #308847792 (userdata 0)
+CServerSideClientBase::Connect( name='[DM]QDAST', userid=3, fake=0, connectiontypeflags=4, chan->addr=77.45.229.235:56668 )
+Client 3 '[DM]QDAST' signon state SIGNONSTATE_NONE -> SIGNONSTATE_CONNECTED
+L 08/18/2025 - 20:06:17: "[DM]QDAST<3><[U:1:1220352153]><>" connected, address "77.45.229.235:56668"
+Sending S2C_CONNECTION to 77.45.229.235:56668 [addons:'']
+Client #3 "[DM]QDAST" connected @ 77.45.229.235:56668
+Sending S2C_CONNECTION to 77.45.229.235:56668 [addons:'']
+ClientPutInServer create new player controller [[DM]QDAST]
+Client 3 '[DM]QDAST' setting rate to 786432
+[[DM]QDAST] cl_interp_ratio='0', LerpTime=0
+Client 3 '[DM]QDAST' signon state SIGNONSTATE_CONNECTED -> SIGNONSTATE_NEW
+Client 3 '[DM]QDAST' signon state SIGNONSTATE_NEW -> SIGNONSTATE_PRESPAWN
+Client 3 '[DM]QDAST' signon state SIGNONSTATE_PRESPAWN -> SIGNONSTATE_SPAWN
+SV:  "[DM]QDAST<3><[U:1:1220352153]><>" STEAM USERID validated
+L 08/18/2025 - 20:06:18: "[DM]QDAST<3><[U:1:1220352153]><>" STEAM USERID validated
+Setting shared equ20:06:24 [INFO] (plugin:Managin plugin) Применение конфига для разминки
+ipment for 1220352153
+Equipping 0 in slot 4 for team 2
+Setting shared equipment for 1220352153
+Equipping 0 in slot 14 for team 2
+Setting shared equipment for 1220352153
+Equipping 0 in slot 2 for team 3
+Setting shared equipment for 1220352153
+Equipping 0 in slot 4 for team 3
+Setting shared equipment for 1220352153
+Equipping 0 in slot 8 for team 3
+Setting shared equipment for 1220352153
+Equipping 0 in slot 15 for team 3
+'Jaques' took 18.0ms to execute 1 commands, backlog is 0 commands
+7.140625 Long frame (WarmupPeriod): 19.91ms elapsed, 19.68ms sim time, 1 ticks, 457..457.
+Client 3 '[DM]QDAST' signon state SIGNONSTATE_SPAWN -> SIGNONSTATE_FULL
+L 08/18/2025 - 20:06:24: "[DM]QDAST<3><[U:1:1220352153]><>" entered the game
+SV:  Sending full update to client [DM]QDAST (reason:  initial update)
+[DM]QDAST @ 77.45.229.235:56668:  NetChan Setting Timeout to 20.00 seconds
+sv_reliableavatardata: fatal error -- Cannot read required default image file 'avatars/default.png'
+
+"[DM]QDAST<3><[U:1:1220352153]><Unassigned>" ChangeTeam() CTMDBG , team 0, req team 3 willSwitch 0, 12.59 
+L 08/18/2025 - 20:06:24: "[DM]QDAST<3><[U:1:1220352153]>" switched from team <Unassigned> to <CT>
+12.593750 Long frame (WarmupPeriod): 25.24ms elapsed, 24.99ms sim time, 1 ticks, 806..806.
+Krikey kicked by Console (NETWORK_DISCONNECT_KICKED)
+L 08/18/2025 - 20:06:24: "Krikey<1><BOT><TERRORIST>" disconnected (reason "NETWORK_DISCONNECT_KICKED")
+Jaques kicked by Console (NETWORK_DISCONNECT_KICKED)
+L 08/18/2025 - 20:06:24: "Jaques<2><BOT><CT>" disconnected (reason "NETWORK_DISCONNECT_KICKED")
+"SourceTV<0><BOT><Unassigned>" OnPreResetRound => CTMDBG, team 0  will switch 0 12.59 
+"Krikey<1><STEAM_ID_PENDING><TERRORIST>" OnPreResetRound => CTMDBG, team 2  will switch 0 12.59 
+"Jaques<2><STEAM_ID_PENDING><CT>" OnPreResetRound => CTMDBG, team 3  will switch 0 12.59 
+L 08/18/2025 - 20:06:24: "[DM]QDAST<3><[U:1:1220352153]><CT>" picked up "knife"
+L 08/18/2025 - 20:06:24: "[DM]QDAST<3><[U:1:1220352153]><CT>" picked up "hkp2000"
+"[DM]QDAST<3><[U:1:1220352153]><CT>" OnPreResetRound => CTMDBG, team 3  will switch 0 12.59 
+Using spawn points configuration 0xB1608298
+L 08/18/2025 - 20:06:24: Starting Freeze period
+L 08/18/2025 - 20:06:24: JSON_BEGIN{
+L 08/18/2025 - 20:06:24: "name": "round_stats",
+L 08/18/2025 - 20:06:24: "round_number" : "1",
+L 08/18/2025 - 20:06:24: "score_t" : "0",
+L 08/18/2025 - 20:06:24: "score_ct" : "0",
+L 08/18/2025 - 20:06:24: "map" : "de_nuke",
+L 08/18/2025 - 20:06:24: "server" : "Counter-Strike 2",
+L 08/18/2025 - 20:06:24: "fields" : "             accountid,   team,  money,  kills, deaths,assists,    dmg,    hsp,    kdr,    adr,    mvp,     ef,     ud,     3k,     4k,     5k,clutchk, firstk,pistolk,sniperk, blindk,  bombk,firedmg,uniquek,  dinks,chickenk"
+L 08/18/2025 - 20:06:24: "players" : {
+L 08/18/2025 - 20:06:24: "player_0" : "                   0,      0,  60000,      0,      0,      0,      0,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0"
+L 08/18/2025 - 20:06:24: "player_1" : "                   0,      2,  60000,      0,      0,      0,      0,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0"
+L 08/18/2025 - 20:06:24: "player_2" : "                   0,      3,  60000,      0,      0,      0,      0,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0"
+L 08/18/2025 - 20:06:24: "player_3" : "          1220352153,      3,  60000,      0,      0,      0,      0,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0"
+L 08/18/2025 - 20:06:24: }}JSON_END
+L 08/18/2025 - 20:06:24: "Krikey<1><<none>><TERRORIST>" left buyzone with [ ]
+L 08/18/2025 - 20:06:24: "Jaques<2><<none>><CT>" left buyzone with [ ]
+L 08/18/2025 - 20:06:24: "[DM]QDAST<3><[U:1:1220352153]><CT>" picked up "knife"
+L 08/18/2025 - 20:06:24: "[DM]QDAST<3><[U:1:1220352153]><CT>" picked up "hkp2000"
+L 08/18/2025 - 20:06:24: World triggered "Match_Start" on "de_nuke"
+L 08/18/2025 - 20:06:24: MatchStatus: Team "CT" is unset.
+L 08/18/2025 - 20:06:24: MatchStatus: Team "TERRORIST" is unset.
+L 08/18/2025 - 20:06:24: MatchStatus: Score: 0:0 on map "de_nuke" RoundsPlayed: -1
+12.609375 Long frame (WarmupPeriod): 29.21ms elapsed, 6.61ms sim time, 1 ticks, 807..807.
+13.015625 Long frame (WarmupPeriod): 28.62ms elapsed, 28.37ms sim time, 1 ticks, 833..833.
+[Tick 840]['[DM]QDAST' depth=5 (31..35) ping=17ms, loss in/out = 6.20%/6.20%] CQ bloat: removed 2, max: 4, 1 ticks this frame
+[Tick 841]['[DM]QDAST' depth=5 (35..39) ping=17ms, loss in/out = 6.20%/6.20%] CQ bloat: removed 3, max: 4, 1 ticks this frame
+[Tick 846]['[DM]QDAST' depth=5 (41..45) ping=17ms, loss in/out = 6.20%/6.20%] CQ bloat: removed 1, max: 4, 1 ticks this frame
+[Tick 866]['[DM]QDAST' depth=5 (58..62) ping=17ms, loss in/out = 7.19%/7.19%] CQ bloat: removed 2, max: 4, 1 ticks this frame
+13.765625 Long frame (WarmupPeriod): 25.91ms elapsed, 2.50ms sim time, 1 ticks, 881..881.
+L 08/18/2025 - 20:06:26: World triggered "Warmup_Start"
+15.390625 Long frame (WarmupPeriod): 173.79ms elapsed, 173.49ms sim time, 1 ticks, 985..985.
+Netchan queued message new high water mark reached by [DM]QDAST at 33 messages
+Netchan queued message new high water mark reached by [DM]QDAST at 41 messages
+[Tick 993]['[DM]QDAST' depth=5 (187..191) ping=17ms, loss in/out = 9.51%/9.51%] CQ bloat: removed 2, max: 4, 1 ticks this frame
+L 08/18/2025 - 20:06:29: "[DM]QDAST<3><[U:1:1220352153]><CT>" left buyzone with [ weapon_knife weapon_usp_silencer kevlar(100) ]
+17.968750 Long frame (WarmupPeriod): 17.52ms elapsed, 17.25ms sim time, 1 ticks, 1150..1150.
+18.531250 Long frame (WarmupPeriod): 28.59ms elapsed, 2.38ms sim time, 1 ticks, 1186..1186.
+L 08/18/2025 - 20:06:31: "[DM]QDAST<3><[U:1:1220352153]><CT>" left buyzone with [ weapon_knife weapon_usp_silencer kevlar(100) ]
+20.187500 Long frame (WarmupPeriod): 19.01ms elapsed, 18.73ms sim time, 1 ticks, 1292..1292.
+20.593750 Long frame (WarmupPeriod): 23.38ms elapsed, 2.14ms sim time, 1 ticks, 1318..1318.
+21.546875 Long frame (WarmupPeriod): 21.03ms elapsed, 1.98ms sim time, 1 ticks, 1379..1379.
+22.015625 Long frame (WarmupPeriod): 23.04ms elapsed, 22.79ms sim time, 1 ticks, 1409..1409.
+22.156250 Long frame (WarmupPeriod): 20.22ms elapsed, 20.00ms sim time, 1 ticks, 1418..1418.
+24.296875 Long frame (WarmupPeriod): 25.75ms elapsed, 25.39ms sim time, 1 ticks, 1555..1555.
+26.312500 Long frame (WarmupPeriod): 23.83ms elapsed, 23.54ms sim time, 1 ticks, 1684..1684.
+SteamNetworkingSockets lock held for 5.7ms.  (Performance warning.)  SendMessages
+This is usually a symptom of a general performance problem such as thread starvation.
+SteamNetworkingSockets lock held for 6.9ms.  (Performance warning.)  ServiceThread,RecvUDPPacket
+This is usually a symptom of a general performance problem such as thread starvation.
+28.015625 Long frame (WarmupPeriod): 22.97ms elapsed, 22.75ms sim time, 1 ticks, 1793..1793.
+30.937500 Long frame (WarmupPeriod): 21.56ms elapsed, 1.64ms sim time, 1 ticks, 1980..1980.
+[Tick 2310]['[DM]QDAST' depth=5 (1504..1508) ping=17ms, loss in/out = 8.18%/8.18%] CQ bloat: removed 1, max: 4, 1 ticks this frame
+37.453125 Long frame (WarmupPeriod): 33.05ms elapsed, 32.59ms sim time, 1 ticks, 2397..2397.
+41.796875 Long frame (WarmupPeriod): 17.62ms elapsed, 17.38ms sim time, 1 ticks, 2675..2675.
+42.859375 Long frame (WarmupPeriod): 15.93ms elapsed, 15.64ms sim time, 1 ticks, 2743..2743.
+[Tick 2786]['[DM]QDAST' depth=5 (1982..1986) ping=16ms, loss in/out = 11.52%/11.52%] CQ bloat: removed 2, max: 4, 1 ticks this frame
+[Tick 2787]['[DM]QDAST' depth=5 (1984..1988) ping=16ms, loss in/out = 11.52%/11.52%] CQ bloat: removed 1, max: 4, 1 ticks this frame
+45.171875 Long frame (WarmupPeriod): 22.77ms elapsed, 22.38ms sim time, 1 ticks, 2891..2891.
+49.078125 Long frame (WarmupPeriod): 17.39ms elapsed, 17.07ms sim time, 1 ticks, 3141..3141.
+50.703125 Long frame (WarmupPeriod): 38.46ms elapsed, 2.62ms sim time, 1 ticks, 3245..3245.
+51.218750 Long frame (WarmupPeriod): 20.39ms elapsed, 2.97ms sim time, 1 ticks, 3278..3278.
+55.281250 Long frame (WarmupPeriod): 20.67ms elapsed, 20.35ms sim time, 1 ticks, 3538..3538.
+57.828125 Long frame (WarmupPeriod): 19.77ms elapsed, 2.63ms sim time, 1 ticks, 3701..3701.
+60.765625 Long frame (WarmupPeriod): 34.17ms elapsed, 2.21ms sim time, 1 ticks, 3889..3889.
+61.234375 Long frame (WarmupPeriod): 17.30ms elapsed, 16.83ms sim time, 1 ticks, 3919..3919.
+65.187500 Long frame (WarmupPeriod): 19.58ms elapsed, 2.27ms sim time, 1 ticks, 4172..4172.
+65.390625 Long frame (WarmupPeriod): 23.16ms elapsed, 22.77ms sim time, 1 ticks, 4185..4185.
+66.812500 Long frame (WarmupPeriod): 27.64ms elapsed, 2.31ms sim time, 1 ticks, 4276..4276.
+66.921875 Long frame (WarmupPeriod): 21.19ms elapsed, 2.51ms sim time, 1 ticks, 4283..4283.
+67.953125 Long frame (WarmupPeriod): 19.56ms elapsed, 1.94ms sim time, 1 ticks, 4349..4349.
+68.500000 Long frame (WarmupPeriod): 25.44ms elapsed, 1.85ms sim time, 1 ticks, 4384..4384.
+74.921875 Long frame (WarmupPeriod): 25.40ms elapsed, 1.92ms sim time, 1 ticks, 4795..4795.
+75.328125 Long frame (WarmupPeriod): 26.09ms elapsed, 2.12ms sim time, 1 ticks, 4821..4821.
+77.828125 Long frame (WarmupPeriod): 35.57ms elapsed, 1.88ms sim time, 1 ticks, 4981..4981.
+82.609375 Long frame (WarmupPeriod): 28.27ms elapsed, 1.97ms sim time, 1 ticks, 5287..5287.
+84.671875 Long frame (WarmupPeriod): 16.30ms elapsed, 16.03ms sim time, 1 ticks, 5419..5419.
+85.656250 Long frame (WarmupPeriod): 21.60ms elapsed, 2.52ms sim time, 1 ticks, 5482..5482.
+89.765625 Long frame (WarmupPeriod): 25.31ms elapsed, 2.19ms sim time, 1 ticks, 5745..5745.
+91.421875 Long frame (WarmupPeriod): 39.17ms elapsed, 2.07ms sim time, 1 ticks, 5851..5851.
+93.046875 Long frame (WarmupPeriod): 40.57ms elapsed, 2.82ms sim time, 1 ticks, 5955..5955.
+95.593750 Long frame (WarmupPeriod): 20.13ms elapsed, 2.32ms sim time, 1 ticks, 6118..6118.
+99.812500 Long frame (WarmupPeriod): 35.07ms elapsed, 2.06ms sim time, 1 ticks, 6388..6388.
+100.625000 Long frame (WarmupPeriod): 26.45ms elapsed, 2.52ms sim time, 1 ticks, 6440..6440.
+103.156250 Long frame (WarmupPeriod): 29.10ms elapsed, 2.46ms sim time, 1 ticks, 6602..6602.
+SteamNetworkingSockets lock held for 9.5ms.  (Performance warning.)  ServiceThread,CSteamNetworkConnectionBase::Think,SNP_SendPacket,SendUDPacket
+This is usually a symptom of a general performance problem such as thread starvation.
+105.593750 Long frame (WarmupPeriod): 17.71ms elapsed, 16.99ms sim time, 1 ticks, 6758..6758.
+109.687500 Long frame (WarmupPeriod): 17.02ms elapsed, 16.70ms sim time, 1 ticks, 7020..7020.
+110.796875 Long frame (WarmupPeriod): 37.08ms elapsed, 2.99ms sim time, 1 ticks, 7091..7091.
+111.062500 Long frame (WarmupPeriod): 19.14ms elapsed, 18.79ms sim time, 1 ticks, 7108..7108.
+115.593750 Long frame (WarmupPeriod): 24.64ms elapsed, 24.35ms sim time, 1 ticks, 7398..7398.
+[Tick 7400]['[DM]QDAST' depth=5 (6598..6602) ping=16ms, loss in/out = 7.62%/7.62%] CQ bloat: removed 1, max: 4, 1 ticks this frame
+119.515625 Long frame (WarmupPeriod): 27.63ms elapsed, 2.03ms sim time, 1 ticks, 7649..7649.
+136.218750 Long frame (WarmupPeriod): 34.48ms elapsed, 1.87ms sim time, 1 ticks, 8718..8718.
+143.656250 Long frame (WarmupPeriod): 44.50ms elapsed, 2.16ms sim time, 1 ticks, 9194..9194.
+145.796875 Long frame (WarmupPeriod): 18.46ms elapsed, 18.13ms sim time, 1 ticks, 9331..9331.
+147.015625 Long frame (WarmupPeriod): 35.11ms elapsed, 34.78ms sim time, 1 ticks, 9409..9409.
+148.906250 Long frame (WarmupPeriod): 19.33ms elapsed, 1.84ms sim time, 1 ticks, 9530..9530.
+152.296875 Long frame (WarmupPeriod): 22.21ms elapsed, 1.90ms sim time, 1 ticks, 9747..9747.
+156.828125 Long frame (WarmupPeriod): 17.87ms elapsed, 17.46ms sim time, 2 ticks, 10036..10037.
+156.921875 Long frame (WarmupPeriod): 20.45ms elapsed, 2.46ms sim time, 1 ticks, 10043..10043.
+SteamNetworkingSockets lock held for 10.7ms.  (Performance warning.)  ServiceThread,CSteamNetworkConnectionBase::Think,SNP_SendPacket,SendUDPacket
+This is usually a symptom of a general performance problem such as thread starvation.
+156.984375 Long frame (WarmupPeriod): 44.94ms elapsed, 44.67ms sim time, 1 ticks, 10047..10047.
+157.156250 Long frame (WarmupPeriod): 21.92ms elapsed, 2.37ms sim time, 1 ticks, 10058..10058.
+157.296875 Long frame (WarmupPeriod): 21.01ms elapsed, 4.35ms sim time, 1 ticks, 10067..10067.
+157.437500 Long frame (WarmupPeriod): 23.22ms elapsed, 2.34ms sim time, 1 ticks, 10076..10076.
+157.546875 Long frame (WarmupPeriod): 17.43ms elapsed, 17.07ms sim time, 1 ticks, 10083..10083.
+157.578125 Long frame (WarmupPeriod): 18.84ms elapsed, 18.30ms sim time, 1 ticks, 10085..10085.
+158.421875 Long frame (WarmupPeriod): 20.78ms elapsed, 1.72ms sim time, 1 ticks, 10139..10139.
+159.468750 Long frame (WarmupPeriod): 24.09ms elapsed, 1.60ms sim time, 1 ticks, 10206..10206.
+160.796875 Long frame (WarmupPeriod): 21.34ms elapsed, 21.05ms sim time, 1 ticks, 10291..10291.
+163.671875 Long frame (WarmupPeriod): 24.55ms elapsed, 2.28ms sim time, 1 ticks, 10475..10475.
+164.515625 Long frame (WarmupPeriod): 22.24ms elapsed, 1.55ms sim time, 1 ticks, 10529..10529.
+SteamNetworkingSockets lock held for 13.5ms.  (Performance warning.)  SendMessages
+This is usually a symptom of a general performance problem such as thread starvation.
+168.953125 Long frame (WarmupPeriod): 21.10ms elapsed, 15.74ms sim time, 1 ticks, 10813..10813.
+169.625000 Long frame (WarmupPeriod): 20.94ms elapsed, 20.57ms sim time, 1 ticks, 10856..10856.
+169.656250 Long frame (WarmupPeriod): 25.60ms elapsed, 4.51ms sim time, 1 ticks, 10858..10858.
+SteamNetworkingSockets lock held for 8.8ms.  (Performance warning.)  SendMessages
+This is usually a symptom of a general performance problem such as thread starvation.
+169.953125 Long frame (WarmupPeriod): 17.47ms elapsed, 16.94ms sim time, 1 ticks, 10877..10877.
+170.031250 Long frame (WarmupPeriod): 25.28ms elapsed, 2.46ms sim time, 1 ticks, 10882..10882.
+170.109375 Long frame (WarmupPeriod): 20.39ms elapsed, 5.59ms sim time, 1 ticks, 10887..10887.
+170.312500 Long frame (WarmupPeriod): 19.56ms elapsed, 14.17ms sim time, 1 ticks, 10900..10900.
+170.421875 Long frame (WarmupPeriod): 28.51ms elapsed, 2.12ms sim time, 1 ticks, 10907..10907.
+170.750000 Long frame (WarmupPeriod): 15.80ms elapsed, 15.51ms sim time, 1 ticks, 10928..10928.
+SteamNetworkingSockets lock held for 7.6ms.  (Performance warning.)  SendMessages
+This is usually a symptom of a general performance problem such as thread starvation.
+176.093750 Long frame (WarmupPeriod): 19.72ms elapsed, 1.82ms sim time, 1 ticks, 11270..11270.
+182.015625 Long frame (WarmupPeriod): 22.51ms elapsed, 2.01ms sim time, 1 ticks, 11649..11649.
+185.671875 Long frame (WarmupPeriod): 19.79ms elapsed, 1.92ms sim time, 1 ticks, 11883..11883.
+187.078125 Long frame (WarmupPeriod): 38.29ms elapsed, 2.36ms sim time, 1 ticks, 11973..11973.
+SteamNetworkingSockets lock held for 8.8ms.  (Performance warning.)  ServiceThread,RecvUDPPacket
+This is usually a symptom of a general performance problem such as thread starvation.
+187.937500 Long frame (WarmupPeriod): 19.44ms elapsed, 5.21ms sim time, 1 ticks, 12028..12028.
+188.546875 Long frame (WarmupPeriod): 33.48ms elapsed, 33.17ms sim time, 1 ticks, 12067..12067.
+190.437500 Long frame (WarmupPeriod): 18.84ms elapsed, 18.61ms sim time, 1 ticks, 12188..12188.
+191.046875 Long frame (WarmupPeriod): 21.20ms elapsed, 1.97ms sim time, 1 ticks, 12227..12227.
+193.312500 Long frame (WarmupPeriod): 28.29ms elapsed, 27.99ms sim time, 1 ticks, 12372..12372.
+SteamNetworkingSockets lock held for 24.2ms.  (Performance warning.)  ServiceThread,RecvUDPPacket(x4)
+This is usually a symptom of a general performance problem such as thread starvation.
+197.265625 Long frame (WarmupPeriod): 19.23ms elapsed, 19.01ms sim time, 1 ticks, 12625..12625.
+198.187500 Long frame (WarmupPeriod): 26.04ms elapsed, 25.75ms sim time, 1 ticks, 12684..12684.
+SteamNetworkingSockets lock held for 24.6ms.  (Performance warning.)  ServiceThread,RecvUDPPacket(x2)
+This is usually a symptom of a general performance pr20:10:37 [INFO] (plugin:Managin plugin) Применение конфига для разминки
+20:10:37 [INFO] (plugin:Managin plugin) Начинаю попытку уведомить сервер о конце разминки и начале основного времени на карте de_mirage
+oblem such as thread starvation.
+203.265625 Long frame (WarmupPeriod): 16.12ms elapsed, 15.81ms sim time, 1 ticks, 13009..13009.
+215.343750 Long frame (WarmupPeriod): 15.60ms elapsed, 15.05ms sim time, 1 ticks, 13782..13782.
+218.343750 Long frame (WarmupPeriod): 26.19ms elapsed, 25.93ms sim time, 1 ticks, 13974..13974.
+222.093750 Long frame (WarmupPeriod): 31.19ms elapsed, 2.14ms sim time, 1 ticks, 14214..14214.
+227.703125 Long frame (WarmupPeriod): 29.60ms elapsed, 1.86ms sim time, 1 ticks, 14573..14573.
+228.234375 Long frame (WarmupPeriod): 31.73ms elapsed, 31.40ms sim time, 1 ticks, 14607..14607.
+229.328125 Long frame (WarmupPeriod): 31.59ms elapsed, 20.84ms sim time, 1 ticks, 14677..14677.
+229.500000 Long frame (WarmupPeriod): 22.50ms elapsed, 22.26ms sim time, 1 ticks, 14688..14688.
+229.546875 Long frame (WarmupPeriod): 18.74ms elapsed, 18.49ms sim time, 1 ticks, 14691..14691.
+229.921875 Long frame (WarmupPeriod): 19.63ms elapsed, 3.60ms sim time, 1 ticks, 14715..14715.
+230.578125 Long frame (WarmupPeriod): 19.44ms elapsed, 19.10ms sim time, 1 ticks, 14757..14757.
+232.562500 Long frame (WarmupPeriod): 27.40ms elapsed, 27.08ms sim time, 1 ticks, 14884..14884.
+235.484375 Long frame (WarmupPeriod): 20.93ms elapsed, 20.52ms sim time, 1 ticks, 15071..15071.
+235.953125 Long frame (WarmupPeriod): 22.55ms elapsed, 1.88ms sim time, 1 ticks, 15101..15101.
+237.625000 Long frame (WarmupPeriod): 20.20ms elapsed, 1.80ms sim time, 1 ticks, 15208..15208.
+237.796875 Long frame (WarmupPeriod): 28.15ms elapsed, 1.84ms sim time, 1 ticks, 15219..15219.
+239.640625 Long frame (WarmupPeriod): 31.05ms elapsed, 2.01ms sim time, 1 ticks, 15337..15337.
+244.250000 Long frame (WarmupPeriod): 26.63ms elapsed, 1.91ms sim time, 1 ticks, 15632..15632.
+248.187500 Long frame (WarmupPeriod): 23.79ms elapsed, 1.97ms sim time, 1 ticks, 15884..15884.
+SteamNetworkingSockets lock held for 24.5ms.  (Performance warning.)  ServiceThread,RecvUDPPacket
+This is usually a symptom of a general performance problem such as thread starvation.
+264.515625 Long frame (WarmupPeriod): 28.81ms elapsed, 1.87ms sim time, 1 ticks, 16929..16929.
+Warmup period ended
+265.765625 Long frame (WarmupPeriod): 50.02ms elapsed, 49.67ms sim time, 1 ticks, 17009..17009.
+"SourceTV<0><BOT><Unassigned>" OnPreResetRound => CTMDBG, team 0  will switch 0 265.77 
+"[DM]QDAST<3><[U:1:1220352153]><CT>" OnPreResetRound => CTMDBG, team 3  will switch 0 265.77 
+Using spawn points configuration 0xB1608298
+L 08/18/2025 - 20:10:37: Starting Freeze period
+L 08/18/2025 - 20:10:37: JSON_BEGIN{
+L 08/18/2025 - 20:10:37: "name": "round_stats",
+L 08/18/2025 - 20:10:37: "round_number" : "1",
+L 08/18/2025 - 20:10:37: "score_t" : "0",
+L 08/18/2025 - 20:10:37: "score_ct" : "0",
+L 08/18/2025 - 20:10:37: "map" : "de_nuke",
+L 08/18/2025 - 20:10:37: "server" : "Counter-Strike 2",
+L 08/18/2025 - 20:10:37: "fields" : "             accountid,   team,  money,  kills, deaths,assists,    dmg,    hsp,    kdr,    adr,    mvp,     ef,     ud,     3k,     4k,     5k,clutchk, firstk,pistolk,sniperk, blindk,  bombk,firedmg,uniquek,  dinks,chickenk"
+L 08/18/2025 - 20:10:37: "players" : {
+L 08/18/2025 - 20:10:37: "player_0" : "                   0,      0,  60000,      0,      0,      0,      0,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0"
+L 08/18/2025 - 20:10:37: "player_3" : "          1220352153,      3,  60000,      0,      0,      0,      0,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0"
+L 08/18/2025 - 20:10:37: }}JSON_END
+L 08/18/2025 - 20:10:37: "[DM]QDAST<3><[U:1:1220352153]><CT>" picked up "knife"
+L 08/18/2025 - 20:10:37: "[DM]QDAST<3><[U:1:1220352153]><CT>" picked up "hkp2000"
+L 08/18/2025 - 20:10:37: World triggered "Match_Start" on "de_nuke"
+L 08/18/2025 - 20:10:37: MatchStatus: Team "CT" is unset.
+L 08/18/2025 - 20:10:37: MatchStatus: Team "TERRORIST" is unset.
+L 08/18/2025 - 20:10:37: MatchStatus: Score: 0:0 o20:10:38 [INFO] (plugin:Managin plugin) Попытка уведомить сервер о начале игры на карте de_mirage закончилась УСПЕХОМ
+20:11:37 [INFO] (plugin:Managin plugin) Применение конфига для игры
+n map "de_nuke" RoundsPlayed: -1
+265.812500 Long frame (WarmupPeriod): 53.95ms elapsed, 18.87ms sim time, 3 ticks, 17010..17012.
+Recording SourceTV replay to 628_de_nuke.dem...
+playdemo 628_de_nuke.dem
+265.859375 Long frame (WarmupPeriod): 17.64ms elapsed, 17.33ms sim time, 3 ticks, 17013..17015.
+[Tick 17031]['[DM]QDAST' depth=5 (16228..16232) ping=17ms, loss in/out = 0.00%/0.00%] CQ bloat: removed 3, max: 4, 1 ticks this frame
+[Tick 17033]['[DM]QDAST' depth=6 (16231..16236) ping=17ms, loss in/out = 0.00%/0.00%] CQ bloat: removed 1, max: 4, 2 ticks this frame
+L 08/18/2025 - 20:10:39: World triggered "Warmup_Start"
+268.796875 Long frame (WarmupPeriod): 21.11ms elapsed, 20.88ms sim time, 1 ticks, 17203..17203.
+271.609375 Long frame (WarmupPeriod): 19.55ms elapsed, 19.30ms sim time, 1 ticks, 17383..17383.
+272.250000 Long frame (WarmupPeriod): 28.22ms elapsed, 1.67ms sim time, 1 ticks, 17424..17424.
+280.703125 Long frame (WarmupPeriod): 34.69ms elapsed, 34.46ms sim time, 1 ticks, 17965..17965.
+SteamNetworkingSockets lock held for 6.7ms.  (Performance warning.)  SendMessages
+This is usually a symptom of a general performance problem such as thread starvation.
+SteamNetworkingSockets lock held for 7.3ms.  (Performance warning.)  SendMessages
+This is usually a symptom of a general performance problem such as thread starvation.
+290.093750 Long frame (WarmupPeriod): 26.85ms elapsed, 2.27ms sim time, 1 ticks, 18566..18566.
+291.812500 Long frame (WarmupPeriod): 21.76ms elapsed, 2.32ms sim time, 1 ticks, 18676..18676.
+291.875000 Long frame (WarmupPeriod): 19.47ms elapsed, 2.01ms sim time, 1 ticks, 18680..18680.
+293.296875 Long frame (WarmupPeriod): 29.51ms elapsed, 2.12ms sim time, 1 ticks, 18771..18771.
+294.328125 Long frame (WarmupPeriod): 16.57ms elapsed, 16.27ms sim time, 1 ticks, 18837..18837.
+300.437500 Long frame (WarmupPeriod): 21.33ms elapsed, 2.54ms sim time, 1 ticks, 19228..19228.
+304.750000 Long frame (WarmupPeriod): 33.11ms elapsed, 2.15ms sim time, 1 ticks, 19504..19504.
+321.906250 Long frame (WarmupPeriod): 33.50ms elapsed, 33.23ms sim time, 1 ticks, 20602..20602.
+Warmup period ended
+"[DM]QDAST<3><[U:1:1220352153]><CT>" ChangeTeam() CTMDBG , team 3, req team 2 willSwitch 0, 325.78 
+L 08/18/2025 - 20:11:37: "[DM]QDAST<3><[U:1:1220352153]>" switched from team <CT> to <TERRORIST>
+L 08/18/2025 - 20:11:37: "[DM]QDAST<3><[U:1:1220352153]><TERRORIST>" [2512 -504 -343] attacked "[DM]QDAST<3><`�mr�><TERRORIST>" [2512 -504 -343] with "" (damage "101") (damage_armor "0") (health "0") (armor "100") (hitgroup "GENERIC")
+L 08/18/2025 - 20:11:37: "[DM]QDAST<3><[U:1:1220352153]><TERRORIST>" [2512 -504 -343] committed suicide with "world"
+L 08/18/2025 - 20:11:37: "[DM]QDAST<3><[U:1:1220352153]><TERRORIST>" picked up "knife"
+L 08/18/2025 - 20:11:37: "[DM]QDAST<3><[U:1:1220352153]><TERRORIST>" picked up "glock"
+325.781250 Long frame (WarmupPeriod): 34.31ms elapsed, 34.06ms sim time, 1 ticks, 20850..20850.
+"SourceTV<0><BOT><Unassigned>" OnPreResetRound => CTMDBG, team 0  will switch 0 325.78 
+"[DM]QDAST<3><[U:1:1220352153]><TERRORIST>" OnPreResetRound => CTMDBG, team 2  will switch 0 325.78 
+Using spawn points configuration 0xB1608298
+L 08/18/2025 - 20:11:37: Starting Freeze period
+L 08/18/2025 - 20:11:37: JSON_BEGIN{
+L 08/18/2025 - 20:11:37: "name": "round_stats",
+L 08/18/2025 - 20:11:37: "round_number" : "1",
+L 08/18/2025 - 20:11:37: "score_t" : "0",
+L 08/18/2025 - 20:11:37: "score_ct" : "0",
+L 08/18/2025 - 20:11:37: "map" : "de_nuke",
+L 08/18/2025 - 20:11:37: "server" : "Counter-Strike 2",
+L 08/18/2025 - 20:11:37: "fields" : "             accountid,   team,  money,  kills, deaths,assists,    dmg,    hsp,    kdr,    adr,    mvp,     ef,     ud,     3k,     4k,     5k,clutchk, firstk,pistolk,sniperk, blindk,  bombk,firedmg,uniquek,  dinks,chickenk"
+L 08/18/2025 - 20:11:37: "players" : {
+L 08/18/2025 - 20:11:37: "player_0" : "                   0,      0,  60000,      0,      0,      0,      0,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,  [S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+    0"
+L 08/18/2025 - 20:11:37: "player_3" : "          1220352153,      2,  60000,      0,      0,      0,      0,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0"
+L 08/18/2025 - 20:11:37: }}JSON_END
+L 08/18/2025 - 20:11:37: "[DM]QDAST<3><[U:1:1220352153]><TERRORIST>" picked up "knife"
+L 08/18/2025 - 20:11:37: "[DM]QDAST<3><[U:1:1220352153]><TERRORIST>" picked up "glock"
+L 08/18/2025 - 20:11:37: World triggered "Match_Start" on "de_nuke"
+L 08/18/2025 - 20:11:37: MatchStatus: Team "CT" is unset.
+L 08/18/2025 - 20:11:37: MatchStatus: Team "TERRORIST" is unset.
+L 08/18/2025 - 20:11:37: MatchStatus: Score: 0:0 on map "de_nuke" RoundsPlayed: 0
+L 08/18/2025 - 20:11:37: server_cvar: "mp_limitteams" "0"
+L 08/18/2025 - 20:11:37: server_cvar: "mp_autoteambalance" "false"
+L 08/18/2025 - 20:11:37: server_cvar: "mp_freezetime" "0"
+L 08/18/2025 - 20:11:37: server_cvar: "mp_friendlyfire" "false"
+L 08/18/2025 - 20:11:37: server_cvar: "mp_buy_anywhere" "1"
+BeginMatch
+325.812500 Long frame (FreezePeriod): 46.82ms elapsed, 10.52ms sim time, 2 ticks, 20851..20852.
+[Tick 20881]['[DM]QDAST' depth=5 (20078..20082) ping=17ms, loss in/out = 0.11%/0.11%] CQ bloat: removed 2, max: 4, 1 ticks this frame
+L 08/18/2025 - 20:11:38: World triggered "Restart_Round_(3_seconds)"
+L 08/18/2025 - 20:11:38: Team "CT" scored "0" with "0" players
+L 08/18/2025 - 20:11:38: Team "TERRORIST" scored "0" with "1" players
+326.984375 Long frame (FreezePeriod): 21.55ms elapsed, 21.25ms sim time, 1 ticks, 20927..20927.
+329.203125 Long frame (FreezePeriod): 17.03ms elapsed, 16.73ms sim time, 1 ticks, 21069..21069.
+"SourceTV<0><BOT><Unassigned>" OnPreResetRound => CTMDBG, team 0  will switch 0 329.34 
+"[DM]QDAST<3><[U:1:1220352153]><TERRORIST>" OnPreResetRound => CTMDBG, team 2  will switch 0 329.34 
+Using spawn points configuration 0xB1608298
+L 08/18/2025 - 20:11:41: Starting Freeze period
+L 08/18/2025 - 20:11:41: JSON_BEGIN{
+L 08/18/2025 - 20:11:41: "name": "round_stats",
+L 08/18/2025 - 20:11:41: "round_number" : "1",
+L 08/18/2025 - 20:11:41: "score_t" : "0",
+L 08/18/2025 - 20:11:41: "score_ct" : "0",
+L 08/18/2025 - 20:11:41: "map" : "de_nuke",
+L 08/18/2025 - 20:11:41: "server" : "Counter-Strike 2",
+L 08/18/2025 - 20:11:41: "fields" : "             accountid,   team,  money,  kills, deaths,assists,    dmg,    hsp,    kdr,    adr,    mvp,     ef,     ud,     3k,     4k,     5k,clutchk, firstk,pistolk,sniperk, blindk,  bombk,firedmg,uniquek,  dinks,chickenk"
+L 08/18/2025 - 20:11:41: "players" : {
+L 08/18/2025 - 20:11:41: "player_0" : "                   0,      0,    800,      0,      0,      0,      0,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0"
+L 08/18/2025 - 20:11:41: "player_3" : "          1220352153,      2,    800,      0,      0,      0,      0,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0"
+L 08/18/2025 - 20:11:41: }}JSON_END
+L 08/18/2025 - 20:11:41: "[DM]QDAST<3><[U:1:1220352153]><TERRORIST>" picked up "knife"
+L 08/18/2025 - 20:11:41: "[DM]QDAST<3><[U:1:1220352153]><TERRORIST>" picked up "glock"
+L 08/18/2025 - 20:11:41: World triggered "Match_Start" on "de_nuke"
+L 08/18/2025 - 20:11:41: "[DM]QDAST<3><[U:1:1220352153]><TERRORIST>" picked up "c4"
+L 08/18/2025 - 20:11:41: "[DM]QDAST<3><[U:1:1220352153]><TERRORIST>" triggered "Got_The_Bomb"
+L 08/18/2025 - 20:11:41: MatchStatus: Team "CT" is unset.
+L 08/18/2025 - 20:11:41: MatchStatus: Team "TERRORIST" is unset.
+L 08/18/2025 - 20:11:41: MatchStatus: Score: 0:0 on map "de_nuke" RoundsPlayed: 0
+329.343750 Long frame (FreezePeriod): 19.81ms elapsed, 19.59ms sim time, 1 ticks, 21078..21078.
+BeginMatch
+[Tick 21096]['[DM]QDAST' depth=5 (20292..20296) ping=16ms, loss in/out = 2.63%/2.63%] CQ bloat: removed 3, max: 4, 1 ticks this frame
+[Tick 21099]['[DM]QDAST' depth=5 (20296..20300) ping=16ms, loss in/out = 2.63%/220:11:48 [INFO] (cssharp:PluginContext) Plugin Managin plugin has been deleted, unloading...
+20:11:48 [INFO] (cssharp:PluginContext) Unloading plugin Managin plugin
+20:11:48 [INFO] (cssharp:PluginContext) Finished unloading plugin Managin plugin
+20:11:51 [INFO] (cssharp:PluginContext) Reloading plugin Managin plugin
+20:11:51 [EROR] (cssharp:Core) Error invoking callback
+System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.
+ ---> System.Reflection.ReflectionTypeLoadException: Unable to load one or more of the requested types.
+Could not load file or assembly 'Polly.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=c8a3ffc3f8f825cc'. An operation is not legal in the current state. (0x80131509)
+Could not load file or assembly 'Polly.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=c8a3ffc3f8f825cc'. An operation is not legal in the current state. (0x80131509)
+Could not load file or assembly 'Polly.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=c8a3ffc3f8f825cc'. An operation is not legal in the current state. (0x80131509)
+Could not load file or assembly 'Polly.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=c8a3ffc3f8f825cc'. An operation is not legal in the current state. (0x80131509)
+Could not load file or assembly 'Polly.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=c8a3ffc3f8f825cc'. An operation is not legal in the current state. (0x80131509)
+Could not load file or assembly 'Polly.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=c8a3ffc3f8f825cc'. An operation is not legal in the current state. (0x80131509)
+   at System.Reflection.RuntimeModule.GetTypes(RuntimeModule module)
+   at System.Reflection.RuntimeModule.GetTypes()
+   at CounterStrikeSharp.API.Core.Plugin.PluginContext.<>c.<Load>b__30_3(Assembly assembly) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/Plugin/PluginContext.cs:line 168
+   at System.Linq.Enumerable.SelectManySingleSelectorIterator`2.MoveNext()
+   at System.Linq.Enumerable.WhereEnumerableIterator`1.ToArray()
+   at CounterStrikeSharp.API.Core.Plugin.PluginContext.Load(Boolean hotReload) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/Plugin/PluginContext.cs:line 167
+   at CounterStrikeSharp.API.Core.Plugin.PluginContext.<>c__DisplayClass29_0.<OnReloadedAsync>b__0() in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/Plugin/PluginContext.cs:line 113
+   at InvokeStub_Action.Invoke(Object, Object, IntPtr*)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+System.IO.FileLoadException: Could not load file or assembly 'Polly.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=c8a3ffc3f8f825cc'. An operation is not legal in the current state. (0x80131509)
+File name: 'Polly.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=c8a3ffc3f8f825cc'
+ ---> System.InvalidOperationException: AssemblyLoadContext is unloading or was already unloaded.
+   at System.Runtime.Loader.AssemblyLoadContext.VerifyIsAlive()
+   at System.Runtime.Loader.AssemblyLoadContext.LoadFromStream(Stream assembly, Stream assemblySymbols)
+   at McMaster.NETCore.Plugins.Loader.ManagedLoadContext.LoadAssemblyFromFilePath(String path)
+   at McMaster.NETCore.Plugins.Loader.ManagedLoadContext.Load(AssemblyName assemblyName)
+   at System.Runtime.Loader.AssemblyLoadContext.ResolveUsingLoad(AssemblyName assemblyName)
+   at System.Runtime.Loader.AssemblyLoadContext.Resolve(IntPtr gchManagedAssemblyLoadContext, AssemblyName assemblyName)
+System.IO.FileLoadException: Could not load file or assembly 'Polly.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=c8a3ffc3f8f825cc'. An operation is not legal in the current state. (0x80131509)
+File name: 'Polly.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=c8a3ffc3f8f825cc'
+ ---> System.InvalidOperationException: AssemblyLoadContext is unloading or was already unloaded.
+   at System.Runtime.Loader.AssemblyLoadContext.VerifyIsAlive()
+   at System.Runtime.Loader.AssemblyLoadContext.LoadFromStream(Stream assembly, Stream assemblySymbols)
+   at McMaster.NETCore.Plugins.Loader.ManagedLoadContext.LoadAssemblyFromFilePath(String path)
+   at McMaster.NETCore.Plugins.Loader.ManagedLoadContext.Load(AssemblyName assemblyName)
+   at System.Runtime.Loader.AssemblyLoadContext.ResolveUsingLoad(AssemblyName assemblyName)
+   at System.Runtime.Loader.AssemblyLoadContext.Resolve(IntPtr gchManagedAssemblyLoadContext, AssemblyName assemblyName)
+System.IO.FileLoadException: Could not load file or assembly 'Polly.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=c8a3ffc3f8f825cc'. An operation is not legal in the current state. (0x80131509)
+File name: 'Polly.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=c8a3ffc3f8f825cc'
+ ---> System.InvalidOperationException: AssemblyLoadContext is unloading or was already unloaded.
+   at System.Runtime.Loader.AssemblyLoadContext.VerifyIsAlive()
+   at System.Runtime.Loader.AssemblyLoadContext.LoadFromStream(Stream assembly, Stream assemblySymbols)
+   at McMaster.NETCore.Plugins.Loader.ManagedLoadContext.LoadAssemblyFromFilePath(String path)
+   at McMaster.NETCore.Plugins.Loader.ManagedLoadContext.Load(AssemblyName assemblyName)
+   at System.Runtime.Loader.AssemblyLoadContext.ResolveUsingLoad(AssemblyName assemblyName)
+   at System.Runtime.Loader.AssemblyLoadContext.Resolve(IntPtr gchManagedAssemblyLoadContext, AssemblyName assemblyName)
+System.IO.FileLoadException: Could not load file or assembly 'Polly.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=c8a3ffc3f8f825cc'. An operation is not legal in the current state. (0x80131509)
+File name: 'Polly.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=c8a3ffc3f8f825cc'
+ ---> System.InvalidOperationException: AssemblyLoadContext is unloading or was already unloaded.
+   at System.Runtime.Loader.AssemblyLoadContext.VerifyIsAlive()
+   at System.Runtime.Loader.AssemblyLoadContext.LoadFromStream(Stream assembly, Stream assemblySymbols)
+   at McMaster.NETCore.Plugins.Loader.ManagedLoadContext.LoadAssemblyFromFilePath(String path)
+   at McMaster.NETCore.Plugins.Loader.ManagedLoadContext.Load(AssemblyName assemblyName)
+   at System.Runtime.Loader.AssemblyLoadContext.ResolveUsingLoad(AssemblyName assemblyName)
+   at System.Runtime.Loader.AssemblyLoadContext.Resolve(IntPtr gchManagedAssemblyLoadContext, AssemblyName assemblyName)
+System.IO.FileLoadException: Could not load file or assembly 'Polly.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=c8a3ffc3f8f825cc'. An operation is not legal in the current state. (0x80131509)
+File name: 'Polly.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=c8a3ffc3f8f825cc'
+ ---> System.InvalidOperationException: AssemblyLoadContext is unloading or was already unloaded.
+   at System.Runtime.Loader.AssemblyLoadContext.VerifyIsAlive()
+   at System.Runtime.Loader.AssemblyLoadContext.LoadFromStream(Stream assembly, Stream assemblySymbols)
+   at McMaster.NETCore.Plugins.Loader.ManagedLoadContext.LoadAssemblyFromFilePath(String path)
+   at McMaster.NETCore.Plugins.Loader.ManagedLoadContext.Load(AssemblyName assemblyName)
+   at System.Runtime.Loader.AssemblyLoadContext.ResolveUsingLoad(AssemblyName assemblyName)
+   at System.Runtime.Loader.AssemblyLoadContext.Resolve(IntPtr gchManagedAssemblyLoadContext, AssemblyName assemblyName)
+System.IO.FileLoadException: Could not load file or assembly 'Polly.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=c8a3ffc3f8f825cc'. An operation is not legal in the current state. (0x80131509)
+File name: 'Polly.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=c8a3ffc3f8f825cc'
+ ---> System.InvalidOperationException: AssemblyLoadContext is unloading or was already unloaded.
+   at System.Runtime.Loader.AssemblyLoadContext.VerifyIsAlive()
+   at System.Runtime.Loader.AssemblyLoadContext.LoadFromStream(Stream assembly, Stream assemblySymbols)
+   at McMaster.NETCore.Plugins.Loader.ManagedLoadContext.LoadAssemblyFromFilePath(String path)
+   at McMaster.NETCore.Plugins.Loader.ManagedLoadContext.Load(AssemblyName assemblyName)
+   at System.Runtime.Loader.AssemblyLoadContext.ResolveUsingLoad(AssemblyName assemblyName)
+   at System.Runtime.Loader.AssemblyLoadContext.Resolve(IntPtr gchManagedAssemblyLoadContext, AssemblyName assemblyName)
+   --- End of inner exception stack trace ---
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at CounterStrikeSharp.API.Core.FunctionReference.<CreateWrappedCallback>b__18_0(fxScriptContext* context) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/FunctionReference.cs:line 101
+.63%] CQ bloat: removed 1, max: 4, 1 ticks this frame
+[Tick 21101]['[DM]QDAST' depth=5 (20299..20303) ping=16ms, loss in/out = 2.63%/2.63%] CQ bloat: removed 1, max: 4, 1 ticks this frame
+329.890625 Long frame (FreezePeriod): 20.91ms elapsed, 2.36ms sim time, 1 ticks, 21113..21113.
+L 08/18/2025 - 20:11:47: World triggered "Round_Start"
+VProfLite started.
+338.765625 UNEXPECTED LONG FRAME DETECTED: 21.58ms elapsed, 21.25ms sim time, 1 ticks, 21681..21681.  (Last amnesty was 'FreezePeriod', 2.41s ago)
+Framerate spike report
+FrameTotal:   23.48ms, tolerance:    2.16ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+ 13.66ms   58.16%   13.66ms  GameRules
+  3.78ms   16.09%    5.04ms  Server Animation
+  1.89ms    8.04%    1.89ms  Server LateWake
+  1.24ms    5.27%    1.24ms  CalcAnimationState
+  1.07ms    4.56%   20.56ms  Server Game
+  0.60ms    2.57%    0.72ms  UserCommands
+  0.22ms    0.92%    0.22ms  Server CheckTransmit
+  0.21ms    0.87%   21.28ms  Server Simulation
+  0.17ms    0.73%    0.17ms  Server PackEntities
+  0.15ms    0.64%   21.60ms  Unaccounted
+  0.07ms    0.29%    0.07ms  HLTV
+
+339.078125 Long frame (FrameRateSpikeDump): 52.76ms elapsed, 52.34ms sim time, 1 ticks, 21701..21701.
+345.187500 UNEXPECTED LONG FRAME DETECTED: 23.02ms elapsed, 2.07ms sim time, 1 ticks, 22092..22092.
+Framerate spike report
+FrameTotal:    2.65ms, tolerance:    2.30ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.64ms   24.16%    0.68ms  Server Animation
+  0.35ms   13.24%    2.09ms  Server Simulation
+  0.31ms   11.83%   23.07ms  Unaccounted
+  0.29ms   10.80%    0.37ms  UserCommands
+  0.18ms    6.98%    0.18ms  Server CheckTransmit
+  0.16ms    6.15%    0.16ms  Server PackEntities
+  0.14ms    5.31%    1.26ms  Server Game
+  0.10ms    3.64%    0.10ms  Server LateWake
+  0.08ms    3.00%    0.08ms  HLTV
+  0.06ms    2.17%    0.11ms  Frame Boundary
+  0.04ms    1.66%    0.04ms  Animation
+
+347.203125 UNEXPECTED LONG FRAME DETECTED: 22.37ms elapsed, 1.78ms sim time, 1 ticks, 22221..22221.  (Last amnesty was 'FrameRateSpikeDump', 1.24s ago)
+Framerate spike report
+FrameTotal:    2.24ms, tolerance:    2.24ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.42ms   18.68%    0.45ms  Server Animation
+  0.35ms   15.65%    1.80ms  Server Simulation
+  0.29ms   13.08%    0.29ms  Server CheckTransmit
+  0.22ms    9.92%    0.30ms  UserCommands
+  0.16ms    7.01%   22.40ms  Unaccounted
+  0.14ms    6.08%    0.14ms  Server PackEntities
+  0.12ms    5.25%    0.91ms  Server Game
+  0.09ms    4.14%    0.09ms  Server LateWake
+  0.07ms    3.23%    0.07ms  HLTV
+  0.06ms    2.53%    0.15ms  Frame Boundary
+  0.04ms    1.72%    0.04ms  Server Physics
+
+SteamNetworkingSockets lock held for 9.1ms.  (Performance warning.)  SendMessages
+This is usually a symptom of a general performance problem such as thread starvation.
+349.687500 UNEXPECTED LONG FRAME DETECTED: 21.44ms elapsed, 21.08ms sim time, 1 ticks, 22380..22380.  (Last amnesty was 'FrameRateSpikeDump', 1.71s ago)
+Framerate spike report
+FrameTotal:   21.59ms, tolerance:    2.14ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+ 18.79ms   87.03%   21.13ms  Server Simulation
+  0.72ms    3.34%    0.76ms  Server Animation
+  0.51ms    2.38%    0.51ms  Server CheckTransmit
+  0.29ms    1.36%    0.38ms  UserCommands
+  0.26ms    1.22%    0.26ms  Server PackEntities
+  0.21ms    0.97%    1.42ms  Server Game
+  0.17ms    0.78%   21.48ms  Unaccounted
+  0.11ms    0.51%    0.11ms  Server LateWake
+  0.09ms    0.42%    0.09ms  HLTV
+  0.07ms    0.32%    0.15ms  Frame Boundary
+  0.05ms    0.23%    0.06ms  Server Physics
+
+SteamNetworkingSockets lock held for 19.0ms.  (Performance warning.)  SendMessages
+This is usually a symptom of a general performance problem such as thread starvation.
+349.718750 Long frame (FrameRateSpikeDump): 38.43ms elapsed, 2.52ms sim time, 1 ticks, 22382..22382.
+350.000000 Long frame (FrameRateSpikeDump): 26.45ms elapsed, 26.20ms sim time, 1 ticks, 22400..22400.
+L 08/18/2025 - 20:12:02: "[DM]QDAST<3><[U:1:1220352153]><TERRORIST>" triggered "Dropped_The_Bomb"
+355.593750 UNEXPECTED LONG FRAME DETECTED: 16.52ms elapsed, 16.26ms sim time, 1 ticks, 22758..22758.
+Framerate spike report
+FrameTotal:   16.63ms, tolerance:    1.65ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+ 14.94ms   89.85%   15.00ms  Server Animation
+  0.25ms    1.48%    0.34ms  UserCommands
+  0.21ms    1.28%    0.21ms  Server PackEntities
+  0.17ms    1.01%   16.29ms  Server Simulation
+  0.16ms    0.94%    0.16ms  Server CheckTransmit
+  0.14ms    0.84%   15.60ms  Server Game
+  0.11ms    0.67%   16.54ms  Unaccounted
+  0.09ms    0.57%    0.09ms  Server LateWake
+  0.09ms    0.55%    0.10ms  Server Physics
+  0.09ms    0.53%    0.09ms  HLTV
+  0.06ms    0.37%    0.06ms  Animation
+
+355.984375 Long frame (FrameRateSpikeDump): 26.21ms elapsed, 1.64ms sim time, 1 ticks, 22783..22783.
+357.046875 UNEXPECTED LONG FRAME DETECTED: 21.19ms elapsed, 1.90ms sim time, 1 ticks, 22851..22851.  (Last amnesty was 'FrameRateSpikeDump', 0.69s ago)
+Framerate spike report
+FrameTotal:    2.35ms, tolerance:    2.12ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.52ms   22.17%    0.57ms  Server Animation
+  0.31ms   13.32%    1.92ms  Server Simulation
+  0.27ms   11.37%    0.27ms  Server PackEntities
+  0.23ms    9.84%    0.33ms  UserCommands
+  0.18ms    7.66%   21.22ms  Unaccounted
+  0.12ms    5.14%    0.12ms  Server CheckTransmit
+  0.12ms    4.93%    1.06ms  Server Game
+  0.11ms    4.72%    0.11ms  Server LateWake
+  0.11ms    4.68%    0.11ms  HLTV
+  0.06ms    2.73%    0.06ms  Animation
+  0.05ms    2.33%    0.06ms  Server Physics
+
+357.515625 Long frame (FrameRateSpikeDump): 16.69ms elapsed, 16.22ms sim time, 1 ticks, 22881..22881.
+361.375000 UNEXPECTED LONG FRAME DETECTED: 19.77ms elapsed, 19.46ms sim time, 1 ticks, 23128..23128.  (Last amnesty was 'FrameRateSpikeDump', 3.55s ago)
+Framerate spike report
+FrameTotal:   19.92ms, tolerance:    1.98ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+ 17.90ms   89.86%   19.51ms  Server Simulation
+  0.49ms    2.44%    0.55ms  Server Animation
+  0.28ms    1.40%    0.39ms  UserCommands
+  0.17ms    0.87%    0.17ms  Server CheckTransmit
+  0.17ms    0.84%    0.17ms  Server PackEntities
+  0.15ms    0.74%   19.82ms  Unaccounted
+  0.12ms    0.62%    1.13ms  Server Game
+  0.10ms    0.51%    0.10ms  Server LateWake
+  0.10ms    0.50%    0.10ms  HLTV
+  0.07ms    0.35%    0.07ms  Animation
+  0.07ms    0.35%    0.08ms  Server Physics
+
+[Tick 23224]['[DM]QDAST' empty starved x1=15.6ms ping=16ms, loss in/out = 0.03%/0.03%] LATE Recv usercmd 22420.  Margin: 14.1ms net +-1 queue = -1.5 total
+363.328125 UNEXPECTED LONG FRAME DETECTED: 22.94ms elapsed, 1.90ms sim time, 1 ticks, 23253..23253.  (Last amnesty was 'FrameRateSpikeDump', 1.18s ago)
+Framerate spike report
+FrameTotal:    2.31ms, tolerance:    2.29ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.40ms   17.52%    0.46ms  Server Animation
+  0.30ms   12.96%    0.30ms  Server PackEntities
+  0.30ms   12.95%    1.92ms  Server Simulation
+  0.22ms    9.56%    0.32ms  UserCommands
+  0.20ms    8.72%    1.02ms  Server Game
+  0.19ms    8.23%   23.00ms  Unaccounted
+  0.18ms    7.91%    0.18ms  Server CheckTransmit
+  0.09ms    3.77%    0.09ms  Server LateWake
+  0.08ms    3.57%    0.08ms  HLTV
+  0.06ms    2.79%    0.06ms  Animation
+  0.05ms    2.31%    0.06ms  Server Physics
+
+[Tick 23327]['[DM]QDAST' empty starved x2=31.2ms ping=16ms, loss in/out = 2.19%/2.19%] LATE Recv usercmd 22522.  Margin: 13.8ms net +-2 queue =-17.4 total
+[Tick 23327]['[DM]QDAST' empty starved x2=31.2ms ping=16ms, loss in/out = 2.19%/2.19%] LATE Recv usercmd 22523.  Margin: 13.8ms net +-1 queue = -1.8 total
+365.500000 UNEXPECTED LONG FRAME DETECTED: 26.79ms elapsed, 2.08ms sim time, 1 ticks, 23392..23392.  (Last amnesty was 'FrameRateSpikeDump', 1.40s ago)
+Framerate spike report
+FrameTotal:    2.56ms, tolerance:    2.68ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.46ms   17.81%    0.51ms  Server Animation
+  0.32ms   12.41%    0.32ms  Server CheckTransmit
+  0.30ms   11.59%    0.30ms  Server PackEntities
+  0.29ms   11.22%    0.41ms  UserCommands
+  0.20ms    7.67%   26.83ms  Unaccounted
+  0.16ms    6.23%    1.14ms  Server Game
+  0.15ms    6.01%    2.11ms  Server Simulation
+  0.15ms    5.71%    0.15ms  HLTV
+  0.10ms    3.86%    0.10ms  Server LateWake
+  0.07ms    2.90%    0.07ms  Animation
+  0.07ms    2.70%    0.07ms  Server Physics
+
+[Tick 23569]['[DM]QDAST' depth=5 (22767..22771) ping=17ms, loss in/out = 1.84%/1.84%] CQ bloat: removed 1, max: 4, 1 ticks this frame
+368.484375 UNEXPECTED LONG FRAME DETECTED: 19.93ms elapsed, 1.49ms sim time, 1 ticks, 23583..23583.  (Last amnesty was 'FrameRateSpikeDump', 2.22s ago)
+Framerate spike report
+FrameTotal:    1.88ms, tolerance:    1.99ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.31ms   16.59%    0.36ms  Server Animation
+  0.29ms   15.22%    0.29ms  Server PackEntities
+  0.24ms   12.86%    0.34ms  UserCommands
+  0.15ms    7.87%   19.96ms  Unaccounted
+  0.13ms    6.66%    1.50ms  Server Simulation
+  0.12ms    6.45%    0.12ms  Server LateWake
+  0.11ms    5.96%    0.85ms  Server Game
+  0.10ms    5.57%    0.10ms  Server CheckTransmit
+  0.10ms    5.25%    0.10ms  HLTV
+  0.06ms    3.22%    0.06ms  Animation
+  0.05ms    2.52%    0.05ms  Server Physics
+
+[Tick 23663]['[DM]QDAST' empty starved x1=15.6ms ping=17ms, loss in/out = 0.42%/0.42%] LATE Recv usercmd 22860.  Margin:  8.3ms net +-1 queue = -7.3 total
+[Tick 23803]['[DM]QDAST' empty starved x1=15.6ms ping=17ms, loss in/out = 0.37%/0.37%] LATE Recv usercmd 23000.  Margin: 13.3ms net +-1 queue = -2.3 total
+374.484375 UNEXPECTED LONG FRAME DETECTED: 25.88ms elapsed, 1.86ms sim time, 1 ticks, 23967..23967.
+Framerate spike report
+FrameTotal:    2.26ms, tolerance:    2.59ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.51ms   22.68%    0.56ms  Server Animation
+  0.31ms   13.91%    1.88ms  Server Simulation
+  0.27ms   12.13%    0.27ms  Server PackEntities
+  0.20ms    8.80%    0.29ms  UserCommands
+  0.15ms    6.75%   25.91ms  Unaccounted
+  0.12ms    5.15%    0.12ms  HLTV
+  0.12ms    5.13%    0.12ms  Server CheckTransmit
+  0.11ms    4.88%    1.02ms  Server Game
+  0.11ms    4.65%    0.11ms  Server LateWake
+  0.06ms    2.78%    0.07ms  Server Physics
+  0.06ms    2.55%    0.06ms  Animation
+
+377.656250 UNEXPECTED LONG FRAME DETECTED: 40.21ms elapsed, 1.80ms sim time, 1 ticks, 24170..24170.  (Last amnesty was 'FrameRateSpikeDump', 2.42s ago)
+Framerate spike report
+FrameTotal:    2.20ms, tolerance:    4.02ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.39ms   17.91%    0.45ms  Server Animation
+  0.32ms   14.77%    1.82ms  Server Simulation
+  0.27ms   12.16%    0.27ms  Server PackEntities
+  0.24ms   11.03%    0.37ms  UserCommands
+  0.18ms    8.05%   40.25ms  Unaccounted
+  0.13ms    5.96%    1.00ms  Server Game
+  0.11ms    4.84%    0.11ms  Server CheckTransmit
+  0.09ms    4.27%    0.09ms  Server LateWake
+  0.08ms    3.84%    0.08ms  HLTV
+  0.08ms    3.43%    0.08ms  Animation
+  0.06ms    2.80%    0.07ms  Server Physics
+
+385.062500 UNEXPECTED LONG FRAME DETECTED: 41.71ms elapsed, 2.02ms sim time, 1 ticks, 24644..24644.
+Framerate spike report
+FrameTotal:    2.52ms, tolerance:    4.17ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.49ms   19.56%    0.57ms  Server Animation
+  0.33ms   13.15%    0.50ms  UserCommands
+  0.33ms   13.06%    2.04ms  Server Simulation
+  0.22ms    8.62%    0.22ms  Server PackEntities
+  0.19ms    7.64%   41.77ms  Unaccounted
+  0.17ms    6.60%    0.17ms  Server CheckTransmit
+  0.13ms    5.24%    1.22ms  Server Game
+  0.11ms    4.19%    0.11ms  Animation
+  0.10ms    3.83%    0.10ms  Server LateWake
+  0.08ms    3.22%    0.08ms  Client Rendering
+  0.07ms    2.59%    0.07ms  Server Physics
+
+386.359375 UNEXPECTED LONG FRAME DETECTED: 20.31ms elapsed, 19.98ms sim time, 1 ticks, 24727..24727.  (Last amnesty was 'FrameRateSpikeDump', 0.52s ago)
+Framerate spike report
+FrameTotal:   20.46ms, tolerance:    2.03ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+ 18.21ms   88.97%   18.21ms  Server CheckTransmit
+  0.37ms    1.79%   20.01ms  Server Simulation
+  0.35ms    1.72%    0.40ms  Server Animation
+  0.30ms    1.47%    0.30ms  Server PackEntities
+  0.29ms    1.40%    0.40ms  UserCommands
+  0.17ms    0.82%   20.34ms  Unaccounted
+  0.14ms    0.70%    1.00ms  Server Game
+  0.13ms    0.61%    0.13ms  Server LateWake
+  0.09ms    0.43%    0.09ms  HLTV
+  0.07ms    0.34%    0.07ms  Animation
+  0.06ms    0.31%    0.07ms  Server Physics
+
+386.984375 Long frame (FrameRateSpikeDump): 16.47ms elapsed, 16.18ms sim time, 1 ticks, 24767..24767.
+387.734375 UNEXPECTED LONG FRAME DETECTED: 28.06ms elapsed, 27.54ms sim time, 1 ticks, 24815..24815.  (Last amnesty was 'FrameRateSpikeDump', 0.61s ago)
+Framerate spike report
+FrameTotal:   28.17ms, tolerance:    2.81ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+ 11.84ms   42.02%   11.84ms  Server PackEntities
+ 11.50ms   40.84%   11.50ms  Server CheckTransmit
+  2.67ms    9.48%    2.73ms  Server Animation
+  0.67ms    2.37%   27.56ms  Server Simulation
+  0.35ms    1.23%   28.06ms  Unaccounted
+  0.26ms    0.92%    0.55ms  UserCommands
+  0.14ms    0.50%    3.39ms  Server Game
+  0.12ms    0.43%    0.12ms  Animation
+  0.10ms    0.37%    0.10ms  Server LateWake
+  0.10ms    0.35%    0.10ms  HLTV
+  0.09ms    0.31%    0.10ms  Server Physics
+
+388.484375 Long frame (FrameRateSpikeDump): 22.43ms elapsed, 2.36ms sim time, 1 ticks, 24863..24863.
+388.531250 Long frame (FrameRateSpikeDump): 17.23ms elapsed, 16.89ms sim time, 1 ticks, 24866..24866.
+388.890625 UNEXPECTED LONG FRAME DETECTED: 19.92ms elapsed, 19.60ms sim time, 1 ticks, 24889..24889.  (Last amnesty was 'FrameRateSpikeDump', 0.38s ago)
+Framerate spike report
+FrameTotal:   20.02ms, tolerance:    1.99ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+ 15.08ms   75.33%   15.08ms  Server CheckTransmit
+  3.02ms   15.06%    3.02ms  Server PackEntities
+  0.48ms    2.38%   19.63ms  Server Simulation
+  0.35ms    1.75%    0.40ms  Server Animation
+  0.24ms    1.19%    0.35ms  UserCommands
+  0.14ms    0.72%    0.94ms  Server Game
+  0.12ms    0.59%   19.94ms  Unaccounted
+  0.08ms    0.41%    0.08ms  Server LateWake
+  0.07ms    0.34%    0.07ms  HLTV
+  0.07ms    0.34%    0.07ms  Animation
+  0.06ms    0.30%    0.16ms  Frame Boundary
+
+389.359375 Long frame (FrameRateSpikeDump): 16.79ms elapsed, 16.50ms sim time, 1 ticks, 24919..24919.
+SteamNetworkingSockets lock held for 6.7ms.  (Performance warning.)  SendMessages
+This is usually a symptom of a general performance problem such as thread starvation.
+390.546875 UNEXPECTED LONG FRAME DETECTED: 16.85ms elapsed, 16.59ms sim time, 1 ticks, 24995..24995.  (Last amnesty was 'FrameRateSpikeDump', 0.89s ago)
+Framerate spike report
+FrameTotal:   19.38ms, tolerance:    1.69ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+ 10.80ms   55.73%   16.61ms  Server Simulation
+  4.52ms   23.33%    4.52ms  Server CheckTransmit
+  2.51ms   12.93%    2.51ms  Server LateWake
+  0.32ms    1.67%    0.40ms  Server Animation
+  0.25ms    1.28%    0.25ms  Server PackEntities
+  0.25ms    1.27%    0.39ms  UserCommands
+  0.13ms    0.65%    0.93ms  Server Game
+  0.11ms    0.59%   16.87ms  Unaccounted
+  0.10ms    0.49%    0.10ms  Animation
+  0.07ms    0.34%    0.07ms  HLTV
+  0.06ms    0.32%    0.07ms  Server Physics
+
+390.890625 Long frame (FrameRateSpikeDump): 21.84ms elapsed, 1.82ms sim time, 1 ticks, 25017..25017.
+[#308847792 UDP steamid:76561199180617881@77.45.229.235:56668 '[DM]QDAST'] closed by peer (2055): NETWORK_DISCONNECT_LOOPDEACTIVATE
+[Tick 25123]['[DM]QDAST' empty starved x4=62.5ms ping=17ms, loss in/out = 2.49%/2.49%] generating substitute command 24320 from 24320
+Steam Net connection #308847792 UDP steamid:76561199180617881@77.45.229.235:56668 '[DM]QDAST' closed by peer, reason 2055: NETWORK_DISCONNECT_LOOPDEACTIVATE
+Netchan '[DM]QDAST' closed unexpectedly: NETWORK_DISCONNECT_LOOPDEACTIVATE
+CloseSteamNetConnection handle #308847792 (userdata 0)
+Disassociating NetChan [DM]QDAST @ 77.45.229.235:56668 (77.45.229.235:56668) from Steam Net Connection handle #308847792 (userdata 0)
+SteamNetworkingSockets lock held for 12.6ms.  (Performance warning.)  CloseConnection,SendUDPacket
+This is usually a symptom of a general performance problem such as thread starvation.
+Removing Steam Net Connection for 77.45.229.235:56668, handle #308847792
+Disconnect client '[DM]QDAST' from server: NETWORK_DISCONNECT_LOOPDEACTIVATE
+L 08/18/2025 - 20:12:44: "[DM]QDAST<3><[U:1:1220352153]><TERRORIST>" disconnected (reason "NETWORK_DISCONNECT_LOOPDEACTIVATE")
+L 08/18/2025 - 20:12:44: "[DM]QDAST<3><[U:1:1220352153]><TERRORIST>" [-1808 -1089 -416] committed suicide with "world"
+L 08/18/2025 - 20:12:44: World triggered "SFUI_Notice_Round_Draw" (CT "0") (T "0")
+L 08/18/2025 - 20:12:44: Team "CT" scored "0" with "1" players
+L 08/18/2025 - 20:12:44: Team "TERRORIST" scored "0" with "1" players
+L 08/18/2025 - 20:12:44: MatchStatus: Team "CT" is unset.
+L 08/18/2025 - 20:12:44: MatchStatus: Team "TERRORIST" is unset.
+L 08/18/2025 - 20:12:44: MatchStatus: Score: 0:0 on map "de_nuke" RoundsPlayed: 0
+L 08/18/2025 - 20:12:44: World triggered "Round_End"
+Client 3 '[DM]QDAST' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+SV:  Dropped client '[DM]QDAST' from server(55): NETWORK_DISCONNECT_LOOPDEACTIVATE
+L 08/18/2025 - 20:12:44: "[DM]QDAST<3><STEAM_ID_PENDING><TERRORIST>" left buyzone with [ ]
+Setting shared equipment for 1220352153
+Equipping 0 in slot 15 for team 3
+392.984375 Long frame (RoundOver): 25.08ms elapsed, 24.72ms sim time, 1 ticks, 25151..25151.
+"SourceTV<0><BOT><Unassigned>" OnPreResetRound => CTMDBG, team 0  will switch 0 397.59 
+"[DM]QDAST<3><STEAM_ID_PENDING><TERRORIST>" OnPreResetRound => CTMDBG, team 2  will switch 0 397.59 
+Using spawn points configuration 0xB1608298
+L 08/18/2025 - 20:12:49: Starting Freeze period
+L 08/18/2025 - 20:12:49: JSON_BEGIN{
+L 08/18/2025 - 20:12:49: "name": "round_stats",
+L 08/18/2025 - 20:12:49: "round_number" : "1",
+L 08/18/2025 - 20:12:49: "score_t" : "0",
+L 08/18/2025 - 20:12:49: "score_ct" : "0",
+L 08/18/2025 - 20:12:49: "map" : "de_nuke",
+L 08/18/2025 - 20:12:49: "server" : "Counter-Strike 2",
+L 08/18/2025 - 20:12:49: "fields" : "             accountid,   team,  money,  kills, deaths,assists,    dmg,    hsp,    kdr,    adr,    mvp,     ef,     ud,     3k,     4k,     5k,clutchk, firstk,pistolk,sniperk, blindk,  bombk,firedmg,uniquek,  dinks,chickenk"
+L 08/18/2025 - 20:12:49: "players" : {
+L 08/18/2025 - 20:12:49: "player_0" : "                   0,      0,    800,      0,      0,      0,      0,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0"
+L 08/18/2025 - 20:12:49: "player_3" : "          1220352153,      2,    800,      0,      1,      0,      0,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0"
+L 08/18/2025 - 20:12:49: }}JSON_END
+L 08/18/2025 - 20:12:49: MatchStatus: Team "CT" is unset.
+L 08/18/2025 - 20:12:49: MatchStatus: Team "TERRORIST" is unset.
+L 08/18/2025 - 20:12:49: MatchStatus: Score: 0:0 on map "de_nuke" RoundsPlayed: 0
+397.593750 Long frame (FreezePeriod): 53.99ms elapsed, 53.56ms sim time, 1 ticks, 25446..25446.
+403.546875 Long frame (FreezePeriod): 22.50ms elapsed, 0.60ms sim time, 1 ticks, 25827..25827.
+L 08/18/2025 - 20:12:56: World triggered "Round_Start"
+407.828125 UNEXPECTED LONG FRAME DETECTED: 21.81ms elapsed, 0.62ms sim time, 1 ticks, 26101..26101.  (Last amnesty was 'FreezePeriod', 3.23s ago)
+Framerate spike report
+FrameTotal:    1.95ms, tolerance:    2.18ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  1.02ms   52.24%    1.02ms  Server LateWake
+  0.16ms    8.15%   21.84ms  Unaccounted
+  0.15ms    7.82%    0.64ms  Server Simulation
+  0.10ms    4.93%    0.20ms  Server Game
+  0.09ms    4.53%    0.09ms  Server PackEntities
+  0.08ms    3.89%    0.08ms  Server CheckTransmit
+  0.07ms    3.69%    0.07ms  HLTV
+  0.05ms    2.71%    0.11ms  Frame Boundary
+  0.05ms    2.56%    0.21ms  Server Send Networking
+  0.04ms    2.30%    0.04ms  Server Physics
+  0.03ms    1.44%    0.03ms  Client Input/Output
+
+407.890625 Long frame (FrameRateSpikeDump): 24.52ms elapsed, 1.27ms sim time, 1 ticks, 26105..26105.
+408.265625 Long frame (FrameRateSpikeDump): 21.58ms elapsed, 0.61ms sim time, 1 ticks, 26129..26129.
+409.687500 UNEXPECTED LONG FRAME DETECTED: 19.56ms elapsed, 0.57ms sim time, 1 ticks, 26220..26220.  (Last amnesty was 'FrameRateSpikeDump', 1.08s ago)
+Framerate spike report
+FrameTotal:    0.95ms, tolerance:    1.96ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.17ms   17.77%   19.61ms  Unaccounted
+  0.12ms   12.20%    0.59ms  Server Simulation
+  0.10ms   11.00%    0.10ms  HLTV
+  0.09ms    9.92%    0.19ms  Server Game
+  0.08ms    8.31%    0.08ms  Server LateWake
+  0.08ms    8.04%    0.08ms  Server PackEntities
+  0.07ms    7.22%    0.07ms  Server CheckTransmit
+  0.05ms    4.82%    0.09ms  Frame Boundary
+  0.04ms    4.33%    0.04ms  Server Physics
+  0.03ms    2.84%    0.17ms  Server Send Networking
+  0.03ms    2.79%    0.03ms  Client Input/Output
+
+437.875000 UNEXPECTED LONG FRAME DETECTED: 36.00ms elapsed, 0.55ms sim time, 1 ticks, 28024..28024.
+Framerate spike report
+FrameTotal:    1.16ms, tolerance:    3.60ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.25ms   21.67%   36.12ms  Unaccounted
+  0.21ms   18.36%    0.21ms  Server LateWake
+  0.12ms   10.66%    0.57ms  Server Simulation
+  0.10ms    8.49%    0.10ms  Server CheckTransmit
+  0.08ms    7.19%    0.17ms  Server Game
+  0.08ms    7.02%    0.08ms  Server PackEntities
+  0.05ms    4.59%    0.05ms  HLTV
+  0.05ms    4.15%    0.10ms  Frame Boundary
+  0.04ms    3.28%    0.04ms  Server Physics
+  0.03ms    2.64%    0.03ms  Client Input/Output
+  0.03ms    2.28%    0.21ms  Server Send Networking
+
+443.078125 UNEXPECTED LONG FRAME DETECTED: 24.68ms elapsed, 0.51ms sim time, 1 ticks, 28357..28357.  (Last amnesty was 'FrameRateSpikeDump', 4.40s ago)
+Framerate spike report
+FrameTotal:    1.01ms, tolerance:    2.47ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.23ms   22.48%   24.71ms  Unaccounted
+  0.14ms   14.31%    0.52ms  Server Simulation
+  0.08ms    8.22%    0.18ms  Server Game
+  0.08ms    7.94%    0.09ms  EventFrameBoundary_t
+  0.08ms    7.94%    0.08ms  Server LateWake
+  0.07ms    6.52%    0.07ms  Server PackEntities
+  0.05ms    5.42%    0.05ms  Server CheckTransmit
+  0.05ms    5.05%    0.05ms  HLTV
+  0.05ms    4.56%    0.15ms  Frame Boundary
+  0.04ms    3.83%    0.04ms  Server Physics
+  0.03ms    2.92%    0.03ms  Client Input/Output
+
+445.078125 UNEXPECTED LONG FRAME DETECTED: 20.90ms elapsed, 0.52ms sim time, 1 ticks, 28485..28485.  (Last amnesty was 'FrameRateSpikeDump', 1.22s ago)
+Framerate spike report
+FrameTotal:    1.13ms, tolerance:    2.09ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.38ms   33.61%   21.06ms  Unaccounted
+  0.14ms   12.48%    0.55ms  Server Simulation
+  0.09ms    8.01%    0.20ms  Server Game
+  0.08ms    6.86%    0.08ms  Server LateWake
+  0.07ms    5.98%    0.07ms  Server PackEntities
+  0.06ms    5.26%    0.06ms  Server CheckTransmit
+  0.05ms    4.74%    0.05ms  HLTV
+  0.05ms    4.05%    0.09ms  Frame Boundary
+  0.04ms    3.68%    0.04ms  Server Physics
+  0.04ms    3.31%    0.04ms  GameRules
+  0.03ms    2.55%    0.16ms  Server Send Networking
+
+466.703125 UNEXPECTED LONG FRAME DETECTED: 24.46ms elapsed, 24.09ms sim time, 1 ticks, 29869..29869.
+Framerate spike report
+FrameTotal:   26.40ms, tolerance:    2.45ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+ 19.12ms   72.41%   19.12ms  Server Physics
+  4.33ms   16.41%   23.54ms  Server Game
+  1.90ms    7.21%    1.90ms  Server LateWake
+  0.22ms    0.82%   24.11ms  Server Simulation
+  0.21ms    0.79%   24.50ms  Unaccounted
+  0.11ms    0.40%    0.11ms  Server CheckTransmit
+  0.10ms    0.39%    0.10ms  Server PackEntities
+  0.09ms    0.35%    0.09ms  HLTV
+  0.07ms    0.26%    0.13ms  Frame Boundary
+  0.06ms    0.22%    0.27ms  Server Send Networking
+  0.05ms    0.17%    0.05ms  Client Input/Output
+
+466.750000 Long frame (FrameRateSpikeDump): 21.42ms elapsed, 0.68ms sim time, 1 ticks, 29872..29872.
+475.250000 UNEXPECTED LONG FRAME DETECTED: 19.31ms elapsed, 0.93ms sim time, 1 ticks, 30416..30416.
+Framerate spike report
+FrameTotal:    1.45ms, tolerance:    1.93ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.42ms   28.58%    0.95ms  Server Simulation
+  0.16ms   11.32%   19.35ms  Unaccounted
+  0.13ms    9.25%    0.13ms  HLTV
+  0.11ms    7.67%    0.11ms  Client Rendering
+  0.11ms    7.55%    0.11ms  Server LateWake
+  0.09ms    6.53%    0.21ms  Server Game
+  0.08ms    5.42%    0.08ms  Server PackEntities
+  0.07ms    5.03%    0.07ms  Server CheckTransmit
+  0.05ms    3.63%    0.20ms  Frame Boundary
+  0.05ms    3.31%    0.05ms  Server Physics
+  0.04ms    2.90%    0.19ms  Server Send Networking
+
+488.578125 UNEXPECTED LONG FRAME DETECTED: 19.20ms elapsed, 0.51ms sim time, 1 ticks, 31269..31269.
+Framerate spike report
+FrameTotal:    0.87ms, tolerance:    1.92ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.16ms   17.93%   19.25ms  Unaccounted
+  0.14ms   15.90%    0.53ms  Server Simulation
+  0.08ms    9.39%    0.17ms  Server Game
+  0.08ms    9.11%    0.08ms  Server LateWake
+  0.08ms    8.62%    0.08ms  HLTV
+  0.07ms    7.88%    0.07ms  Server PackEntities
+  0.05ms    5.79%    0.05ms  Server CheckTransmit
+  0.04ms    4.64%    0.09ms  Frame Boundary
+  0.04ms    4.14%    0.04ms  Server Physics
+  0.03ms    2.88%    0.14ms  Server Send Networking
+  0.02ms    2.84%    0.02ms  Client Input/Output
+
+492.281250 UNEXPECTED LONG FRAME DETECTED: 30.98ms elapsed, 0.53ms sim time, 1 ticks, 31506..31506.  (Last amnesty was 'FrameRateSpikeDump', 2.94s ago)
+Framerate spike report
+FrameTotal:    0.92ms, tolerance:    3.10ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.18ms   19.59%   31.03ms  Unaccounted
+  0.12ms   12.61%    0.54ms  Server Simulation
+  0.09ms   10.07%    0.18ms  Server Game
+  0.09ms    9.97%    0.09ms  HLTV
+  0.08ms    8.80%    0.08ms  Server LateWake
+  0.07ms    7.56%    0.07ms  Server PackEntities
+  0.05ms    5.92%    0.05ms  Server CheckTransmit
+  0.04ms    4.64%    0.09ms  Frame Boundary
+  0.04ms    3.97%    0.04ms  Server Physics
+  0.03ms    2.94%    0.03ms  Client Input/Output
+  0.03ms    2.88%    0.15ms  Server Send Networking
+
+493.640625 UNEXPECTED LONG FRAME DETECTED: 23.02ms elapsed, 0.59ms sim time, 1 ticks, 31593..31593.  (Last amnesty was 'FrameRateSpikeDump', 0.59s ago)
+Framerate spike report
+FrameTotal:    1.05ms, tolerance:    2.30ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.22ms   20.83%   23.10ms  Unaccounted
+  0.13ms   12.25%    0.60ms  Server Simulation
+  0.11ms   10.57%    0.11ms  HLTV
+  0.09ms    8.61%    0.19ms  Server Game
+  0.08ms    7.69%    0.08ms  Server LateWake
+  0.08ms    7.65%    0.08ms  Server PackEntities
+  0.07ms    6.57%    0.07ms  Server CheckTransmit
+  0.06ms    5.28%    0.11ms  Frame Boundary
+  0.04ms    4.00%    0.04ms  Server Physics
+  0.03ms    2.89%    0.03ms  Client Input/Output
+  0.03ms    2.75%    0.18ms  Server Send Networking
+
+504.328125 UNEXPECTED LONG FRAME DETECTED: 24.48ms elapsed, 0.88ms sim time, 1 ticks, 32277..32277.
+Framerate spike report
+FrameTotal:    1.43ms, tolerance:    2.45ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.25ms   17.32%   24.55ms  Unaccounted
+  0.19ms   13.41%    0.90ms  Server Simulation
+  0.15ms   10.79%    0.31ms  Server Game
+  0.14ms    9.64%    0.14ms  HLTV
+  0.11ms    7.83%    0.11ms  Server PackEntities
+  0.10ms    7.02%    0.10ms  Server CheckTransmit
+  0.10ms    6.73%    0.10ms  Server LateWake
+  0.07ms    4.75%    0.14ms  Frame Boundary
+  0.07ms    4.62%    0.07ms  Server Physics
+  0.05ms    3.25%    0.05ms  Client Input/Output
+  0.05ms    3.15%    0.26ms  Server Send Networking
+
+508.812500 UNEXPECTED LONG FRAME DETECTED: 23.31ms elapsed, 0.52ms sim time, 1 ticks, 32564..32564.  (Last amnesty was 'FrameRateSpikeDump', 3.71s ago)
+Framerate spike report
+FrameTotal:    0.88ms, tolerance:    2.33ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.15ms   16.97%   23.35ms  Unaccounted
+  0.12ms   14.05%    0.53ms  Server Simulation
+  0.09ms    9.91%    0.19ms  Server Game
+  0.08ms    9.34%    0.08ms  Server LateWake
+  0.07ms    8.06%    0.07ms  HLTV
+  0.07ms    7.68%    0.07ms  Server PackEntities
+  0.06ms    6.31%    0.06ms  Server CheckTransmit
+  0.05ms    5.13%    0.09ms  Frame Boundary
+  0.04ms    5.00%    0.04ms  Server Physics
+  0.03ms    3.19%    0.15ms  Server Send Networking
+  0.03ms    2.98%    0.03ms  Client Input/Output
+
+509.171875 Long frame (FrameRateSpikeDump): 19.42ms elapsed, 0.55ms sim time, 1 ticks, 32587..32587.
+510.625000 UNEXPECTED LONG FRAME DETECTED: 22.12ms elapsed, 0.83ms sim time, 1 ticks, 32680..32680.  (Last amnesty was 'FrameRateSpikeDump', 1.04s ago)
+Framerate spike report
+FrameTotal:    9.34ms, tolerance:    2.21ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  8.20ms   87.76%   23.69ms  Unaccounted
+  0.28ms    3.02%    0.86ms  Server Simulation
+  0.12ms    1.33%    0.12ms  HLTV
+  0.11ms    1.19%    0.11ms  Server PackEntities
+  0.10ms    1.09%    0.10ms  Server CheckTransmit
+  0.09ms    0.92%    0.09ms  Server LateWake
+  0.08ms    0.91%    0.19ms  Server Game
+  0.07ms    0.79%    0.16ms  Frame Boundary
+  0.06ms    0.61%    0.27ms  Server Send Networking
+  0.04ms    0.48%    0.04ms  Server Physics
+  0.04ms    0.39%    0.04ms  Client Rendering
+
+511.046875 Long frame (FrameRateSpikeDump): 19.39ms elapsed, 0.76ms sim time, 1 ticks, 32707..32707.
+511.125000 Long frame (FrameRateSpikeDump): 20.00ms elapsed, 0.71ms sim time, 1 ticks, 32712..32712.
+529.750000 UNEXPECTED LONG FRAME DETECTED: 19.70ms elapsed, 0.77ms sim time, 1 ticks, 33904..33904.
+Framerate spike report
+FrameTotal:    2.94ms, tolerance:    1.97ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  1.62ms   55.25%    1.62ms  Server LateWake
+  0.34ms   11.62%   19.86ms  Unaccounted
+  0.19ms    6.45%    0.79ms  Server Simulation
+  0.14ms    4.65%    0.28ms  Server Game
+  0.10ms    3.32%    0.10ms  Server PackEntities
+  0.07ms    2.51%    0.07ms  HLTV
+  0.07ms    2.50%    0.24ms  Server Send Networking
+  0.07ms    2.48%    0.07ms  Server CheckTransmit
+  0.07ms    2.21%    0.14ms  Frame Boundary
+  0.06ms    2.03%    0.06ms  Server Physics
+  0.04ms    1.50%    0.04ms  Client Input/Output
+
+542.109375 UNEXPECTED LONG FRAME DETECTED: 21.84ms elapsed, 0.51ms sim time, 1 ticks, 34695..34695.
+Framerate spike report
+FrameTotal:    0.88ms, tolerance:    2.18ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.16ms   18.22%   21.89ms  Unaccounted
+  0.12ms   13.98%    0.53ms  Server Simulation
+  0.09ms    9.80%    0.18ms  Server Game
+  0.08ms    8.96%    0.08ms  Server LateWake
+  0.08ms    8.81%    0.08ms  HLTV
+  0.07ms    7.52%    0.07ms  Server PackEntities
+  0.05ms    6.04%    0.05ms  Server CheckTransmit
+  0.05ms    5.23%    0.09ms  Frame Boundary
+  0.04ms    4.31%    0.04ms  Server Physics
+  0.03ms    3.20%    0.15ms  Server Send Networking
+  0.02ms    2.81%    0.02ms  Client Input/Output
+
+543.265625 UNEXPECTED LONG FRAME DETECTED: 20.11ms elapsed, 0.61ms sim time, 1 ticks, 34769..34769.  (Last amnesty was 'FrameRateSpikeDump', 0.38s ago)
+Framerate spike report
+FrameTotal:    1.03ms, tolerance:    2.01ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.17ms   16.24%    0.26ms  Server Game
+  0.14ms   13.41%    0.63ms  Server Simulation
+  0.14ms   13.08%   20.14ms  Unaccounted
+  0.10ms   10.14%    0.10ms  Server LateWake
+  0.08ms    7.72%    0.08ms  HLTV
+  0.07ms    6.78%    0.07ms  Server PackEntities
+  0.07ms    6.58%    0.13ms  Frame Boundary
+  0.05ms    5.07%    0.05ms  Server CheckTransmit
+  0.04ms    3.92%    0.04ms  Server Physics
+  0.04ms    3.42%    0.04ms  Client Rendering
+  0.03ms    2.94%    0.03ms  Client Input/Output
+
+545.218750 UNEXPECTED LONG FRAME DETECTED: 20.28ms elapsed, 0.66ms sim time, 1 ticks, 34894..34894.  (Last amnesty was 'FrameRateSpikeDump', 1.18s ago)
+Framerate spike report
+FrameTotal:    1.82ms, tolerance:    2.03ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.77ms   42.53%    0.77ms  Server LateWake
+  0.16ms    8.82%   20.31ms  Unaccounted
+  0.14ms    7.65%    0.68ms  Server Simulation
+  0.11ms    6.18%    0.18ms  Frame Boundary
+  0.11ms    6.14%    0.11ms  HLTV
+  0.10ms    5.55%    0.10ms  Server PackEntities
+  0.10ms    5.38%    0.20ms  Server Game
+  0.07ms    4.03%    0.07ms  Server CheckTransmit
+  0.05ms    2.76%    0.22ms  Server Send Networking
+  0.05ms    2.62%    0.05ms  Server Physics
+  0.03ms    1.64%    0.03ms  Client Input/Output
+
+569.765625 UNEXPECTED LONG FRAME DETECTED: 25.79ms elapsed, 0.55ms sim time, 1 ticks, 36465..36465.
+Framerate spike report
+FrameTotal:    1.01ms, tolerance:    2.58ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.24ms   23.44%   25.88ms  Unaccounted
+  0.13ms   12.60%    0.57ms  Server Simulation
+  0.09ms    9.36%    0.21ms  Server Game
+  0.08ms    8.05%    0.08ms  Server LateWake
+  0.07ms    7.07%    0.07ms  Server PackEntities
+  0.07ms    7.02%    0.07ms  HLTV
+  0.06ms    5.68%    0.06ms  Server CheckTransmit
+  0.05ms    4.65%    0.09ms  Frame Boundary
+  0.04ms    3.94%    0.04ms  GameRules
+  0.04ms    3.94%    0.04ms  Server Physics
+  0.03ms    2.94%    0.16ms  Server Send Networking
+
+576.265625 UNEXPECTED LONG FRAME DETECTED: 19.83ms elapsed, 0.81ms sim time, 1 ticks, 36881..36881.
+Framerate spike report
+FrameTotal:    5.47ms, tolerance:    1.98ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  4.40ms   80.47%   19.92ms  Unaccounted
+  0.32ms    5.84%    0.83ms  Server Simulation
+  0.19ms    3.44%    0.30ms  Server Game
+  0.10ms    1.83%    0.10ms  Server LateWake
+  0.07ms    1.34%    0.07ms  Server PackEntities
+  0.06ms    1.06%    0.06ms  Server CheckTransmit
+  0.05ms    0.97%    0.10ms  Frame Boundary
+  0.05ms    0.93%    0.05ms  HLTV
+  0.04ms    0.79%    0.04ms  Server Physics
+  0.04ms    0.73%    0.04ms  Client Input/Output
+  0.03ms    0.52%    0.16ms  Server Send Networking
+
+580.484375 UNEXPECTED LONG FRAME DETECTED: 25.27ms elapsed, 0.53ms sim time, 1 ticks, 37151..37151.  (Last amnesty was 'FrameRateSpikeDump', 3.45s ago)
+Framerate spike report
+FrameTotal:    0.94ms, tolerance:    2.53ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.17ms   18.44%   25.31ms  Unaccounted
+  0.14ms   14.57%    0.55ms  Server Simulation
+  0.09ms    9.72%    0.19ms  Server Game
+  0.09ms    9.21%    0.09ms  Server PackEntities
+  0.08ms    8.47%    0.08ms  Server LateWake
+  0.05ms    5.55%    0.05ms  Server CheckTransmit
+  0.05ms    5.55%    0.11ms  Frame Boundary
+  0.05ms    5.19%    0.05ms  HLTV
+  0.04ms    4.43%    0.04ms  Server Physics
+  0.03ms    3.33%    0.17ms  Server Send Networking
+  0.03ms    3.00%    0.03ms  EventFrameBoundary_t
+
+589.046875 UNEXPECTED LONG FRAME DETECTED: 23.63ms elapsed, 0.60ms sim time, 1 ticks, 37699..37699.
+Framerate spike report
+FrameTotal:    1.04ms, tolerance:    2.36ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.19ms   18.21%   23.69ms  Unaccounted
+  0.14ms   13.53%    0.62ms  Server Simulation
+  0.10ms    9.40%    0.20ms  Server Game
+  0.09ms    8.30%    0.09ms  Server PackEntities
+  0.08ms    7.87%    0.08ms  Server LateWake
+  0.08ms    7.25%    0.08ms  Server CheckTransmit
+  0.06ms    5.73%    0.06ms  HLTV
+  0.05ms    5.25%    0.12ms  Frame Boundary
+  0.05ms    4.44%    0.05ms  Server Physics
+  0.04ms    4.01%    0.20ms  Server Send Networking
+  0.04ms    3.59%    0.04ms  EventFrameBoundary_t
+
+590.062500 UNEXPECTED LONG FRAME DETECTED: 22.29ms elapsed, 0.53ms sim time, 1 ticks, 37764..37764.  (Last amnesty was 'FrameRateSpikeDump', 0.24s ago)
+Framerate spike report
+FrameTotal:    0.98ms, tolerance:    2.23ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.18ms   18.83%   22.36ms  Unaccounted
+  0.13ms   13.06%    0.55ms  Server Simulation
+  0.09ms    8.98%    0.14ms  Frame Boundary
+  0.08ms    8.64%    0.08ms  Server LateWake
+  0.08ms    8.62%    0.17ms  Server Game
+  0.08ms    7.75%    0.08ms  Server PackEntities
+  0.08ms    7.74%    0.08ms  HLTV
+  0.07ms    7.22%    0.07ms  Server CheckTransmit
+  0.03ms    3.57%    0.03ms  Server Physics
+  0.03ms    3.07%    0.18ms  Server Send Networking
+  0.03ms    2.56%    0.03ms  Client Input/Output
+
+594.125000 UNEXPECTED LONG FRAME DETECTED: 25.19ms elapsed, 0.45ms sim time, 1 ticks, 38024..38024.  (Last amnesty was 'FrameRateSpikeDump', 3.29s ago)
+Framerate spike report
+FrameTotal:    1.03ms, tolerance:    2.52ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.24ms   22.83%    0.24ms  Client Rendering
+  0.16ms   15.83%   25.24ms  Unaccounted
+  0.10ms    9.86%    0.47ms  Server Simulation
+  0.07ms    7.10%    0.07ms  Server LateWake
+  0.07ms    7.00%    0.15ms  Server Game
+  0.07ms    6.69%    0.07ms  Server PackEntities
+  0.07ms    6.41%    0.07ms  Server CheckTransmit
+  0.05ms    5.16%    0.05ms  HLTV
+  0.05ms    4.64%    0.31ms  Frame Boundary
+  0.03ms    3.10%    0.03ms  Server Physics
+  0.03ms    2.80%    0.16ms  Server Send Networking
+
+598.140625 UNEXPECTED LONG FRAME DETECTED: 31.82ms elapsed, 0.49ms sim time, 1 ticks, 38281..38281.  (Last amnesty was 'FrameRateSpikeDump', 3.25s ago)
+Framerate spike report
+FrameTotal:    0.91ms, tolerance:    3.18ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.21ms   22.59%   31.91ms  Unaccounted
+  0.12ms   13.67%    0.50ms  Server Simulation
+  0.08ms    8.98%    0.08ms  Server LateWake
+  0.08ms    8.89%    0.17ms  Server Game
+  0.08ms    8.54%    0.08ms  Server PackEntities
+  0.05ms    5.70%    0.05ms  Server CheckTransmit
+  0.05ms    5.47%    0.05ms  HLTV
+  0.05ms    5.02%    0.09ms  Frame Boundary
+  0.04ms    4.12%    0.04ms  Server Physics
+  0.03ms    3.25%    0.03ms  Client Input/Output
+  0.03ms    2.91%    0.16ms  Server Send Networking
+
+Certificate expires in 47h50m at 1755709572 (current time 1755537372), will renew in 45h50m
+615.140625 UNEXPECTED LONG FRAME DETECTED: 23.19ms elapsed, 0.59ms sim time, 1 ticks, 39369..39369.
+Framerate spike report
+FrameTotal:    8.58ms, tolerance:    2.32ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  7.77ms   90.53%   23.29ms  Unaccounted
+  0.14ms    1.63%    0.61ms  Server Simulation
+  0.10ms    1.14%    0.10ms  Server PackEntities
+  0.09ms    1.03%    0.20ms  Server Game
+  0.08ms    0.96%    0.08ms  Server LateWake
+  0.08ms    0.88%    0.08ms  HLTV
+  0.07ms    0.76%    0.07ms  Server CheckTransmit
+  0.05ms    0.52%    0.09ms  Frame Boundary
+  0.04ms    0.52%    0.04ms  GameRules
+  0.04ms    0.45%    0.04ms  Server Physics
+  0.03ms    0.32%    0.19ms  Server Send Networking
+
+628.859375 UNEXPECTED LONG FRAME DETECTED: 69.00ms elapsed, 0.68ms sim time, 1 ticks, 40247..40247.
+Framerate spike report
+FrameTotal:    1.13ms, tolerance:    6.90ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.20ms   18.13%   69.05ms  Unaccounted
+  0.15ms   12.91%    0.29ms  Server Game
+  0.13ms   11.43%    0.70ms  Server Simulation
+  0.09ms    8.25%    0.09ms  Server Physics
+  0.08ms    7.54%    0.08ms  Server LateWake
+  0.08ms    7.45%    0.08ms  Server PackEntities
+  0.08ms    7.09%    0.08ms  HLTV
+  0.07ms    6.30%    0.07ms  Server CheckTransmit
+  0.06ms    5.41%    0.11ms  Frame Boundary
+  0.03ms    2.56%    0.18ms  Server Send Networking
+  0.03ms    2.49%    0.03ms  Client Input/Output
+
+628.921875 Long frame (FrameRateSpikeDump): 16.39ms elapsed, 15.72ms sim time, 4 ticks, 40248..40251.
+631.859375 UNEXPECTED LONG FRAME DETECTED: 20.96ms elapsed, 0.69ms sim time, 1 ticks, 40439..40439.  (Last amnesty was 'FrameRateSpikeDump', 2.18s ago)
+Framerate spike report
+FrameTotal:    1.13ms, tolerance:    2.10ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.23ms   20.74%    0.23ms  HLTV
+  0.19ms   16.70%   21.03ms  Unaccounted
+  0.12ms   11.00%    0.71ms  Server Simulation
+  0.09ms    7.64%    0.09ms  Server CheckTransmit
+  0.08ms    7.15%    0.08ms  Server LateWake
+  0.08ms    6.94%    0.16ms  Server Game
+  0.08ms    6.89%    0.08ms  Server PackEntities
+  0.05ms    4.73%    0.12ms  Frame Boundary
+  0.04ms    3.18%    0.04ms  Server Physics
+  0.03ms    2.63%    0.19ms  Server Send Networking
+  0.03ms    2.24%    0.03ms  Client Input/Output
+
+649.296875 UNEXPECTED LONG FRAME DETECTED: 24.38ms elapsed, 0.70ms sim time, 1 ticks, 41555..41555.
+Framerate spike report
+FrameTotal:    1.25ms, tolerance:    2.44ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.30ms   23.94%   24.46ms  Unaccounted
+  0.23ms   18.40%    0.72ms  Server Simulation
+  0.10ms    8.35%    0.10ms  Server Physics
+  0.09ms    7.06%    0.09ms  HLTV
+  0.08ms    6.63%    0.08ms  Server LateWake
+  0.08ms    6.37%    0.23ms  Server Game
+  0.07ms    5.92%    0.07ms  Server PackEntities
+  0.07ms    5.56%    0.07ms  Server CheckTransmit
+  0.06ms    4.67%    0.12ms  Frame Boundary
+  0.03ms    2.44%    0.04ms  EventFrameBoundary_t
+  0.03ms    2.34%    0.17ms  Server Send Networking
+
+649.515625 Long frame (FrameRateSpikeDump): 20.94ms elapsed, 0.97ms sim time, 1 ticks, 41569..41569.
+649.906250 Long frame (FrameRateSpikeDump): 29.83ms elapsed, 0.68ms sim time, 1 ticks, 41594..41594.
+667.921875 UNEXPECTED LONG FRAME DETECTED: 19.67ms elapsed, 0.41ms sim time, 1 ticks, 42747..42747.
+Framerate spike report
+FrameTotal:    0.81ms, tolerance:    1.97ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.16ms   20.31%   19.73ms  Unaccounted
+  0.11ms   14.01%    0.11ms  Server LateWake
+  0.10ms   12.39%    0.43ms  Server Simulation
+  0.07ms    8.48%    0.13ms  Server Game
+  0.06ms    7.52%    0.06ms  Server PackEntities
+  0.06ms    7.13%    0.06ms  HLTV
+  0.05ms    5.99%    0.05ms  Server CheckTransmit
+  0.04ms    5.22%    0.08ms  Frame Boundary
+  0.03ms    3.40%    0.03ms  Server Physics
+  0.03ms    3.28%    0.14ms  Server Send Networking
+  0.02ms    2.59%    0.02ms  Client Input/Output
+
+674.671875 UNEXPECTED LONG FRAME DETECTED: 19.42ms elapsed, 0.46ms sim time, 1 ticks, 43179..43179.
+Framerate spike report
+FrameTotal:    4.60ms, tolerance:    1.94ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  3.94ms   85.67%   19.50ms  Unaccounted
+  0.12ms    2.65%    0.12ms  HLTV
+  0.10ms    2.08%    0.48ms  Server Simulation
+  0.07ms    1.63%    0.07ms  Server LateWake
+  0.06ms    1.34%    0.13ms  Server Game
+  0.06ms    1.31%    0.06ms  Server PackEntities
+  0.05ms    1.08%    0.05ms  Server CheckTransmit
+  0.04ms    0.93%    0.08ms  Frame Boundary
+  0.03ms    0.58%    0.03ms  Server Physics
+  0.03ms    0.55%    0.14ms  Server Send Networking
+  0.02ms    0.46%    0.02ms  Client Input/Output
+
+680.125000 UNEXPECTED LONG FRAME DETECTED: 22.94ms elapsed, 0.49ms sim time, 1 ticks, 43528..43528.  (Last amnesty was 'FrameRateSpikeDump', 4.68s ago)
+Framerate spike report
+FrameTotal:    4.19ms, tolerance:    2.29ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  3.43ms   81.97%   23.03ms  Unaccounted
+  0.12ms    2.87%    0.51ms  Server Simulation
+  0.09ms    2.18%    0.09ms  Server LateWake
+  0.09ms    2.05%    0.09ms  Server CheckTransmit
+  0.08ms    1.83%    0.15ms  Server Game
+  0.07ms    1.79%    0.07ms  Server PackEntities
+  0.06ms    1.43%    0.12ms  Frame Boundary
+  0.06ms    1.32%    0.06ms  HLTV
+  0.03ms    0.69%    0.03ms  Server Physics
+  0.03ms    0.69%    0.03ms  Client Input/Output
+  0.03ms    0.65%    0.19ms  Server Send Networking
+
+682.000000 UNEXPECTED LONG FRAME DETECTED: 21.49ms elapsed, 0.51ms sim time, 1 ticks, 43648..43648.  (Last amnesty was 'FrameRateSpikeDump', 1.10s ago)
+Framerate spike report
+FrameTotal:    0.90ms, tolerance:    2.15ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.14ms   15.18%   21.53ms  Unaccounted
+  0.12ms   13.91%    0.12ms  Server LateWake
+  0.11ms   12.45%    0.53ms  Server Simulation
+  0.07ms    8.15%    0.07ms  Server PackEntities
+  0.07ms    8.08%    0.15ms  Server Game
+  0.07ms    7.83%    0.07ms  Server CheckTransmit
+  0.06ms    7.11%    0.06ms  HLTV
+  0.04ms    4.93%    0.08ms  Frame Boundary
+  0.03ms    3.48%    0.03ms  Server Physics
+  0.03ms    3.32%    0.17ms  Server Send Networking
+  0.03ms    3.31%    0.03ms  Steam
+
+683.656250 UNEXPECTED LONG FRAME DETECTED: 19.51ms elapsed, 0.84ms sim time, 1 ticks, 43754..43754.  (Last amnesty was 'FrameRateSpikeDump', 0.88s ago)
+Framerate spike report
+FrameTotal:    1.28ms, tolerance:    1.95ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.51ms   39.80%    0.86ms  Server Simulation
+  0.22ms   17.28%   19.57ms  Unaccounted
+  0.09ms    7.03%    0.09ms  Server LateWake
+  0.08ms    5.94%    0.15ms  Server Game
+  0.07ms    5.23%    0.07ms  Server CheckTransmit
+  0.06ms    4.69%    0.06ms  Server PackEntities
+  0.04ms    3.33%    0.04ms  HLTV
+  0.04ms    3.30%    0.08ms  Frame Boundary
+  0.03ms    2.47%    0.03ms  Server Physics
+  0.03ms    2.38%    0.16ms  Server Send Networking
+  0.02ms    1.68%    0.02ms  Client Input/Output
+
+683.765625 Long frame (FrameRateSpikeDump): 24.01ms elapsed, 0.46ms sim time, 1 ticks, 43761..43761.
+684.125000 Long frame (FrameRateSpikeDump): 19.55ms elapsed, 0.56ms sim time, 1 ticks, 43784..43784.
+686.890625 UNEXPECTED LONG FRAME DETECTED: 23.08ms elapsed, 0.52ms sim time, 1 ticks, 43961..43961.  (Last amnesty was 'FrameRateSpikeDump', 2.46s ago)
+Framerate spike report
+FrameTotal:    0.96ms, tolerance:    2.31ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.20ms   20.85%   23.13ms  Unaccounted
+  0.12ms   12.56%    0.54ms  Server Simulation
+  0.10ms   10.46%    0.10ms  Server LateWake
+  0.08ms    8.67%    0.17ms  Server Game
+  0.08ms    8.12%    0.08ms  Server PackEntities
+  0.07ms    7.71%    0.07ms  HLTV
+  0.07ms    6.91%    0.07ms  Server CheckTransmit
+  0.05ms    4.71%    0.09ms  Frame Boundary
+  0.04ms    3.87%    0.04ms  Server Physics
+  0.03ms    2.93%    0.03ms  Client Input/Output
+  0.03ms    2.74%    0.17ms  Server Send Networking
+
+692.421875 UNEXPECTED LONG FRAME DETECTED: 20.25ms elapsed, 0.64ms sim time, 1 ticks, 44315..44315.  (Last amnesty was 'FrameRateSpikeDump', 4.75s ago)
+Framerate spike report
+FrameTotal:    1.12ms, tolerance:    2.02ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.24ms   21.05%   20.31ms  Unaccounted
+  0.15ms   13.67%    0.66ms  Server Simulation
+  0.10ms    9.10%    0.10ms  Server PackEntities
+  0.09ms    8.38%    0.20ms  Server Game
+  0.09ms    7.73%    0.09ms  Server CheckTransmit
+  0.08ms    7.15%    0.08ms  Server LateWake
+  0.07ms    6.23%    0.07ms  HLTV
+  0.06ms    4.96%    0.11ms  Frame Boundary
+  0.05ms    4.45%    0.24ms  Server Send Networking
+  0.04ms    3.94%    0.04ms  Server Physics
+  0.03ms    2.76%    0.03ms  Client Input/Output
+
+695.328125 UNEXPECTED LONG FRAME DETECTED: 20.27ms elapsed, 0.58ms sim time, 1 ticks, 44501..44501.  (Last amnesty was 'FrameRateSpikeDump', 2.13s ago)
+Framerate spike report
+FrameTotal:    3.44ms, tolerance:    2.03ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  2.29ms   66.58%   20.30ms  Unaccounted
+  0.40ms   11.76%    0.40ms  Server LateWake
+  0.14ms    3.99%    0.60ms  Server Simulation
+  0.10ms    2.81%    0.20ms  Server Game
+  0.08ms    2.41%    0.08ms  Server PackEntities
+  0.07ms    2.09%    0.07ms  HLTV
+  0.07ms    2.00%    0.07ms  Server CheckTransmit
+  0.05ms    1.59%    0.11ms  Frame Boundary
+  0.05ms    1.33%    0.05ms  Server Physics
+  0.03ms    0.94%    0.03ms  Client Input/Output
+  0.03ms    0.90%    0.18ms  Server Send Networking
+
+698.906250 UNEXPECTED LONG FRAME DETECTED: 20.85ms elapsed, 0.59ms sim time, 1 ticks, 44730..44730.  (Last amnesty was 'FrameRateSpikeDump', 2.80s ago)
+Framerate spike report
+FrameTotal:    1.08ms, tolerance:    2.09ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.23ms   21.02%   20.92ms  Unaccounted
+  0.15ms   13.68%    0.61ms  Server Simulation
+  0.11ms    9.78%    0.22ms  Server Game
+  0.08ms    7.54%    0.08ms  Server PackEntities
+  0.08ms    7.49%    0.08ms  Server LateWake
+  0.07ms    6.66%    0.13ms  Frame Boundary
+  0.07ms    6.43%    0.07ms  Server CheckTransmit
+  0.06ms    5.23%    0.06ms  HLTV
+  0.05ms    4.70%    0.05ms  Server Physics
+  0.03ms    2.81%    0.18ms  Server Send Networking
+  0.03ms    2.78%    0.03ms  Client Input/Output
+
+700.328125 UNEXPECTED LONG FRAME DETECTED: 21.25ms elapsed, 0.61ms sim time, 1 ticks, 44821..44821.  (Last amnesty was 'FrameRateSpikeDump', 0.65s ago)
+Framerate spike report
+FrameTotal:    1.09ms, tolerance:    2.12ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.21ms   19.62%   21.29ms  Unaccounted
+  0.15ms   13.63%    0.63ms  Server Simulation
+  0.13ms   11.85%    0.23ms  Server Game
+  0.09ms    8.08%    0.14ms  Frame Boundary
+  0.08ms    7.33%    0.08ms  Server LateWake
+  0.08ms    7.14%    0.08ms  Server PackEntities
+  0.07ms    6.62%    0.07ms  Server CheckTransmit
+  0.07ms    6.32%    0.07ms  HLTV
+  0.04ms    3.72%    0.04ms  Server Physics
+  0.03ms    2.82%    0.18ms  Server Send Networking
+  0.03ms    2.38%    0.03ms  Client Input/Output
+
+709.109375 UNEXPECTED LONG FRAME DETECTED: 25.05ms elapsed, 3.04ms sim time, 1 ticks, 45383..45383.
+Framerate spike report
+FrameTotal:    3.57ms, tolerance:    2.51ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  2.59ms   72.50%    3.08ms  Server Simulation
+  0.19ms    5.26%   25.11ms  Unaccounted
+  0.13ms    3.54%    0.23ms  Server Game
+  0.10ms    2.71%    0.10ms  Server LateWake
+  0.08ms    2.26%    0.08ms  Server PackEntities
+  0.07ms    2.02%    0.07ms  HLTV
+  0.07ms    1.93%    0.07ms  Server CheckTransmit
+  0.06ms    1.77%    0.18ms  Frame Boundary
+  0.06ms    1.68%    0.07ms  EventFrameBoundary_t
+  0.04ms    1.25%    0.04ms  Server Physics
+  0.04ms    1.02%    0.04ms  Client Rendering
+
+709.906250 Long frame (FrameRateSpikeDump): 21.97ms elapsed, 0.59ms sim time, 1 ticks, 45434..45434.
+710.031250 UNEXPECTED LONG FRAME DETECTED: 25.36ms elapsed, 0.67ms sim time, 1 ticks, 45442..45442.  (Last amnesty was 'FrameRateSpikeDump', 0.15s ago)
+Framerate spike report
+FrameTotal:    1.34ms, tolerance:    2.54ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.19ms   13.97%    0.19ms  Server LateWake
+  0.17ms   12.74%   25.39ms  Unaccounted
+  0.16ms   12.29%    0.69ms  Server Simulation
+  0.13ms    9.66%    0.13ms  Jobs/Coroutines
+  0.11ms    8.47%    0.22ms  Server Game
+  0.10ms    7.60%    0.10ms  HLTV
+  0.09ms    6.78%    0.09ms  Server PackEntities
+  0.08ms    5.86%    0.08ms  Server CheckTransmit
+  0.06ms    4.53%    0.25ms  Frame Boundary
+  0.05ms    3.57%    0.05ms  Server Physics
+  0.04ms    2.84%    0.04ms  Client Input/Output
+
+710.640625 Long frame (FrameRateSpikeDump): 22.23ms elapsed, 0.65ms sim time, 1 ticks, 45481..45481.
+710.843750 UNEXPECTED LONG FRAME DETECTED: 19.50ms elapsed, 0.56ms sim time, 1 ticks, 45494..45494.  (Last amnesty was 'FrameRateSpikeDump', 0.04s ago)
+Framerate spike report
+FrameTotal:    1.81ms, tolerance:    1.95ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.88ms   48.70%    0.88ms  Client Input/Output
+  0.18ms    9.79%   19.57ms  Unaccounted
+  0.15ms    8.01%    0.23ms  Server Game
+  0.11ms    6.34%    0.57ms  Server Simulation
+  0.09ms    4.73%    0.09ms  Server LateWake
+  0.08ms    4.22%    0.08ms  Server PackEntities
+  0.07ms    3.66%    0.07ms  Server CheckTransmit
+  0.05ms    3.02%    0.05ms  HLTV
+  0.05ms    2.66%    0.09ms  Frame Boundary
+  0.04ms    1.97%    0.04ms  Server Physics
+  0.03ms    1.47%    0.17ms  Server Send Networking
+
+712.359375 UNEXPECTED LONG FRAME DETECTED: 19.46ms elapsed, 0.92ms sim time, 1 ticks, 45591..45591.  (Last amnesty was 'FrameRateSpikeDump', 0.74s ago)
+Framerate spike report
+FrameTotal:    1.45ms, tolerance:    1.95ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.23ms   16.16%   19.53ms  Unaccounted
+  0.20ms   13.53%    0.96ms  Server Simulation
+  0.16ms   11.20%    0.16ms  HLTV
+  0.14ms    9.51%    0.34ms  Server Send Networking
+  0.13ms    8.74%    0.26ms  Server Game
+  0.10ms    7.20%    0.10ms  Server CheckTransmit
+  0.10ms    6.58%    0.10ms  Server PackEntities
+  0.09ms    6.04%    0.09ms  Server LateWake
+  0.06ms    3.89%    0.06ms  Server Physics
+  0.06ms    3.82%    0.13ms  Frame Boundary
+  0.04ms    2.95%    0.04ms  Client Input/Output
+
+712.890625 Long frame (FrameRateSpikeDump): 27.93ms elapsed, 0.61ms sim time, 1 ticks, 45625..45625.
+716.578125 UNEXPECTED LONG FRAME DETECTED: 28.37ms elapsed, 0.50ms sim time, 1 ticks, 45861..45861.  (Last amnesty was 'FrameRateSpikeDump', 3.45s ago)
+Framerate spike report
+FrameTotal:    0.89ms, tolerance:    2.84ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.14ms   15.66%    0.52ms  Server Simulation
+  0.14ms   15.63%   28.40ms  Unaccounted
+  0.10ms   11.73%    0.10ms  Server LateWake
+  0.09ms    9.67%    0.18ms  Server Game
+  0.08ms    8.65%    0.08ms  Server PackEntities
+  0.05ms    6.09%    0.05ms  Server CheckTransmit
+  0.05ms    5.41%    0.05ms  HLTV
+  0.04ms    4.96%    0.09ms  Frame Boundary
+  0.04ms    4.30%    0.04ms  Server Physics
+  0.03ms    3.54%    0.03ms  Client Input/Output
+  0.03ms    2.87%    0.16ms  Server Send Networking
+
+717.750000 UNEXPECTED LONG FRAME DETECTED: 30.91ms elapsed, 0.73ms sim time, 1 ticks, 45936..45936.  (Last amnesty was 'FrameRateSpikeDump', 0.42s ago)
+Framerate spike report
+FrameTotal:    1.20ms, tolerance:    3.09ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.25ms   20.61%    0.25ms  HLTV
+  0.20ms   16.90%   30.97ms  Unaccounted
+  0.14ms   11.90%    0.75ms  Server Simulation
+  0.11ms    9.57%    0.11ms  Server LateWake
+  0.10ms    8.04%    0.19ms  Server Game
+  0.07ms    5.88%    0.07ms  Server PackEntities
+  0.06ms    5.23%    0.06ms  Server CheckTransmit
+  0.05ms    4.23%    0.11ms  Frame Boundary
+  0.04ms    3.51%    0.04ms  Server Physics
+  0.03ms    2.56%    0.03ms  Client Input/Output
+  0.03ms    2.43%    0.16ms  Server Send Networking
+
+731.687500 UNEXPECTED LONG FRAME DETECTED: 20.87ms elapsed, 0.63ms sim time, 1 ticks, 46828..46828.
+Framerate spike report
+FrameTotal:    1.16ms, tolerance:    2.09ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.26ms   22.76%   20.94ms  Unaccounted
+  0.14ms   12.40%    0.65ms  Server Simulation
+  0.12ms   10.55%    0.12ms  HLTV
+  0.11ms    9.87%    0.11ms  Server LateWake
+  0.09ms    7.64%    0.18ms  Server Game
+  0.08ms    7.25%    0.08ms  Server CheckTransmit
+  0.07ms    6.03%    0.07ms  Server PackEntities
+  0.05ms    3.93%    0.20ms  Server Send Networking
+  0.05ms    3.91%    0.10ms  Frame Boundary
+  0.04ms    3.42%    0.04ms  Server Physics
+  0.03ms    2.81%    0.03ms  Client Input/Output
+
+731.796875 Long frame (FrameRateSpikeDump): 27.14ms elapsed, 0.63ms sim time, 1 ticks, 46835..46835.
+731.875000 Long frame (FrameRateSpikeDump): 31.24ms elapsed, 0.80ms sim time, 1 ticks, 46840..46840.
+737.390625 UNEXPECTED LONG FRAME DETECTED: 19.46ms elapsed, 0.61ms sim time, 1 ticks, 47193..47193.  (Last amnesty was 'FrameRateSpikeDump', 4.93s ago)
+Framerate spike report
+FrameTotal:    1.05ms, tolerance:    1.95ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.16ms   15.42%   19.51ms  Unaccounted
+  0.13ms   12.37%    0.63ms  Server Simulation
+  0.13ms   12.10%    0.13ms  Server LateWake
+  0.11ms   10.57%    0.11ms  Server PackEntities
+  0.10ms    9.16%    0.19ms  Server Game
+  0.09ms    8.95%    0.09ms  HLTV
+  0.07ms    6.57%    0.07ms  Server CheckTransmit
+  0.05ms    4.69%    0.10ms  Frame Boundary
+  0.04ms    3.78%    0.04ms  Server Physics
+  0.04ms    3.42%    0.22ms  Server Send Networking
+  0.03ms    2.84%    0.03ms  Client Input/Output
+
+738.468750 UNEXPECTED LONG FRAME DETECTED: 19.81ms elapsed, 0.52ms sim time, 1 ticks, 47262..47262.  (Last amnesty was 'FrameRateSpikeDump', 0.30s ago)
+Framerate spike report
+FrameTotal:    0.92ms, tolerance:    1.98ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.17ms   19.05%   19.87ms  Unaccounted
+  0.12ms   13.15%    0.54ms  Server Simulation
+  0.10ms   10.35%    0.19ms  Server Game
+  0.08ms    8.95%    0.08ms  Server LateWake
+  0.08ms    8.79%    0.08ms  Server PackEntities
+  0.05ms    5.75%    0.05ms  HLTV
+  0.05ms    5.65%    0.05ms  Server CheckTransmit
+  0.04ms    4.81%    0.18ms  Server Send Networking
+  0.04ms    4.65%    0.09ms  Frame Boundary
+  0.04ms    4.42%    0.04ms  Server Physics
+  0.03ms    2.97%    0.03ms  Client Input/Output
+
+739.968750 UNEXPECTED LONG FRAME DETECTED: 23.19ms elapsed, 0.49ms sim time, 1 ticks, 47358..47358.  (Last amnesty was 'FrameRateSpikeDump', 0.73s ago)
+Framerate spike report
+FrameTotal:    0.85ms, tolerance:    2.32ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.17ms   20.41%   23.25ms  Unaccounted
+  0.11ms   13.46%    0.50ms  Server Simulation
+  0.09ms   10.99%    0.18ms  Server Game
+  0.08ms    8.83%    0.08ms  Server LateWake
+  0.06ms    7.25%    0.06ms  Server PackEntities
+  0.05ms    5.97%    0.05ms  Server CheckTransmit
+  0.05ms    5.48%    0.05ms  HLTV
+  0.04ms    5.22%    0.16ms  Server Send Networking
+  0.04ms    4.59%    0.08ms  Frame Boundary
+  0.04ms    4.49%    0.04ms  Server Physics
+  0.02ms    2.73%    0.02ms  Client Input/Output
+
+741.156250 UNEXPECTED LONG FRAME DETECTED: 22.37ms elapsed, 0.57ms sim time, 1 ticks, 47434..47434.  (Last amnesty was 'FrameRateSpikeDump', 0.41s ago)
+Framerate spike report
+FrameTotal:    0.98ms, tolerance:    2.24ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.17ms   17.12%   22.42ms  Unaccounted
+  0.13ms   13.57%    0.59ms  Server Simulation
+  0.09ms    9.29%    0.18ms  Server Game
+  0.09ms    9.12%    0.09ms  HLTV
+  0.08ms    7.94%    0.08ms  Server PackEntities
+  0.08ms    7.75%    0.08ms  Server LateWake
+  0.07ms    7.32%    0.07ms  Server CheckTransmit
+  0.05ms    5.07%    0.12ms  Frame Boundary
+  0.04ms    4.06%    0.04ms  Server Physics
+  0.03ms    3.51%    0.04ms  EventFrameBoundary_t
+  0.03ms    2.85%    0.18ms  Server Send Networking
+
+743.890625 UNEXPECTED LONG FRAME DETECTED: 21.27ms elapsed, 0.49ms sim time, 1 ticks, 47609..47609.  (Last amnesty was 'FrameRateSpikeDump', 1.96s ago)
+Framerate spike report
+FrameTotal:    4.97ms, tolerance:    2.13ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  4.20ms   84.43%   21.33ms  Unaccounted
+  0.12ms    2.33%    0.51ms  Server Simulation
+  0.10ms    1.96%    0.10ms  Server LateWake
+  0.08ms    1.52%    0.08ms  HLTV
+  0.07ms    1.49%    0.15ms  Server Game
+  0.07ms    1.45%    0.07ms  Server PackEntities
+  0.07ms    1.35%    0.07ms  EventFrameBoundary_t
+  0.07ms    1.34%    0.07ms  Server CheckTransmit
+  0.04ms    0.88%    0.14ms  Frame Boundary
+  0.03ms    0.64%    0.03ms  Server Physics
+  0.03ms    0.55%    0.03ms  Client Input/Output
+
+749.953125 UNEXPECTED LONG FRAME DETECTED: 20.89ms elapsed, 0.61ms sim time, 1 ticks, 47997..47997.
+Framerate spike report
+FrameTotal:    3.20ms, tolerance:    2.09ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  2.06ms   64.31%    2.06ms  Server LateWake
+  0.27ms    8.40%    0.76ms  Server Simulation
+  0.16ms    4.95%   20.92ms  Unaccounted
+  0.11ms    3.38%    0.11ms  Client Rendering
+  0.09ms    2.93%    0.21ms  Server Game
+  0.09ms    2.78%    0.09ms  Server PackEntities
+  0.07ms    2.32%    0.07ms  Server CheckTransmit
+  0.07ms    2.07%    0.07ms  HLTV
+  0.05ms    1.65%    0.05ms  Server Physics
+  0.05ms    1.64%    0.20ms  Frame Boundary
+  0.05ms    1.57%    0.21ms  Server Send Networking
+
+757.812500 UNEXPECTED LONG FRAME DETECTED: 44.42ms elapsed, 0.49ms sim time, 1 ticks, 48500..48500.
+Framerate spike report
+FrameTotal:    0.87ms, tolerance:    4.44ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.15ms   17.24%   44.46ms  Unaccounted
+  0.13ms   14.46%    0.51ms  Server Simulation
+  0.09ms   10.67%    0.19ms  Server Game
+  0.08ms    8.59%    0.08ms  Server LateWake
+  0.06ms    7.23%    0.06ms  Server PackEntities
+  0.06ms    7.05%    0.11ms  Frame Boundary
+  0.05ms    5.76%    0.05ms  Server CheckTransmit
+  0.05ms    5.65%    0.05ms  HLTV
+  0.04ms    4.81%    0.04ms  Server Physics
+  0.03ms    3.38%    0.14ms  Server Send Networking
+  0.03ms    3.13%    0.03ms  Client Input/Output
+
+760.078125 UNEXPECTED LONG FRAME DETECTED: 20.87ms elapsed, 0.53ms sim time, 1 ticks, 48645..48645.  (Last amnesty was 'FrameRateSpikeDump', 1.47s ago)
+Framerate spike report
+FrameTotal:    6.12ms, tolerance:    2.09ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  5.39ms   87.99%   20.93ms  Unaccounted
+  0.12ms    2.01%    0.55ms  Server Simulation
+  0.09ms    1.42%    0.19ms  Server Game
+  0.07ms    1.19%    0.07ms  Server LateWake
+  0.07ms    1.17%    0.07ms  Server PackEntities
+  0.07ms    1.08%    0.07ms  HLTV
+  0.06ms    1.05%    0.06ms  Server CheckTransmit
+  0.04ms    0.73%    0.09ms  Frame Boundary
+  0.04ms    0.62%    0.04ms  GameRules
+  0.04ms    0.62%    0.04ms  Server Physics
+  0.03ms    0.49%    0.17ms  Server Send Networking
+
+762.750000 UNEXPECTED LONG FRAME DETECTED: 20.77ms elapsed, 0.48ms sim time, 1 ticks, 48816..48816.  (Last amnesty was 'FrameRateSpikeDump', 1.90s ago)
+Framerate spike report
+FrameTotal:    5.99ms, tolerance:    2.08ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  5.31ms   88.68%   20.85ms  Unaccounted
+  0.10ms    1.72%    0.49ms  Server Simulation
+  0.10ms    1.68%    0.18ms  Server Game
+  0.07ms    1.23%    0.07ms  Server LateWake
+  0.07ms    1.12%    0.07ms  Server PackEntities
+  0.06ms    1.03%    0.06ms  Server CheckTransmit
+  0.05ms    0.80%    0.05ms  HLTV
+  0.04ms    0.74%    0.08ms  Frame Boundary
+  0.03ms    0.55%    0.16ms  Server Send Networking
+  0.03ms    0.54%    0.03ms  Server Physics
+  0.03ms    0.42%    0.03ms  Client Input/Output
+
+766.500000 UNEXPECTED LONG FRAME DETECTED: 19.71ms elapsed, 0.53ms sim time, 1 ticks, 49056..49056.  (Last amnesty was 'FrameRateSpikeDump', 2.97s ago)
+Framerate spike report
+FrameTotal:    0.90ms, tolerance:    1.97ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.16ms   17.30%   19.76ms  Unaccounted
+  0.13ms   13.98%    0.55ms  Server Simulation
+  0.09ms    9.48%    0.17ms  Server Game
+  0.08ms    8.47%    0.08ms  Server LateWake
+  0.07ms    8.27%    0.07ms  Server PackEntities
+  0.07ms    7.97%    0.07ms  HLTV
+  0.07ms    7.58%    0.07ms  Server CheckTransmit
+  0.05ms    5.09%    0.09ms  Frame Boundary
+  0.04ms    4.01%    0.04ms  Server Physics
+  0.03ms    3.01%    0.17ms  Server Send Networking
+  0.03ms    2.88%    0.03ms  Client Input/Output
+
+767.343750 UNEXPECTED LONG FRAME DETECTED: 21.57ms elapsed, 0.43ms sim time, 1 ticks, 49110..49110.  (Last amnesty was 'FrameRateSpikeDump', 0.07s ago)
+Framerate spike report
+FrameTotal:    0.76ms, tolerance:    2.16ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.16ms   20.48%   21.63ms  Unaccounted
+  0.09ms   12.09%    0.44ms  Server Simulation
+  0.08ms   10.98%    0.16ms  Server Game
+  0.07ms    9.47%    0.07ms  Server PackEntities
+  0.07ms    9.26%    0.07ms  Server LateWake
+  0.05ms    6.29%    0.05ms  Server CheckTransmit
+  0.04ms    5.70%    0.04ms  HLTV
+  0.04ms    4.63%    0.07ms  Frame Boundary
+  0.03ms    3.96%    0.03ms  Server Physics
+  0.03ms    3.38%    0.03ms  GameRules
+  0.02ms    2.93%    0.14ms  Server Send Networking
+
+767.421875 Long frame (FrameRateSpikeDump): 32.35ms elapsed, 0.52ms sim time, 1 ticks, 49115..49115.
+768.531250 UNEXPECTED LONG FRAME DETECTED: 26.01ms elapsed, 0.57ms sim time, 1 ticks, 49186..49186.  (Last amnesty was 'FrameRateSpikeDump', 0.42s ago)
+Framerate spike report
+FrameTotal:    0.94ms, tolerance:    2.60ms
+
+excl ms   excl %   incl 20:19:05 [INFO] (cssharp:PluginContext) Plugin Managin plugin has been deleted, unloading...
+20:19:09 [INFO] (cssharp:PluginContext) Reloading plugin Managin plugin
+20:19:09 [EROR] (cssharp:Core) Error invoking callback
+System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.
+ ---> System.Reflection.ReflectionTypeLoadException: Unable to load one or more of the requested types.
+Could not load file or assembly 'Polly.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=c8a3ffc3f8f825cc'. An operation is not legal in the current state. (0x80131509)
+Could not load file or assembly 'Polly.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=c8a3ffc3f8f825cc'. An operation is not legal in the current state. (0x80131509)
+Could not load file or assembly 'Polly.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=c8a3ffc3f8f825cc'. An operation is not legal in the current state. (0x80131509)
+Could not load file or assembly 'Polly.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=c8a3ffc3f8f825cc'. An operation is not legal in the current state. (0x80131509)
+Could not load file or assembly 'Polly.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=c8a3ffc3f8f825cc'. An operation is not legal in the current state. (0x80131509)
+Could not load file or assembly 'Polly.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=c8a3ffc3f8f825cc'. An operation is not legal in the current state. (0x80131509)
+   at System.Reflection.RuntimeModule.GetTypes(RuntimeModule module)
+   at System.Reflection.RuntimeModule.GetTypes()
+   at CounterStrikeSharp.API.Core.Plugin.PluginContext.<>c.<Load>b__30_3(Assembly assembly) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/Plugin/PluginContext.cs:line 168
+   at System.Linq.Enumerable.SelectManySingleSelectorIterator`2.MoveNext()
+   at System.Linq.Enumerable.WhereEnumerableIterator`1.ToArray()
+   at CounterStrikeSharp.API.Core.Plugin.PluginContext.Load(Boolean hotReload) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/Plugin/PluginContext.cs:line 167
+   at CounterStrikeSharp.API.Core.Plugin.PluginContext.<>c__DisplayClass29_0.<OnReloadedAsync>b__0() in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/Plugin/PluginContext.cs:line 113
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+System.IO.FileLoadException: Could not load file or assembly 'Polly.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=c8a3ffc3f8f825cc'. An operation is not legal in the current state. (0x80131509)
+File name: 'Polly.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=c8a3ffc3f8f825cc'
+ ---> System.InvalidOperationException: AssemblyLoadContext is unloading or was already unloaded.
+   at System.Runtime.Loader.AssemblyLoadContext.VerifyIsAlive()
+   at System.Runtime.Loader.AssemblyLoadContext.LoadFromStream(Stream assembly, Stream assemblySymbols)
+   at McMaster.NETCore.Plugins.Loader.ManagedLoadContext.LoadAssemblyFromFilePath(String path)
+   at McMaster.NETCore.Plugins.Loader.ManagedLoadContext.Load(AssemblyName assemblyName)
+   at System.Runtime.Loader.AssemblyLoadContext.ResolveUsingLoad(AssemblyName assemblyName)
+   at System.Runtime.Loader.AssemblyLoadContext.Resolve(IntPtr gchManagedAssemblyLoadContext, AssemblyName assemblyName)
+System.IO.FileLoadException: Could not load file or assembly 'Polly.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=c8a3ffc3f8f825cc'. An operation is not legal in the current state. (0x80131509)
+File name: 'Polly.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=c8a3ffc3f8f825cc'
+ ---> System.InvalidOperationException: AssemblyLoadContext is unloading or was already unloaded.
+   at System.Runtime.Loader.AssemblyLoadContext.VerifyIsAlive()
+   at System.Runtime.Loader.AssemblyLoadContext.LoadFromStream(Stream assembly, Stream assemblySymbols)
+   at McMaster.NETCore.Plugins.Loader.ManagedLoadContext.LoadAssemblyFromFilePath(String path)
+   at McMaster.NETCore.Plugins.Loader.ManagedLoadContext.Load(AssemblyName assemblyName)
+   at System.Runtime.Loader.AssemblyLoadContext.ResolveUsingLoad(AssemblyName assemblyName)
+   at System.Runtime.Loader.AssemblyLoadContext.Resolve(IntPtr gchManagedAssemblyLoadContext, AssemblyName assemblyName)
+System.IO.FileLoadException: Could not load file or assembly 'Polly.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=c8a3ffc3f8f825cc'. An operation is not legal in the current state. (0x80131509)
+File name: 'Polly.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=c8a3ffc3f8f825cc'
+ ---> System.InvalidOperationException: AssemblyLoadContext is unloading or was already unloaded.
+   at System.Runtime.Loader.AssemblyLoadContext.VerifyIsAlive()
+   at System.Runtime.Loader.AssemblyLoadContext.LoadFromStream(Stream assembly, Stream assemblySymbols)
+   at McMaster.NETCore.Plugins.Loader.ManagedLoadContext.LoadAssemblyFromFilePath(String path)
+   at McMaster.NETCore.Plugins.Loader.ManagedLoadContext.Load(AssemblyName assemblyName)
+   at System.Runtime.Loader.AssemblyLoadContext.ResolveUsingLoad(AssemblyName assemblyName)
+   at System.Runtime.Loader.AssemblyLoadContext.Resolve(IntPtr gchManagedAssemblyLoadContext, AssemblyName assemblyName)
+System.IO.FileLoadException: Could not load file or assembly 'Polly.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=c8a3ffc3f8f825cc'. An operation is not legal in the current state. (0x80131509)
+File name: 'Polly.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=c8a3ffc3f8f825cc'
+ ---> System.InvalidOperationException: AssemblyLoadContext is unloading or was already unloaded.
+   at System.Runtime.Loader.AssemblyLoadContext.VerifyIsAlive()
+   at System.Runtime.Loader.AssemblyLoadContext.LoadFromStream(Stream assembly, Stream assemblySymbols)
+   at McMaster.NETCore.Plugins.Loader.ManagedLoadContext.LoadAssemblyFromFilePath(String path)
+   at McMaster.NETCore.Plugins.Loader.ManagedLoadContext.Load(AssemblyName assemblyName)
+   at System.Runtime.Loader.AssemblyLoadContext.ResolveUsingLoad(AssemblyName assemblyName)
+   at System.Runtime.Loader.AssemblyLoadContext.Resolve(IntPtr gchManagedAssemblyLoadContext, AssemblyName assemblyName)
+System.IO.FileLoadException: Could not load file or assembly 'Polly.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=c8a3ffc3f8f825cc'. An operation is not legal in the current state. (0x80131509)
+File name: 'Polly.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=c8a3ffc3f8f825cc'
+ ---> System.InvalidOperationException: AssemblyLoadContext is unloading or was already unloaded.
+   at System.Runtime.Loader.AssemblyLoadContext.VerifyIsAlive()
+   at System.Runtime.Loader.AssemblyLoadContext.LoadFromStream(Stream assembly, Stream assemblySymbols)
+   at McMaster.NETCore.Plugins.Loader.ManagedLoadContext.LoadAssemblyFromFilePath(String path)
+   at McMaster.NETCore.Plugins.Loader.ManagedLoadContext.Load(AssemblyName assemblyName)
+   at System.Runtime.Loader.AssemblyLoadContext.ResolveUsingLoad(AssemblyName assemblyName)
+   at System.Runtime.Loader.AssemblyLoadContext.Resolve(IntPtr gchManagedAssemblyLoadContext, AssemblyName assemblyName)
+System.IO.FileLoadException: Could not load file or assembly 'Polly.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=c8a3ffc3f8f825cc'. An operation is not legal in the current state. (0x80131509)
+File name: 'Polly.Core, Version=8.0.0.0, Culture=neutral, PublicKeyToken=c8a3ffc3f8f825cc'
+ ---> System.InvalidOperationException: AssemblyLoadContext is unloading or was already unloaded.
+   at System.Runtime.Loader.AssemblyLoadContext.VerifyIsAlive()
+   at System.Runtime.Loader.AssemblyLoadContext.LoadFromStream(Stream assembly, Stream assemblySymbols)
+   at McMaster.NETCore.Plugins.Loader.ManagedLoadContext.LoadAssemblyFromFilePath(String path)
+   at McMaster.NETCore.Plugins.Loader.ManagedLoadContext.Load(AssemblyName assemblyName)
+   at System.Runtime.Loader.AssemblyLoadContext.ResolveUsingLoad(AssemblyName assemblyName)
+   at System.Runtime.Loader.AssemblyLoadContext.Resolve(IntPtr gchManagedAssemblyLoadContext, AssemblyName assemblyName)
+   --- End of inner exception stack trace ---
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at CounterStrikeSharp.API.Core.FunctionReference.<CreateWrappedCallback>b__18_0(fxScriptContext* context) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/FunctionReference.cs:line 101
+ms   group
+--------  -------  --------  --------------
+  0.16ms   16.68%   26.05ms  Unaccounted
+  0.14ms   15.05%    0.59ms  Server Simulation
+  0.10ms   10.13%    0.20ms  Server Game
+  0.08ms    8.69%    0.08ms  Server PackEntities
+  0.08ms    8.31%    0.08ms  Server CheckTransmit
+  0.08ms    8.25%    0.08ms  Server LateWake
+  0.06ms    6.33%    0.06ms  HLTV
+  0.04ms    4.54%    0.09ms  Frame Boundary
+  0.04ms    4.49%    0.04ms  Server Physics
+  0.03ms    3.28%    0.19ms  Server Send Networking
+  0.03ms    2.95%    0.03ms  Client Input/Output
+
+769.281250 Long frame (FrameRateSpikeDump): 20.55ms elapsed, 0.59ms sim time, 1 ticks, 49234..49234.
+775.687500 UNEXPECTED LONG FRAME DETECTED: 26.73ms elapsed, 0.45ms sim time, 1 ticks, 49644..49644.
+Framerate spike report
+FrameTotal:    0.86ms, tolerance:    2.67ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.20ms   23.75%   26.81ms  Unaccounted
+  0.11ms   12.62%    0.47ms  Server Simulation
+  0.08ms    8.86%    0.15ms  Server Game
+  0.07ms    8.76%    0.07ms  Server LateWake
+  0.07ms    8.08%    0.07ms  Server PackEntities
+  0.05ms    6.41%    0.05ms  HLTV
+  0.05ms    5.47%    0.05ms  Server CheckTransmit
+  0.04ms    4.43%    0.08ms  Frame Boundary
+  0.03ms    3.59%    0.03ms  Server Physics
+  0.03ms    3.31%    0.14ms  Server Send Networking
+  0.02ms    2.86%    0.02ms  Client Input/Output
+
+777.062500 UNEXPECTED LONG FRAME DETECTED: 20.52ms elapsed, 0.49ms sim time, 1 ticks, 49732..49732.  (Last amnesty was 'FrameRateSpikeDump', 0.61s ago)
+Framerate spike report
+FrameTotal:    0.83ms, tolerance:    2.05ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.12ms   15.05%   20.54ms  Unaccounted
+  0.11ms   13.64%    0.51ms  Server Simulation
+  0.09ms   10.59%    0.09ms  Server PackEntities
+  0.08ms   10.00%    0.17ms  Server Game
+  0.08ms    9.49%    0.08ms  Server LateWake
+  0.06ms    7.11%    0.06ms  HLTV
+  0.05ms    5.97%    0.05ms  Server CheckTransmit
+  0.04ms    5.25%    0.09ms  Frame Boundary
+  0.04ms    4.38%    0.04ms  Server Physics
+  0.03ms    3.29%    0.03ms  Client Input/Output
+  0.03ms    3.20%    0.16ms  Server Send Networking
+
+777.328125 Long frame (FrameRateSpikeDump): 24.51ms elapsed, 24.24ms sim time, 1 ticks, 49749..49749.
+783.031250 UNEXPECTED LONG FRAME DETECTED: 26.35ms elapsed, 0.60ms sim time, 1 ticks, 50114..50114.
+Framerate spike report
+FrameTotal:    1.25ms, tolerance:    2.63ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.35ms   28.09%   26.41ms  Unaccounted
+  0.14ms   11.27%    0.63ms  Server Simulation
+  0.14ms   10.89%    0.23ms  Server Game
+  0.11ms    8.45%    0.11ms  Server LateWake
+  0.10ms    8.34%    0.10ms  Server CheckTransmit
+  0.07ms    5.72%    0.07ms  Server PackEntities
+  0.06ms    5.20%    0.13ms  Frame Boundary
+  0.06ms    4.78%    0.06ms  HLTV
+  0.04ms    3.08%    0.04ms  Server Physics
+  0.03ms    2.75%    0.03ms  Client Input/Output
+  0.03ms    2.58%    0.04ms  Client Rendering
+
+783.375000 Long frame (FrameRateSpikeDump): 21.32ms elapsed, 0.42ms sim time, 1 ticks, 50136..50136.
+784.312500 UNEXPECTED LONG FRAME DETECTED: 21.90ms elapsed, 0.84ms sim time, 1 ticks, 50196..50196.  (Last amnesty was 'FrameRateSpikeDump', 0.51s ago)
+Framerate spike report
+FrameTotal:    1.28ms, tolerance:    2.19ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.29ms   22.39%    0.86ms  Server Simulation
+  0.22ms   17.00%    0.22ms  Server CheckTransmit
+  0.18ms   14.45%   21.97ms  Unaccounted
+  0.11ms    8.32%    0.11ms  Server LateWake
+  0.10ms    7.76%    0.20ms  Server Game
+  0.07ms    5.46%    0.07ms  Server PackEntities
+  0.06ms    4.61%    0.06ms  HLTV
+  0.05ms    3.64%    0.05ms  Server Physics
+  0.05ms    3.54%    0.10ms  Frame Boundary
+  0.03ms    2.27%    0.32ms  Server Send Networking
+  0.03ms    2.13%    0.03ms  Client Input/Output
+
+785.265625 UNEXPECTED LONG FRAME DETECTED: 28.77ms elapsed, 0.55ms sim time, 1 ticks, 50257..50257.  (Last amnesty was 'FrameRateSpikeDump', 0.19s ago)
+Framerate spik

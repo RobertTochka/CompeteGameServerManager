@@ -1,0 +1,72 @@
+18:39:34 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[18:39:35.271] CSSharp: CGameSystem::Shutdown
+ 1 ticks, 350..350.
+13.000000 Long frame (WarmupPeriod): 92.23ms elapsed, 91.86ms sim time, 1 ticks, 832..832.
+'Sarge' took 5.8ms to execute 1 commands, backlog is 0 commands
+47.609375 Long frame (WarmupPeriod): 20.78ms elapsed, 2.01ms sim time, 1 ticks, 3047..3047.
+67.265625 Long frame (WarmupPeriod): 23.87ms elapsed, 5.94ms sim time, 1 ticks, 4305..4305.
+87.328125 Long frame (WarmupPeriod): 20.19ms elapsed, 2.59ms sim time, 1 ticks, 5589..5589.
+118.609375 Long frame (WarmupPeriod): 21.79ms elapsed, 2.39ms sim time, 1 ticks, 7591..7591.
+130.203125 Long frame (WarmupPeriod): 20.02ms elapsed, 2.71ms sim time, 1 ticks, 8333..8333.
+178.484375 Long frame (WarmupPeriod): 19.38ms elapsed, 2.11ms sim time, 1 ticks, 11423..11423.
+220.718750 Long frame (WarmupPeriod): 19.84ms elapsed, 2.80ms sim time, 1 ticks, 14126..14126.
+230.203125 Long frame (WarmupPeriod): 19.36ms elapsed, 2.26ms sim time, 1 ticks, 14733..14733.
+268.328125 Long frame (WarmupPeriod): 39.81ms elapsed, 39.44ms sim time, 1 ticks, 17173..17173.
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+L 04/27/2025 - 18:39:34: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 04/27/2025 - 18:39:34: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 04/27/2025 - 18:39:34: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+} Dispatched EventAppShutdown_t
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code null

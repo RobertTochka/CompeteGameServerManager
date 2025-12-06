@@ -1,0 +1,75 @@
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+1524.187500 Long frame (FrameRateSpikeDump): 21.65ms elapsed, 10.55ms sim time, 1 ticks, 97548..97548.
+1524.218750 Long frame (FrameRateSpikeDump): 20.78ms elapsed, 20.38ms sim time, 1 ticks, 97550..97550.
+1524.250000 Long frame (FrameRateSpikeDump): 18.32ms elapsed, 17.84ms sim time, 1 ticks, 97552..97552.
+1524.312500 Long frame (FrameRateSpikeDump): 17.85ms elapsed, 17.44ms sim time, 1 ticks, 97556..97556.
+1524.375000 Long frame (FrameRateSpikeDump): 21.70ms elapsed, 7.25ms sim time, 1 ticks, 97560..97560.
+'Kev' took 9.5ms to execute 1 commands, backlog is 0 commands
+1524.406250 Long frame (FrameRateSpikeDump): 36.70ms elapsed, 29.82ms sim time, 2 ticks, 97561..97562.
+1524.437500 UNEXPECTED LONG FRAME DETECTED: 30.58ms elapsed, 30.17ms sim time, 2 ticks, 97563..97564.  (Last amnesty was 'FrameRateSpikeDump', 0.07s ago)
+Framerate spike report
+FrameTotal:   30.59ms, tolerance:    3.06ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  9.39ms   30.71%   30.24ms  Server Simulation
+  9.13ms   29.85%   10.45ms  UserCommands
+  4.04ms   13.19%    5.03ms  Server Animation
+  3.38ms   11.04%    3.38ms  NPCs
+  1.02ms    3.35%    1.02ms  Animation
+  0.99ms    3.23%    0.99ms  Server PackEntities
+  0.61ms    2.01%   19.28ms  Server Game
+  0.58ms    1.88%    0.58ms  CalcAnimationState
+  0.39ms    1.29%    0.39ms  HLTV
+  0.18ms    0.59%   30.59ms  Unaccounted
+  0.18ms    0.58%    0.21ms  Server Physics
+
+1524.468750 Long frame (FrameRateSpikeDump): 17.81ms elapsed, 17.16ms sim time, 2 ticks, 97565..97566.
+'Officer' took 5.7ms to execute 1 commands, backlog is 0 commands
+1524.640625 Long frame (FrameRateSpikeDump): 44.51ms elapsed, 44.13ms sim time, 2 ticks, 97576..97577.
+1524.734375 Long frame (FrameRateSpikeDump): 28.86ms elapsed, 28.49ms sim time, 1 ticks, 97583..97583.
+'Officer' took 7.4ms to execute 1 commands, backlog is 0 commands
+1524.765625 Long frame (FrameRateSpikeDump): 33.34ms elapsed, 32.90ms sim time, 2 ticks, 97584..97585.
+1524.796875 Long frame (FrameRateSpikeDump): 18.70ms elapsed, 18.28ms sim time, 2 ticks, 97586..97587.
+1524.828125 Long frame (FrameRateSpikeDump): 58.49ms elapsed, 58.07ms sim time, 2 ticks, 97588..97589.
+1524.875000 Long frame (FrameRateSpikeDump): 67.46ms elapsed, 66.86ms sim time, 3 ticks, 97590..97592.
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+1524.953125 Long frame (FrameRateSpikeDump): 41.74ms elapsed, 41.13ms sim time, 5 ticks, 97593..97597.
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "813_de_nuke.dem":
+	Recording time 1520.8,
+	Size 47143129 (484 per tick).
+	Animation data size 3645161 (37 per tick).
+L 10/12/2025 - 20:58:45: "SourceTV<1><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 10/12/2025 - 20:58:46: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetwor[20:58:46.636] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

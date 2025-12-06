@@ -1,0 +1,5 @@
+21:30:13 [INFO] (plugin:Managin plugin) Сервер уведомлен о смене карты
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[21:30:16.834] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

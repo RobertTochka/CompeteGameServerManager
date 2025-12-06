@@ -1,0 +1,65 @@
+19:46:31 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+19:46:32 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из @event: 0
+19:46:32 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из UserId: 0
+19:46:32 [WARN] (plugin:Managin plugin) Не удалось получить SteamID при дисконнекте
+- 19:46:30: "ИС<7><STEAM_ID_PENDING><TERRORIST>" money change 14800+3250 = $16000 (tracked)
+L 10/16/2025 - 19:46:30: "Dragomir<9><BOT><TERRORIST>" money change 800+3250 = $4050 (tracked)
+L 10/16/2025 - 19:46:30: "Farlow<10><BOT><TERRORIST>" money change 800+3250 = $4050 (tracked)
+L 10/16/2025 - 19:46:30: "Maximus<11><BOT><TERRORIST>" money change 800+3250 = $4050 (tracked)
+L 10/16/2025 - 19:46:30: "Jaques<12><BOT><TERRORIST>" money change 800+3250 = $4050 (tracked)
+Client 4 'секс' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+SV:  Dropped client 'секс' from server(2): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+L 10/16/2025 - 19:46:30: "Kev<12><BOT><>" connected, address "(unknown)"
+ClientPutInServer create new player controller [Kev]
+L 10/16/2025 - 19:46:30: "Kev<12><BOT><>" entered the game
+[Kev] cl_interp_ratio='', LerpTime=0
+"Kev<12><BOT><Unassigned>" ChangeTeam() CTMDBG , team 0, req team 3 willSwitch 0, 1180.70 
+L 10/16/2025 - 19:46:30: "Kev<12><BOT>" switched from team <Unassigned> to <CT>
+L 10/16/2025 - 19:46:30: "Kev<12><BOT><CT>" picked up "knife"
+L 10/16/2025 - 19:46:30: "Kev<12><BOT><CT>" picked up "hkp2000"
+L 10/16/2025 - 19:46:30: "Darryl<13><BOT><>" connected, address "(unknown)"
+ClientPutInServer create new player controller [Darryl]
+L 10/16/2025 - 19:46:30: "Darryl<13><BOT><>" entered the game
+[Darryl] cl_interp_ratio='', LerpTime=0
+"Darryl<13><BOT><Unassigned>" ChangeTeam() CTMDBG , team 0, req team 3 willSwitch 0, 1180.70 
+L 10/16/2025 - 19:46:30: "Darryl<13><BOT>" switched from team <Unassigned> to <CT>
+L 10/16/2025 - 19:46:30: "Darryl<13><BOT><CT>" picked up "knife"
+L 10/16/2025 - 19:46:30: "Darryl<13><BOT><CT>" picked up "hkp2000"
+L 10/16/2025 - 19:46:30: "Crasswater<14><BOT><>" connected, address "(unknown)"
+ClientPutInServer create new player controller [Crasswater]
+L 10/16/2025 - 19:46:30: "Crasswater<14><BOT><>" entered the game
+[Crasswater] cl_interp_ratio='', LerpTime=0
+"Crasswater<14><BOT><Unassigned>" ChangeTeam() CTMDBG , team 0, req team 3 willSwitch 0, 1180.70 
+L 10/16/2025 - 19:46:30: "Crasswater<14><BOT>" switched from team <Unassigned> to <CT>
+L 10/16/2025 - 19:46:30: "Crasswater<14><BOT><CT>" picked up "knife"
+L 10/16/2025 - 19:46:30: "Crasswater<14><BOT><CT>" picked up "hkp2000"
+L 10/16/2025 - 19:46:30: "Specialist<15><BOT><>" connected, address "(unknown)"
+ClientPutInServer create new player controller [Specialist]
+L 10/16/2025 - 19:46:30: "Specialist<15><BOT><>" entered the game
+[Specialist] cl_interp_ratio='', LerpTime=0
+"Specialist<15><BOT><Unassigned>" ChangeTeam() CTMDBG , team 0, req team 3 willSwitch 0, 1180.70 
+L 10/16/2025 - 19:46:30: "Specialist<15><BOT>" switched from team <Unassigned> to <CT>
+L 10/16/2025 - 19:46:30: "Specialist<15><BOT><CT>" picked up "knife"
+L 10/16/2025 - 19:46:30: "Specialist<15><BOT><CT>" picked up "hkp2000"
+L 10/16/2025 - 19:46:30: "секс<4><STEAM_ID_PENDING><CT>" left buyzone with [ ]
+1180.703125 Long frame (FreezePeriod): 64.36ms elapsed, 64.03ms sim time, 1 ticks, 75565..75565.
+1180.765625 Long frame (FreezePeriod): 16.06ms elapsed, 15.58ms sim time, 4 ticks, 75566..75569.
+1180.890625 Long frame (FreezePeriod): 22.34ms elapsed, 4.48ms sim time, 1 ticks, 75577..75577.
+1180.906250 Long frame (FreezePeriod): 16.58ms elapsed, 16.19ms sim time, 1 ticks, 75578..75578.
+Server asked to sleep for 5.540ms, but plat time advanced by 1.044ms.  (We woke up 4.496ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "824_de_nuke.dem":
+	Recording time 1060.4,
+	Size 39440117 (581 per tick).
+	Animation data size 1809561 (26 per tick).
+L 10/16/2025 - 19:46:32: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerSt[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[19:46:32.882] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

@@ -1,0 +1,147 @@
+ndary_t
+  0.01ms    0.96%    0.01ms  GraphicsMisc
+  0.00ms    0.70%    0.00ms  Jobs/Coroutines
+  0.00ms    0.57%    0.00ms  Present_RenderDevice
+  0.00ms    0.38%    0.00ms  Server Physics
+
+383.875000 UNEXPECTED LONG FRAME DETECTED: 32.76ms elapsed, 0.09ms sim time, 1 ticks, 24568..24568.
+Framerate spike report
+FrameTotal:    0.63ms, tolerance:    3.28ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.26ms   41.31%   32.85ms  Unaccounted
+  0.11ms   18.08%    0.11ms  Server LateWake
+  0.11ms   17.72%    0.12ms  Server Simulation
+  0.05ms    7.66%    0.11ms  Frame Boundary
+  0.04ms    5.52%    0.04ms  Client Input/Output
+  0.02ms    3.47%    0.03ms  EventFrameBoundary_t
+  0.02ms    3.02%    0.02ms  Client Rendering
+  0.01ms    0.92%    0.01ms  GraphicsMisc
+  0.00ms    0.77%    0.00ms  Jobs/Coroutines
+  0.00ms    0.59%    0.00ms  Present_RenderDevice
+  0.00ms    0.42%    0.00ms  Server Physics
+
+385.796875 UNEXPECTED LONG FRAME DETECTED: 23.74ms elapsed, 0.11ms sim time, 1 ticks, 24691..24691.  (Last amnesty was 'FrameRateSpikeDump', 1.13s ago)
+Framerate spike report
+FrameTotal:    0.64ms, tolerance:    2.37ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.21ms   33.59%   23.79ms  Unaccounted
+  0.13ms   20.24%    0.13ms  Server Simulation
+  0.13ms   20.05%    0.13ms  Server LateWake
+  0.06ms    8.69%    0.13ms  Frame Boundary
+  0.04ms    5.85%    0.04ms  Client Input/Output
+  0.03ms    4.22%    0.03ms  Client Rendering
+  0.02ms    3.89%    0.03ms  EventFrameBoundary_t
+  0.01ms    0.94%    0.01ms  Jobs/Coroutines
+  0.01ms    0.93%    0.01ms  GraphicsMisc
+  0.00ms    0.52%    0.00ms  Present_RenderDevice
+  0.00ms    0.42%    0.00ms  Server Physics
+
+391.984375 UNEXPECTED LONG FRAME DETECTED: 30.86ms elapsed, 0.10ms sim time, 1 ticks, 25087..25087.
+Framerate spike report
+FrameTotal:    0.72ms, tolerance:    3.09ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.31ms   42.24%   31.00ms  Unaccounted
+  0.14ms   19.23%    0.14ms  Server LateWake
+  0.12ms   16.34%    0.12ms  Server Simulation
+  0.05ms    7.21%    0.12ms  Frame Boundary
+  0.04ms    5.18%    0.04ms  Client Input/Output
+  0.03ms    3.48%    0.03ms  EventFrameBoundary_t
+  0.02ms    3.33%    0.03ms  Client Rendering
+  0.01ms    0.86%    0.01ms  GraphicsMisc
+  0.01ms    0.80%    0.01ms  Jobs/Coroutines
+  0.00ms    0.47%    0.00ms  Present_RenderDevice
+  0.00ms    0.36%    0.00ms  Server Physics
+
+434.828125 UNEXPECTED LONG FRAME DETECTED: 28.84ms elapsed, 0.11ms sim time, 1 ticks, 27829..27829.
+Framerate spike report
+FrameTotal:    0.69ms, tolerance:    2.88ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.25ms   36.51%   28.91ms  Unaccounted
+  0.14ms   20.53%    0.15ms  Server Simulation
+  0.12ms   17.73%    0.12ms  Server LateWake
+  0.05ms    7.96%    0.13ms  Frame Boundary
+  0.04ms    6.05%    0.04ms  Client Input/Output
+  0.03ms    3.97%    0.03ms  Client Rendering
+  0.03ms    3.74%    0.03ms  EventFrameBoundary_t
+  0.01ms    0.96%    0.01ms  Jobs/Coroutines
+  0.01ms    0.93%    0.01ms  GraphicsMisc
+  0.00ms    0.58%    0.00ms  Present_RenderDevice
+  0.00ms    0.38%    0.00ms  Server Physics
+
+439.921875 UNEXPECTED LONG FRAME DETECTED: 22.32ms elapsed, 0.12ms sim time, 1 ticks, 28155..28155.  (Last amnesty was 'FrameRateSpikeDump', 4.33s ago)
+Framerate spike report
+FrameTotal:    0.64ms, tolerance:    2.23ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.25ms   38.20%   22.39ms  Unaccounted
+  0.14ms   21.85%    0.14ms  Server Simulation
+  0.10ms   16.22%    0.10ms  Server LateWake
+  0.05ms    7.31%    0.11ms  Frame Boundary
+  0.04ms    5.94%    0.04ms  Client Input/Output
+  0.02ms    3.89%    0.03ms  EventFrameBoundary_t
+  0.02ms    3.26%    0.02ms  Client Rendering
+  0.01ms    0.98%    0.01ms  GraphicsMisc
+  0.01ms    0.94%    0.01ms  Jobs/Coroutines
+  0.00ms    0.52%    0.00ms  Present_RenderDevice
+  0.00ms    0.42%    0.00ms  Server Physics
+
+SIGTERM received while server hibernating.
+CHos[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+tStateMgr::QueueNewRequest( Quitting, 3 )
+HostStateRequest::Start(HSR_QUIT)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code 0

@@ -1,0 +1,56 @@
+01:14:41 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+01:14:43 [WARN] (plugin:Managin plugin) Не удалось получить SteamID при дисконнекте
+[#3495514882 UDP steamid:76561198993436077@193.228.130.129:60558 'Robert.'] closed by peer (1002): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Steam Net connection #3495514882 UDP steamid:76561198993436077@193.228.130.129:60558 'Robert.' closed by peer, reason 1002: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Netchan 'Robert.' closed unexpectedly: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+CloseSteamNetConnection handle #3495514882 (userdata 0)
+Disassociating NetChan Robert. @ 193.228.130.129:60558 (193.228.130.129:60558) from Steam Net Connection handle #3495514882 (userdata 0)
+Removing Steam Net Connection for 193.228.130.129:60558, handle #3495514882
+Disconnect client 'Robert.' from server: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+L 10/04/2025 - 01:14:41: "Robert.<3><[U:1:1033170349]><CT>" disconnected (reason "NETWORK_DISCONNECT_DISCONNECT_BY_USER")
+L 10/04/2025 - 01:14:41: "ИС<5><[U:1:914169935]><TERRORIST>" money change 800+300 = $1100 (tracked)
+L 10/04/2025 - 01:14:41: "Robert.<3><[U:1:1033170349]><CT>" [80 848 5] committed suicide with "world"
+L 10/04/2025 - 01:14:41: Team "TERRORIST" triggered "SFUI_Notice_Terrorists_Win" (CT "0") (T "1")
+L 10/04/2025 - 01:14:41: Team "CT" scored "0" with "2" players
+L 10/04/2025 - 01:14:41: Team "TERRORIST" scored "1" with "2" players
+L 10/04/2025 - 01:14:41: MatchStatus: Team "CT" is unset.
+L 10/04/2025 - 01:14:41: MatchStatus: Team "TERRORIST" is unset.
+L 10/04/2025 - 01:14:41: MatchStatus: Score: 0:1 on map "aim_map_cartoon" RoundsPlayed: 1
+L 10/04/2025 - 01:14:41: World triggered "Round_End"
+L 10/04/2025 - 01:14:41: "ИС<5><[U:1:914169935]><TERRORIST>" money change 1100+3000 = $4100 (tracked)
+L 10/04/2025 - 01:14:41: "Robert.<4><[U:1:1033170349]><CT>" money change 800+1900 = $2700 (tracked)
+Client 3 'Robert.' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+SV:  Dropped client 'Robert.' from server(2): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+105.015625 Long frame (RoundOver): 24.00ms elapsed, 23.58ms sim time, 1 ticks, 6721..6721.
+L 10/04/2025 - 01:14:41: Match pause is enabled - mp_pause_match
+[#4000844669 UDP steamid:76561198874435663@95.32.194.217:1827 'ИС'] closed by peer (1002): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Steam Net connection #4000844669 UDP steamid:76561198874435663@95.32.194.217:1827 'ИС' closed by peer, reason 1002: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Netchan 'ИС' closed unexpectedly: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+CloseSteamNetConnection handle #4000844669 (userdata 1)
+Disassociating NetChan ИС @ 95.32.194.217:1827 (95.32.194.217:1827) from Steam Net Connection handle #4000844669 (userdata 1)
+Removing Steam Net Connection for 95.32.194.217:1827, handle #4000844669
+Disconnect client 'ИС' from server: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+L 10/04/2025 - 01:14:41: "ИС<4><[U:1:914169935]><TERRORIST>" disconnected (reason "NETWORK_DISCONNECT_DISCONNECT_BY_USER")
+L 10/04/2025 - 01:14:41: "ИС<4><[U:1:914169935]><TERRORIST>" [284 548 13] committed suicide with "world"
+Client 4 'ИС' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+SV:  Dropped client 'ИС' from server(2): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+105.546875 Long frame (RoundOver): 22.31ms elapsed, 21.98ms sim time, 1 ticks, 6755..6755.
+Server asked to sleep for 12.597ms, but plat time advanced by 12.468ms.  (We woke up 0.129ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "785_aim_map_cartoon.dem":
+	Recording time 104.5,
+	Size 3143354 (469 per tick).
+	Animation data size 333451 (49 per tick).
+L 10/04/2025 - 01:14:43: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlaye[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[01:14:44.007] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

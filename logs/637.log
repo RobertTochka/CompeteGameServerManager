@@ -1,0 +1,69 @@
+20:32:21 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+17ms, loss in/out = 3.49%/3.49%] LATE Recv usercmd 7058.  Margin:  9.8ms net +-2 queue =-21.4 total
+[Tick 7453]['[DM]QDAST' empty starved x2=31.2ms ping=17ms, loss in/out = 3.49%/3.49%] LATE Recv usercmd 7059.  Margin:  9.8ms net +-1 queue = -5.9 total
+117.359375 UNEXPECTED LONG FRAME DETECTED: 23.09ms elapsed, 22.81ms sim time, 1 ticks, 7511..7511.  (Last amnesty was 'FreezePeriod', 1.45s ago)
+Framerate spike report
+FrameTotal:   23.24ms, tolerance:    2.31ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+ 20.65ms   88.85%   20.65ms  Server CheckTransmit
+  0.80ms    3.43%   22.83ms  Server Simulation
+  0.47ms    2.01%    0.51ms  Server Animation
+  0.28ms    1.22%    0.40ms  UserCommands
+  0.25ms    1.08%    0.25ms  Server PackEntities
+  0.14ms    0.62%    0.14ms  Server LateWake
+  0.11ms    0.47%   23.09ms  Unaccounted
+  0.10ms    0.41%    0.10ms  Server Physics
+  0.08ms    0.36%    1.09ms  Server Game
+  0.06ms    0.25%    0.06ms  Animation
+  0.05ms    0.22%    0.11ms  Frame Boundary
+
+[Tick 7545]['[DM]QDAST' depth=5 (7154..7158) ping=17ms, loss in/out = 4.95%/4.95%] CQ bloat: removed 2, max: 4, 1 ticks this frame
+[#1501038274 UDP steamid:76561199180617881@95.32.46.124:57494 '[DM]QDAST'] closed by peer (1002): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Steam Net connection #1501038274 UDP steamid:76561199180617881@95.32.46.124:57494 '[DM]QDAST' closed by peer, reason 1002: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Netchan '[DM]QDAST' closed unexpectedly: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+CloseSteamNetConnection handle #1501038274 (userdata 1)
+Disassociating NetChan [DM]QDAST @ 95.32.46.124:57494 (95.32.46.124:57494) from Steam Net Connection handle #1501038274 (userdata 1)
+Removing Steam Net Connection for 95.32.46.124:57494, handle #1501038274
+Disconnect client '[DM]QDAST' from server: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+L 08/28/2025 - 20:32:21: "[DM]QDAST<2><[U:1:1220352153]><TERRORIST>" disconnected (reason "NETWORK_DISCONNECT_DISCONNECT_BY_USER")
+L 08/28/2025 - 20:32:21: "[DM]QDAST<2><[U:1:1220352153]><TERRORIST>" [2456 -1717 0] committed suicide with "world"
+L 08/28/2025 - 20:32:21: World triggered "SFUI_Notice_Round_Draw" (CT "0") (T "1")
+L 08/28/2025 - 20:32:21: Team "CT" scored "0" with "1" players
+L 08/28/2025 - 20:32:21: Team "TERRORIST" scored "1" with "1" players
+L 08/28/2025 - 20:32:21: MatchStatus: Team "CT" is unset.
+L 08/28/2025 - 20:32:21: MatchStatus: Team "TERRORIST" is unset.
+L 08/28/2025 - 20:32:21: MatchStatus: Score: 0:1 on map "aim_minecraft" RoundsPlayed: 1
+L 08/28/2025 - 20:32:21: World triggered "Round_End"
+Client 2 '[DM]QDAST' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+SV:  Dropped client '[DM]QDAST' from server(2): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+119.687500 Long frame (RoundOver): 17.15ms elapsed, 16.94ms sim time, 1 ticks, 7660..7660.
+Server asked to sleep for 14.015ms, but plat time advanced by 12.780ms.  (We woke up 1.235ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "637_aim_minecraft.dem":
+	Recording time 118.6,
+	Size 3677027 (484 per tick).
+	Animation data size 368749 (48 per tick).
+L 08/28/2025 - 20:32:22: "SourceTV<1><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPI[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[20:32:22.722] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

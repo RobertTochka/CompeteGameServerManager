@@ -1,0 +1,151 @@
+01:24:58 [WARN] (plugin:Managin plugin) Не удалось получить SteamID при дисконнекте
+569.296875 Long frame (FreezePeriod): 3030.12ms elapsed, 3029.34ms sim time, 1 ticks, 36435..36435.
+L 10/04/2025 - 01:24:57: Match pause is disabled - mp_unpause_match
+Netchan queued message new high water mark reached by ИС at 62 messages
+Netchan queued message new high water mark reached by ИС at 77 messages
+Netchan queued message new high water mark reached by ИС at 97 messages
+Netchan queued message new high water mark reached by ИС at 121 messages
+Netchan queued message new high water mark reached by ИС at 150 messages
+Netchan queued message new high water mark reached by ИС at 189 messages
+Netchan queued message new high water mark reached by ИС at 233 messages
+Netchan queued message new high water mark reached by ИС at 293 messages
+Netchan queued message new high water mark reached by ИС at 365 messages
+[Tick 36443]['ИС' depth=5 (20659..20663) ping=11ms, loss in/out = 0.00%/0.00%] CQ bloat: removed 85, max: 4, 1 ticks this frame
+[Tick 36444]['ИС' depth=5 (20708..20712) ping=11ms, loss in/out = 0.00%/0.00%] CQ bloat: removed 6, max: 4, 1 ticks this frame
+Server asked to sleep for 13.129ms, but plat time advanced by 6.153ms.  (We woke up 6.976ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "787_aim_map_cartoon.dem":
+	Recording time 568.6,
+	Size 15637628 (429 per tick).
+	Animation data size 1179999 (32 per tick).
+L 10/04/2025 - 01:24:58: "SourceTV<2><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+Disconnect client 'ИС' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 1 'ИС' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+CloseSteamNetConnection handle #255372733 (userdata 0)
+Disassociating NetChan ИС @  (unknown) from Steam Net Connection handle #255372733 (userdata 0)
+Summary of connection [#255372733 UDP steamid:76561198874435663@95.32.194.217:1854 'ИС']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  64.0 pkts/sec  23.7 K/sec
+            Recv:  57.4 pkts/sec  11.0 K/sec
+            Ping:12ms    Max latency variance: 2.4ms
+            Quality: 86.1%  (Dropped:0.00%  WeirdSeq:13.9%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:     21,620 pkts       5,287,507 bytes
+                Recv:     21,189 pkts       6,303,909 bytes
+                Recv w seq:     21,188 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:        830 pkts   3.92%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (15748 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    15678       68        2        0        0        0        0        0        0
+                    99.6%     0.4%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               11ms   13ms   13ms   13ms   17ms
+            Connection quality histogram: (69 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     38      8      1      0      3     19      0      0      0
+                  55.1%  11.6%   1.4%   0.0%   4.3%  27.5%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%   89%   84%   82%
+            Latency variance histogram: (19725 total measurements)
+         [S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[01:24:59.304] CSSharp: CGameSystem::Shutdown
+             <1     1-2     2-5    5-10   10-20     >20
+                   14446    3181    1466     386     212      34
+                   73.2%   16.1%    7.4%    2.0%    1.1%    0.2%
+        Rate stats received from remote host 9.6s ago:
+            Sent:  57.1 pkts/sec  11.1 K/sec
+            Recv:  63.1 pkts/sec  23.6 K/sec
+            Ping:11ms    Max latency variance: 0.3ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        Lifetime stats received from remote host 110.1s ago:
+            Totals
+                Sent:     15,008 pkts       5,025,792 bytes
+                Recv:     14,812 pkts       2,706,432 bytes
+                Recv w seq:     14,810 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (12995 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    12974       17        4        0        0        0        0        0        0
+                    99.8%     0.1%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               11ms   13ms   13ms   14ms   16ms
+            Connection quality histogram: (47 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     47      0      0      0      0      0      0      0      0
+                 100.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th
+              100%  100%  100%
+            Latency variance histogram: (14804 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   14741       4      11       2      41       5
+                   99.6%    0.0%    0.1%    0.0%    0.3%    0.0%
+    
+[#255372733 UDP steamid:76561198874435663@95.32.194.217:1854 'ИС'] closed by app, linger requested but not needed (1001) NETWORK_DISCONNECT_SHUTDOWN
+Removing Steam Net Connection for 95.32.194.217:1854, handle #255372733
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 10/04/2025 - 01:24:58: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 10/04/2025 - 01:24:58: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+Requested non-existent write path USRLOCAL!
+MainLoop returning
+CSharedEdictChangeInfo high water mark 503
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgo
+Process exited with code null

@@ -1,0 +1,78 @@
+21:12:53 [INFO] (plugin:Managin plugin) Начинаю попытку отменить матч
+21:12:53 [INFO] (plugin:Managin plugin) Начинаю попытку отменить матч
+21:12:53 [INFO] (plugin:Managin plugin) Начинаю попытку отменить матч
+21:12:53 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+21:12:53 [WARN] (plugin:Managin plugin) Не удалось получить SteamID при дисконнекте
+262.671875 Long frame (WarmupPeriod): 37.07ms elapsed, 36.76ms sim time, 1 ticks, 16811..16811.
+262.875000 Long frame (WarmupPeriod): 26.59ms elapsed, 2.76ms sim time, 1 ticks, 16824..16824.
+263.078125 Long frame (WarmupPeriod): 19.74ms elapsed, 3.30ms sim time, 1 ticks, 16837..16837.
+Server asked to sleep for 9.747ms, but plat time advanced by 0.964ms.  (We woke up 8.783ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+L 10/07/2025 - 21:12:53: "SourceTV<1><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+Disconnect client 'FamasHD' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 0 'FamasHD' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+CloseSteamNetConnection handle #3726700668 (userdata 0)
+Disassociating NetChan FamasHD @  (unknown) from Steam Net Connection handle #3726700668 (userdata 0)
+Summary of connection [#3726700668 UDP steamid:76561198248832806@5.3.174.227:51864 'FamasHD']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  60.5 pkts/sec  16.1 K/sec
+            Recv:  63.9 pkts/sec  34.9 K/sec
+            Ping:10ms    Max latency variance: 10.4ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:     15,134 pkts       3,959,053 bytes
+                Recv:     16,411 pkts       9,151,258 bytes
+                Recv w seq:     16,410 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (13832 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    13770       61        1        0        0        0        0        0        0
+                    99.6%     0.4%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               10ms   10ms   10ms   15ms   18ms
+            Connection quality histogram: (50 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     50      0      0      0      0      0      0      0      0
+                 100.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%  100%  100%  100%
+            Latency variance histogram: (16408 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   13429     803    1170     667     306      33
+                   81.8%    4.9%    7.1%    4.1%    1.9%    0.2%
+        Rate stats received from remote host 11.3s ago:
+            Sent:  64.0 pkts/sec  36.5 K/sec
+            Recv:  61.6 pkts/sec  16.1 K/sec
+            Ping:10ms    Max latency variance: 2.7ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        Lifetime stats received from remote host 11.6s ago:
+            Totals
+                Sent:     15,670 pkts       8,719,360 bytes
+                Recv:     14,424 pkts       3,763,200 bytes
+                Recv w seq:     14,422 pkts
+                Dropped   :          2 pkts   0.01%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLur[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[21:12:54.444] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

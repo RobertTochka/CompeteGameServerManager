@@ -1,0 +1,85 @@
+mation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_gamma2.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_26.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_25.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_horizon.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_clutch.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_spectrum2.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_hydra.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_spectrum.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_24.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_23.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_phoenix.vmdl: sequence/animation name collision found "tools_preview"
+SV:  Spawn Server: aim_kingdom
+CSource2Server::ApplyGameSettings game settings payload received:
+  ::ExecGameTypeCfg {
+    map {
+      mapname aim_kingdom
+    }
+    launchoptions {
+      customgamemode 3322402053
+      levelname aim_kingdom
+      mode dedicated
+      loadmap int( 1 = 0x1 )
+      changelevel int( 1 = 0x1 )
+      map aim_kingdom
+      mapgroup workshop
+      requires_attr 
+      requires_attr_value int( -1 = 0xFFFFFFFF )
+      requires_attr_reward 
+      reward_drop_list int( -1 = 0xFFFFFFFF )
+      numSlots int( 10 = 0xA )
+      c_game_type int( 0 = 0x0 )
+      c_game_mode int( 1 = 0x1 )
+      default_game_type int( -1 = 0xFFFFFFFF )
+      default_game_mode int( -1 = 0xFFFFFFFF )
+      ct_arms 
+      t_arms 
+      maplist {
+         aim_map
+         aim_redline
+         am_studio
+         aim_minecraft
+         am_towers_wf
+         aim_kingdom
+         awp_lego_2
+         pg_1v1
+         am_grass2_d
+      }
+    }
+  }
+CNetworkGameServerBase::SetServerState (ss_waitingforgamesessionmanifest -> ss_loading)
+L 07/12/2025 - 16:37:57: Started:  ""
+Failed to mount world vpk file maps/aim_kingdom.vpk, file could not be found.
+Disconnected from server: NETWORK_DISCONNECT_CLIENT_NO_MAP (aim_kingdom)
+SV:  Server shutting down: NETWORK_DISCONNECT_CLIENT_NO_MAP (64)
+CNetworkGameServerBase::SetServerState (ss_loading -> ss_dead)
+L 07/12/2025 - 16:37:57: Log file closed
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CHostStateMgr::QueueNewRequest( Idle (console), 5 )
+SV:  IGameSystem::LoopActivateAllSystems {
+HO:  IGameSystem::LoopActivateAllSystems {
+HO:  } IGameSystem::LoopActivateAllSystems done
+SV:  } IGameSystem::LoopActivateAllSystems done
+Host activate: Changelevel (aim_kingdom)
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+HostStateRequest::Start(HSR_IDLE):  loop(console) id(5) addons() desc(Idle (console))
+SwitchToLoop console requested:  id [5] addons []
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 07/12/2025 - 16:37:57: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Unmounting addon '3322402053'
+Addon unloaded, unloading sound resources.
+No .vcds loaded or no scenes/scenes.vrman
+ResetBreakpadAppId: Universe is 1 (k_EUniversePublic)
+ResetBreakpadAppId: Setting dedicated server app id: 2347773
+Host activate: Idle (console)
+Certificate expires in 47h50m at 1752500272 (current time 1752328072), will renew in 45h50m

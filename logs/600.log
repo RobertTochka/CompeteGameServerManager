@@ -1,0 +1,54 @@
+19:42:29 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+ 1.20ms sim time, 1 ticks, 12347..12347.
+207.781250 Long frame (WarmupPeriod): 17.48ms elapsed, 17.17ms sim time, 1 ticks, 13298..13298.
+210.687500 Long frame (WarmupPeriod): 29.35ms elapsed, 1.31ms sim time, 1 ticks, 13484..13484.
+211.578125 Long frame (WarmupPeriod): 18.89ms elapsed, 18.23ms sim time, 1 ticks, 13541..13541.
+221.562500 Long frame (WarmupPeriod): 29.57ms elapsed, 1.03ms sim time, 1 ticks, 14180..14180.
+227.375000 Long frame (WarmupPeriod): 36.20ms elapsed, 1.27ms sim time, 1 ticks, 14552..14552.
+227.875000 Long frame (WarmupPeriod): 16.04ms elapsed, 15.81ms sim time, 1 ticks, 14584..14584.
+229.546875 Long frame (WarmupPeriod): 22.43ms elapsed, 1.35ms sim time, 1 ticks, 14691..14691.
+229.953125 Long frame (WarmupPeriod): 20.77ms elapsed, 20.49ms sim time, 1 ticks, 14717..14717.
+236.062500 Long frame (WarmupPeriod): 19.78ms elapsed, 1.62ms sim time, 1 ticks, 15108..15108.
+236.375000 Long frame (WarmupPeriod): 28.71ms elapsed, 28.45ms sim time, 1 ticks, 15128..15128.
+236.625000 Long frame (WarmupPeriod): 36.43ms elapsed, 1.30ms sim time, 1 ticks, 15144..15144.
+236.734375 Long frame (WarmupPeriod): 17.11ms elapsed, 16.85ms sim time, 1 ticks, 15151..15151.
+237.718750 Long frame (WarmupPeriod): 36.36ms elapsed, 36.08ms sim time, 1 ticks, 15214..15214.
+243.859375 Long frame (WarmupPeriod): 25.52ms elapsed, 25.16ms sim time, 1 ticks, 15607..15607.
+244.484375 Long frame (WarmupPeriod): 18.10ms elapsed, 17.85ms sim time, 1 ticks, 15647..15647.
+245.890625 Long frame (WarmupPeriod): 19.94ms elapsed, 1.49ms sim time, 1 ticks, 15737..15737.
+246.562500 Long frame (WarmupPeriod): 34.18ms elapsed, 1.49ms sim time, 1 ticks, 15780..15780.
+252.109375 Long frame (WarmupPeriod): 27.96ms elapsed, 1.14ms sim time, 1 ticks, 16135..16135.
+258.156250 Long frame (WarmupPeriod): 21.73ms elapsed, 1.36ms sim time, 1 ticks, 16522..16522.
+263.171875 Long frame (WarmupPeriod): 47.24ms elapsed, 47.00ms sim time, 1 ticks, 16843..16843.
+"SourceTV<0><BOT><Unassigned>" OnPreResetRound => CTMDBG, team 0  will switch 0 263.17 
+"Robert.<1><STEAM_ID_PENDING><TERRORIST>" OnPreResetRound => CTMDBG, team 2  will switch 0 263.17 
+Using spawn points configuration 0x3ED172D6
+L 08/10/2025 - 19:42:28: Starting Freeze period
+L 08/10/2025 - 19:42:28: JSON_BEGIN{
+L 08/10/2025 - 19:42:28: "name": "round_stats",
+L 08/10/2025 - 19:42:28: "round_number" : "1",
+L 08/10/2025 - 19:42:28: "score_t" : "0",
+L 08/10/2025 - 19:42:28: "score_ct" : "0",
+L 08/10/2025 - 19:42:28: "map" : "am_towers_wf",
+L 08/10/2025 - 19:42:28: "server" : "Counter-Strike 2",
+L 08/10/2025 - 19:42:28: "fields" : "             accountid,   team,  money,  kills, deaths,assists,    dmg,    hsp,    kdr,    adr,    mvp,     ef,     ud,     3k,     4k,     5k,clutchk, firstk,pistolk,sniperk, blindk,  bombk,firedmg,uniquek,  dinks,chickenk"
+L 08/10/2025 - 19:42:28: "players" : {
+L 08/10/2025 - 19:42:28: "player_0" : "                   0,      0,  60000,      0,      0,      0,      0,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0"
+L 08/10/2025 - 19:42:28: "player_1" : "          1033170349,      2,  60000,      0,      0,      0,      0,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0"
+L 08/10/2025 - 19:42:28: }}JSON_END
+L 08/10/2025 - 19:42:28: World triggered "Match_Start" on "am_towers_wf"
+L 08/10/2025 - 19:42:28: MatchStatus: Team "CT" is unset.
+L 08/10/2025 - 19:42:28: MatchStatus: Team "TERRORIST" is unset.
+L 08/10/2025 - 19:42:28: MatchStatus: Score: 0:0 on map "am_towers_wf" RoundsPlayed: 0
+Unknown command 'mp_restart_game'!
+Recording SourceTV replay to 600_am_towers_wf.dem...
+playdemo 600_am_towers_wf.dem
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+C[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[19:42:30.522] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

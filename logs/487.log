@@ -1,0 +1,234 @@
+kStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CHostStateMgr::QueueNewRequest( Idle (console), 5 )
+Switch to loop 'game' failed
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 07/07/2025 - 01:49:25: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+CHostStateMgr::QueueNewRequest( Idle (console), 6 )
+Discarding queued request 'Idle (console), 5'
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+HostStateRequest::Start(HSR_IDLE):  loop(console) id(6) addons() desc(Idle (console))
+SwitchToLoop console requested:  id [6] addons []
+Host activate: Idle (console)
+Certificate expires in 40h54m at 1751990053 (current time 1751842762), will renew in 38h54m
+Certificate expires in 40h44m at 1751990053 (current time 1751843362), will renew in 38h44m
+Certificate expires in 40h34m at 1751990053 (current time 1751843962), will renew in 38h34m
+Certificate expires in 40h24m at 1751990053 (current time 1751844562), will renew in 38h24m
+Certificate expires in 40h14m at 1751990053 (current time 1751845162), will renew in 38h14m
+Certificate expires in 40h04m at 1751990053 (current time 1751845762), will renew in 38h04m
+Certificate expires in 39h54m at 1751990053 (current time 1751846362), will renew in 37h54m
+Certificate expires in 39h44m at 1751990053 (current time 1751846962), will renew in 37h44m
+Certificate expires in 39h34m at 1751990053 (current time 1751847562), will renew in 37h34m
+Certificate expires in 39h24m at 1751990053 (current time 1751848162), will renew in 37h24m
+Certificate expires in 39h14m at 1751990053 (current time 1751848762), will renew in 37h14m
+Certificate expires in 39h04m at 1751990053 (current time 1751849362), will renew in 37h04m
+Certificate expires in 38h54m at 1751990053 (current time 1751849962), will renew in 36h54m
+Certificate expires in 38h44m at 1751990053 (current time 1751850562), will renew in 36h44m
+Certificate expires in 38h34m at 1751990053 (current time 1751851162), will renew in 36h34m
+Certificate expires in 38h24m at 1751990053 (current time 1751851762), will renew in 36h24m
+Certificate expires in 38h14m at 1751990053 (current time 1751852362), will renew in 36h14m
+Certificate expires in 38h04m at 1751990053 (current time 1751852962), will renew in 36h04m
+Certificate expires in 37h54m at 1751990053 (current time 1751853562), will renew in 35h54m
+Certificate expires in 37h44m at 1751990053 (current time 1751854162), will renew in 35h44m
+Certificate expires in 37h34m at 1751990053 (current time 1751854762), will renew in 35h34m
+Certificate expires in 37h24m at 1751990053 (current time 1751855362), will renew in 35h24m
+Certificate expires in 37h14m at 1751990053 (current time 1751855962), will renew in 35h14m
+Certificate expires in 37h04m at 1751990053 (current time 1751856562), will renew in 35h04m
+Certificate expires in 36h54m at 1751990053 (current time 1751857162), will renew in 34h54m
+Certificate expires in 36h44m at 1751990053 (current time 1751857762), will renew in 34h44m
+Certificate expires in 36h34m at 1751990053 (current time 1751858362), will renew in 34h34m
+Certificate expires in 36h24m at 1751990053 (current time 1751858962), will renew in 34h24m
+Certificate expires in 36h14m at 1751990053 (current time 1751859562), will renew in 34h14m
+Certificate expires in 36h04m at 1751990053 (current time 1751860162), will renew in 34h04m
+Certificate expires in 35h54m at 1751990053 (current time 1751860762), will renew in 33h54m
+Certificate expires in 35h44m at 1751990053 (current time 1751861362), will renew in 33h44m
+Certificate expires in 35h34m at 1751990053 (current time 1751861962), will renew in 33h34m
+Certificate expires in 35h24m at 1751990053 (current time 1751862562), will renew in 33h24m
+Certificate expires in 35h14m at 1751990053 (current time 1751863162), will renew in 33h14m
+Certificate expires in 35h04m at 1751990053 (current time 1751863762), will renew in 33h04m
+Certificate expires in 34h54m at 1751990053 (current time 1751864362), will renew in 32h54m
+Certificate expires in 34h44m at 1751990053 (current time 1751864962), will renew in 32h44m
+Certificate expires in 34h34m at 1751990053 (current time 1751865562), will renew in 32h34m
+Certificate expires in 34h24m at 1751990053 (current time 1751866162), will renew in 32h24m
+Certificate expires in 34h14m at 1751990053 (current time 1751866762), will renew in 32h14m
+Certificate expires in 34h04m at 1751990053 (current time 1751867362), will renew in 32h04m
+Certificate expires in 33h54m at 1751990053 (current time 1751867962), will renew in 31h54m
+Certificate expires in 33h44m at 1751990053 (current time 1751868562), will renew in 31h44m
+Certificate expires in 33h34m at 1751990053 (current time 1751869162), will renew in 31h34m
+Certificate expires in 33h24m at 1751990053 (current time 1751869762), will renew in 31h24m
+Certificate expires in 33h14m at 1751990053 (current time 1751870362), will renew in 31h14m
+Certificate expires in 33h04m at 1751990053 (current time 1751870962), will renew in 31h04m
+Certificate expires in 32h54m at 1751990053 (current time 1751871562), will renew in 30h54m
+Certificate expires in 32h44m at 1751990053 (current time 1751872162), will renew in 30h44m
+Certificate expires in 32h34m at 1751990053 (current time 1751872762), will renew in 30h34m
+Certificate expires in 32h24m at 1751990053 (current time 1751873362), will renew in 30h24m
+Certificate expires in 32h14m at 1751990053 (current time 1751873962), will renew in 30h14m
+Certificate expires in 32h04m at 1751990053 (current time 1751874562), will renew in 30h04m
+Certificate expires in 31h54m at 1751990053 (current time 1751875162), will renew in 29h54m
+Certificate expires in 31h44m at 1751990053 (current time 1751875762), will renew in 29h44m
+Certificate expires in 31h34m at 1751990053 (current time 1751876362), will renew in 29h34m
+Certificate expires in 31h24m at 1751990053 (current time 1751876962), will renew in 29h24m
+Certificate expires in 31h14m at 1751990053 (current time 1751877562), will renew in 29h14m
+Certificate expires in 31h04m at 1751990053 (current time 1751878162), will renew in 29h04m
+Certificate expires in 30h54m at 1751990053 (current time 1751878762), will renew in 28h54m
+Certificate expires in 30h44m at 1751990053 (current time 1751879362), will renew in 28h44m
+Certificate expires in 30h34m at 1751990053 (current time 1751879962), will renew in 28h34m
+Certificate expires in 30h24m at 1751990053 (current time 1751880562), will renew in 28h24m
+Waited 7.1ms for SteamNetworkingSockets lock
+Certificate expires in 30h14m at 1751990053 (current time 1751881162), will renew in 28h14m
+SteamNetworkingSockets lock held for 19.5ms.  (Performance warning.)  ServiceThread
+This is usually a symptom of a general performance problem such as thread starvation.
+Certificate expires in 30h04m at 1751990053 (current time 1751881762), will renew in 28h04m
+Certificate expires in 29h54m at 1751990053 (current time 1751882362), will renew in 27h54m
+Certificate expires in 29h44m at 1751990053 (current time 1751882962), will renew in 27h44m
+Certificate expires in 29h34m at 1751990053 (current time 1751883562), will renew in 27h34m
+Certificate expires in 29h24m at 1751990053 (current time 1751884162), will renew in 27h24m
+SteamNetworkingSockets lock held for 5.0ms.  (Performance warning.)  ServiceThread
+This is usually a symptom of a general performance problem such as thread starvation.
+Certificate expires in 29h14m at 1751990053 (current time 1751884762), will renew in 27h14m
+Certificate expires in 29h04m at 1751990053 (current time 1751885362), will renew in 27h04m
+Waited 2.1ms for SteamNetworkingSockets lock
+Certificate expires in 28h54m at 1751990053 (current time 1751885962), will renew in 26h54m
+Certificate expires in 28h44m at 1751990053 (current time 1751886562), will renew in 26h44m
+Certificate expires in 28h34m at 1751990053 (current time 1751887162), will renew in 26h34m
+Certificate expires in 28h24m at 1751990053 (current time 1751887762), will renew in 26h24m
+Certificate expires in 28h14m at 1751990053 (current time 1751888362), will renew in 26h14m
+Certificate expires in 28h04m at 1751990053 (current time 1751888962), will renew in 26h04m
+Certificate expires in 27h54m at 1751990053 (current time 1751889562), will renew in 25h54m
+Certificate expires in 27h44m at 1751990053 (current time 1751890162), will renew in 25h44m
+Certificate expires in 27h34m at 1751990053 (current time 1751890762), will renew in 25h34m
+Certificate expires in 27h24m at 1751990053 (current time 1751891362), will renew in 25h24m
+Certificate expires in 27h14m at 1751990053 (current time 1751891962), will renew in 25h14m
+Certificate expires in 27h04m at 1751990053 (current time 1751892562), will renew in 25h04m
+Certificate expires in 26h54m at 1751990053 (current time 1751893162), will renew in 24h54m
+Certificate expires in 26h44m at 1751990053 (current time 1751893762), will renew in 24h44m
+Certificate expires in 26h34m at 1751990053 (current time 1751894362), will renew in 24h34m
+Waited 3.7ms for SteamNetworkingSockets lock
+Waited 2.0ms for SteamNetworkingSockets lock
+Certificate expires in 26h24m at 1751990053 (current time 1751894962), will renew in 24h24m
+Certificate expires in 26h14m at 1751990053 (current time 1751895562), will renew in 24h14m
+Certificate expires in 26h04m at 1751990053 (current time 1751896162), will renew in 24h04m
+Certificate expires in 25h54m at 1751990053 (current time 1751896762), will renew in 23h54m
+Certificate expires in 25h44m at 1751990053 (current time 1751897362), will renew in 23h44m
+Certificate expires in 25h34m at 1751990053 (current time 1751897962), will renew in 23h34m
+Certificate expires in 25h24m at 1751990053 (current time 1751898562), will renew in 23h24m
+Certificate expires in 25h14m at 1751990053 (current time 1751899162), will renew in 23h14m
+Certificate expires in 25h04m at 1751990053 (current time 1751899762), will renew in 23h04m
+Certificate expires in 24h54m at 1751990053 (current time 1751900362), will renew in 22h54m
+Certificate expires in 24h44m at 1751990053 (current time 1751900962), will renew in 22h44m
+Certificate expires in 24h34m at 1751990053 (current time 1751901562), will renew in 22h34m
+Certificate expires in 24h24m at 1751990053 (current time 1751902162), will renew in 22h24m
+Certificate expires in 24h14m at 1751990053 (current time 1751902762), will renew in 22h14m
+Certificate expires in 24h04m at 1751990053 (current time 1751903362), will renew in 22h04m
+Certificate expires in 23h54m at 1751990053 (current time 1751903962), will renew in 21h54m
+Certificate expires in 23h44m at 1751990053 (current time 1751904562), will renew in 21h44m
+Certificate expires in 23h34m at 1751990053 (current time 1751905162), will renew in 21h34m
+Certificate expires in 23h24m at 1751990053 (current time 1751905762), will renew in 21h24m
+Certificate expires in 23h14m at 1751990053 (current time 1751906362), will renew in 21h14m
+Certificate expires in 23h04m at 1751990053 (current time 1751906962), will renew in 21h04m
+Certificate expires in 22h54m at 1751990053 (current time 1751907562), will renew in 20h54m
+Certificate expires in 22h44m at 1751990053 (current time 1751908162), will renew in 20h44m
+Certificate expires in 22h34m at 1751990053 (current time 1751908762), will renew in 20h34m
+Certificate expires in 22h24m at 1751990053 (current time 1751909362), will renew in 20h24m
+Certificate expires in 22h14m at 1751990053 (current time 1751909962), will renew in 20h14m
+Certificate expires in 22h04m at 1751990053 (current time 1751910562), will renew in 20h04m
+Certificate expires in 21h54m at 1751990053 (current time 1751911162), will renew in 19h54m
+Certificate expires in 21h44m at 1751990053 (current time 1751911762), will renew in 19h44m
+Certificate expires in 21h34m at 1751990053 (current time 1751912362), will renew in 19h34m
+Certificate expires in 21h24m at 1751990053 (current time 1751912962), will renew in 19h24m
+Certificate expires in 21h14m at 1751990053 (current time 1751913562), will renew in 19h14m
+Certificate expires in 21h04m at 1751990053 (current time 1751914162), will renew in 19h04m
+Certificate expires in 20h54m at 1751990053 (current time 1751914762), will renew in 18h54m
+Certificate expires in 20h44m at 1751990053 (current time 1751915362), will renew in 18h44m
+Certificate expires in 20h34m at 1751990053 (current time 1751915962), will renew in 18h34m
+Certificate expires in 20h24m at 1751990053 (current time 1751916562), will renew in 18h24m
+Certificate expires in 20h14m at 1751990053 (current time 1751917162), will renew in 18h14m
+Certificate expires in 20h04m at 1751990053 (current time 1751917762), will renew in 18h04m
+Certificate expires in 19h54m at 1751990053 (current time 1751918362), will renew in 17h54m
+Certificate expires in 19h44m at 1751990053 (current time 1751918962), will renew in 17h44m
+Certificate expires in 19h34m at 1751990053 (current time 1751919562), will renew in 17h34m
+Certificate expires in 19h24m at 1751990053 (current time 1751920162), will renew in 17h24m
+Certificate expires in 19h14m at 1751990053 (current time 1751920762), will renew in 17h14m
+Certificate expires in 19h04m at 1751990053 (current time 1751921362), will renew in 17h04m
+Certificate expires in 18h54m at 1751990053 (current time 1751921962), will renew in 16h54m
+Certificate expires in 18h44m at 1751990053 (current time 1751922562), will renew in 16h44m
+Certificate expires in 18h34m at 1751990053 (current time 1751923162), will renew in 16h34m
+Certificate expires in 18h24m at 1751990053 (current time 1751923762), will renew in 16h24m
+Certificate expires in 18h14m at 1751990053 (current time 1751924362), will renew in 16h14m
+Certificate expires in 18h04m at 1751990053 (current time 1751924962), will renew in 16h04m
+Certificate expires in 17h54m at 1751990053 (current time 1751925562), will renew in 15h54m
+Certificate expires in 17h44m at 1751990053 (current time 1751926162), will renew in 15h44m
+Certificate expires in 17h34m at 1751990053 (current time 1751926762), will renew in 15h34m
+Certificate expires in 17h24m at 1751990053 (current time 1751927362), will renew in 15h24m
+Certificate expires in 17h14m at 1751990053 (current time 1751927962), will renew in 15h14m
+Certificate expires in 17h04m at 1751990053 (current time 1751928562), will renew in 15h04m
+Certificate expires in 16h54m at 1751990053 (current time 1751929162), will renew in 14h54m
+Certificate expires in 16h44m at 1751990053 (current time 1751929762), will renew in 14h44m
+Certificate expires in 16h34m at 1751990053 (current time 1751930362), will renew in 14h34m
+Certificate expires in 16h24m at 1751990053 (current time 1751930962), will renew in 14h24m
+Certificate expires in 16h14m at 1751990053 (current time 1751931562), will renew in 14h14m
+Certificate expires in 16h04m at 1751990053 (current time 1751932162), will renew in 14h04m
+Certificate expires in 15h54m at 1751990053 (current time 1751932762), will renew in 13h54m
+Certificate expires in 15h44m at 1751990053 (current time 1751933362), will renew in 13h44m
+Certificate expires in 15h34m at 1751990053 (current time 1751933962), will renew in 13h34m
+Certificate expires in 15h24m at 1751990053 (current time 1751934562), will renew in 13h24m
+Certificate expires in 15h14m at 1751990053 (current time 1751935162), will renew in 13h14m
+Certificate expires in 15h04m at 1751990053 (current time 1751935762), will renew in 13h04m
+Certificate expires in 14h54m at 1751990053 (current time 1751936362), will renew in 12h54m
+Certificate expires in 14h44m at 1751990053 (current time 1751936962), will renew in 12h44m
+Certificate expires in 14h34m at 1751990053 (current time 1751937562), will renew in 12h34m
+Certificate expires in 14h24m at 1751990053 (current time 1751938162), will renew in 12h24m
+Certificate expires in 14h14m at 1751990053 (current time 1751938762), will renew in 12h14m
+Certificate expires in 14h04m at 1751990053 (current time 1751939362), will renew in 12h04m
+Certificate expires in 13h54m at 1751990053 (current time 1751939962), will renew in 11h54m
+Certificate expires in 13h44m at 1751990053 (current time 1751940562), will renew in 11h44m
+Certificate expires in 13h34m at 1751990053 (current time 1751941162), will renew in 11h34m
+Certificate expires in 13h24m at 1751990053 (current time 1751941762), will renew in 11h24m
+Certificate expires in 13h14m at 1751990053 (current time 1751942362), will renew in 11h14m
+Certificate expires in 13h04m at 1751990053 (current time 1751942962), will renew in 11h04m
+Certificate expires in 12h54m at 1751990053 (current time 1751943562), will renew in 10h54m
+Certificate expires in 12h44m at 1751990053 (current time 1751944162), will renew in 10h44m
+Certificate expires in 12h34m at 1751990053 (current time 1751944762), will renew in 10h34m
+Certificate expires in 12h24m at 1751990053 (current time 1751945362), will renew in 10h24m
+Certificate expires in 12h14m at 1751990053 (current time 1751945962), will renew in 10h14m
+Certificate expires in 12h04m at 1751990053 (current time 1751946562), will renew in 10h04m
+Certificate expires in 11h54m at 1751990053 (current time 1751947162), will renew in 9h54m
+Certificate expires in 11h44m at 1751990053 (current time 1751947762), will renew in 9h44m
+Certificate expires in 11h34m at 1751990053 (current time 1751948362), will renew in 9h34m
+Certificate expires in 11h24m at 1751990053 (current time 1751948962), will renew in 9h24m
+Certificate expires in 11h14m at 1751990053 (current time 1751949562), will renew in 9h14m
+Certificate expires in 11h04m at 1751990053 (current time 1751950162), will renew in 9h04m
+Certificate expires in 10h54m at 1751990053 (current time 1751950762), will renew in 8h54m
+Certificate expires in 10h44m at 1751990053 (current time 1751951362), will renew in 8h44m
+Certificate expires in 10h34m at 1751990053 (current time 1751951962), will renew in 8h34m
+Certificate expires in 10h24m at 1751990053 (current time 1751952562), will renew in 8h24m
+Certificate expires in 10h14m at 1751990053 (current time 1751953162), will renew in 8h14m
+Certificate expires in 10h04m at 1751990053 (current time 1751953762), will renew in 8h04m
+Certificate expires in 9h54m at 1751990053 (current time 1751954362), will renew in 7h54m
+Certificate expires in 9h44m at 1751990053 (current time 1751954962), will renew in 7h44m
+Certificate expires in 9h34m at 1751990053 (current time 1751955562), will renew in 7h34m
+Certificate expires in 9h24m at 1751990053 (current time 1751956162), will renew in 7h24m
+Certificate expires in 9h14m at 1751990053 (current time 1751956762), will renew in 7h14m
+Certificate expires in 9h04m at 1751990053 (current time 1751957362), will renew in 7h04m
+Certificate expires in 8h54m at 1751990053 (current time 1751957962), will renew in 6h54m
+Certificate expires in 8h44m at 1751990053 (current time 1751958562), will renew in 6h44m
+Certificate expires in 8h34m at 1751990053 (current time 1751959162), will renew in 6h34m
+Certificate expires in 8h24m at 1751990053 (current time 1751959762), will renew in 6h24m
+Certificate expires in 8h14m at 1751990053 (current time 1751960362), will renew in 6h14m
+Certificate expires in 8h04m at 1751990053 (current time 1751960962), will renew in 6h04m
+Certificate expires in 7h54m at 1751990053 (current time 1751961562), will renew in 5h54m
+Certificate expires in 7h44m at 1751990053 (current time 1751962162), will renew in 5h44m
+Certificate expires in 7h34m at 1751990053 (current time 1751962762), will renew in 5h34m
+Certificate expires in 7h24m at 1751990053 (current time 1751963362), will renew in 5h24m
+Certificate expires in 7h14m at 1751990053 (current time 1751963962), will renew in 5h14m
+Certificate expires in 7h04m at 1751990053 (current time 1751964562), will renew in 5h04m
+Certificate expires in 6h54m at 1751990053 (current time 1751965162), will renew in 4h54m
+Certificate expires in 6h44m at 1751990053 (current time 1751965762), will renew in 4h44m
+Certificate expires in 6h34m at 1751990053 (current time 1751966362), will renew in 4h34m
+Certificate expires in 6h24m at 1751990053 (current time 1751966962), will renew in 4h24m
+Certificate expires in 6h14m at 1751990053 (current time 1751967562), will renew in 4h14m
+Ce

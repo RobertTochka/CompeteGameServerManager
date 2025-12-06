@@ -1,0 +1,80 @@
+21:22:32 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+21:22:33 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из @event: 0
+21:22:33 [INFO] (plugin:Managin plugin) Некорректный игрок
+21:22:33 [INFO] (plugin:Managin plugin) False
+21:22:33 [INFO] (plugin:Managin plugin) True
+21:22:33 [INFO] (plugin:Managin plugin) False
+21:22:33 [INFO] (plugin:Managin plugin) True
+21:22:33 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из UserId: 0
+21:22:33 [WARN] (plugin:Managin plugin) Не удалось получить SteamID при дисконнекте
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+IST>" triggered "Dropped_The_Bomb"
+L 10/16/2025 - 21:22:32: "ИС<3><[U:1:914169935]><TERRORIST>" [-1832 -1160 -416] committed suicide with "world"
+L 10/16/2025 - 21:22:32: Team "CT" triggered "SFUI_Notice_CTs_Win" (CT "3") (T "0")
+L 10/16/2025 - 21:22:32: Team "CT" scored "3" with "2" players
+L 10/16/2025 - 21:22:32: Team "TERRORIST" scored "0" with "1" players
+L 10/16/2025 - 21:22:32: MatchStatus: Team "CT" is unset.
+L 10/16/2025 - 21:22:32: MatchStatus: Team "TERRORIST" is unset.
+L 10/16/2025 - 21:22:32: MatchStatus: Score: 3:0 on map "de_nuke" RoundsPlayed: 3
+L 10/16/2025 - 21:22:32: World triggered "Round_End"
+L 10/16/2025 - 21:22:32: "AlphaPisos<5><STEAM_ID_PENDING><CT>" money change 8850+3250 = $12100 (tracked)
+L 10/16/2025 - 21:22:32: "Robert.<6><STEAM_ID_PENDING><CT>" money change 7350+3250 = $10600 (tracked)
+L 10/16/2025 - 21:22:32: "Cavalry<8><BOT><CT>" money change 800+3250 = $4050 (tracked)
+L 10/16/2025 - 21:22:32: "ИС<4><[U:1:914169935]><TERRORIST>" money change 3300+2900 = $6200 (tracked)
+L 10/16/2025 - 21:22:32: "Hellboy<7><STEAM_ID_PENDING><TERRORIST>" money change 5100+2900 = $8000 (tracked)
+Client 3 'ИС' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+SV:  Dropped client 'ИС' from server(59): NETWORK_DISCONNECT_EXITING
+L 10/16/2025 - 21:22:32: "Goggles<8><BOT><>" connected, address "(unknown)"
+ClientPutInServer create new player controller [Goggles]
+L 10/16/2025 - 21:22:32: "Goggles<8><BOT><>" entered the game
+[Goggles] cl_interp_ratio='', LerpTime=0
+"Goggles<8><BOT><Unassigned>" ChangeTeam() CTMDBG , team 0, req team 2 willSwitch 0, 342.47 
+L 10/16/2025 - 21:22:32: "Goggles<8><BOT>" switched from team <Unassigned> to <TERRORIST>
+L 10/16/2025 - 21:22:32: "Goggles<8><BOT><TERRORIST>" picked up "knife"
+L 10/16/2025 - 21:22:32: "Goggles<8><BOT><TERRORIST>" picked up "glock"
+L 10/16/2025 - 21:22:32: "ИС<3><STEAM_ID_PENDING><TERRORIST>" left buyzone with [ ]
+342.468750 Long frame (FreezePeriod): 44.46ms elapsed, 44.02ms sim time, 1 ticks, 21918..21918.
+L 10/16/2025 - 21:22:32: "Goggles<8><BOT><TERRORIST>" picked up "c4"
+L 10/16/2025 - 21:22:32: "Goggles<8><BOT><TERRORIST>" triggered "Got_The_Bomb"
+Server asked to sleep for 12.531ms, but plat time advanced by 9.721ms.  (We woke up 2.811ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "829_de_nuke.dem":
+	Recording time 341.6,
+	Size 12764995 (583 per tick).
+	Animation data size 877329 (40 per tick).
+L 10/16/2025 - 21:22:33: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 10/16/2025 - 21:22:33: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 13 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 13 tables
+CPlayerVoiceLis[21:22:34.121] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

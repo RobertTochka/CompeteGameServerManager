@@ -1,0 +1,76 @@
+22:15:04 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+l ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.64ms   26.83%    1.93ms  Server Simulation
+  0.35ms   14.68%    0.39ms  Server Animation
+  0.27ms   11.44%    0.39ms  UserCommands
+  0.20ms    8.23%   29.68ms  Unaccounted
+  0.13ms    5.63%    0.13ms  Server PackEntities
+  0.12ms    5.12%    0.12ms  HLTV
+  0.11ms    4.80%    0.11ms  Server LateWake
+  0.09ms    3.96%    0.09ms  Server CheckTransmit
+  0.08ms    3.55%    0.91ms  Server Game
+  0.05ms    2.30%    0.05ms  Animation
+  0.05ms    2.29%    0.11ms  Frame Boundary
+
+[#4083651863 UDP steamid:76561198874435663@45.8.88.247:57498 'ИС'] closed by peer (1002): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Steam Net connection #4083651863 UDP steamid:76561198874435663@45.8.88.247:57498 'ИС' closed by peer, reason 1002: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Netchan 'ИС' closed unexpectedly: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+CloseSteamNetConnection handle #4083651863 (userdata 1)
+Disassociating NetChan ИС @ 45.8.88.247:57498 (45.8.88.247:57498) from Steam Net Connection handle #4083651863 (userdata 1)
+Removing Steam Net Connection for 45.8.88.247:57498, handle #4083651863
+Disconnect client 'ИС' from server: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+L 08/30/2025 - 22:15:04: "ИС<2><[U:1:914169935]><TERRORIST>" disconnected (reason "NETWORK_DISCONNECT_DISCONNECT_BY_USER")
+L 08/30/2025 - 22:15:04: "ИС<2><[U:1:914169935]><TERRORIST>" [85 136 160] committed suicide with "world"
+L 08/30/2025 - 22:15:04: World triggered "SFUI_Notice_Round_Draw" (CT "0") (T "12")
+L 08/30/2025 - 22:15:04: Team "CT" scored "0" with "0" players
+L 08/30/2025 - 22:15:04: Team "TERRORIST" scored "12" with "2" players
+L 08/30/2025 - 22:15:04: MatchStatus: Team "CT" is unset.
+L 08/30/2025 - 22:15:04: MatchStatus: Team "TERRORIST" is unset.
+L 08/30/2025 - 22:15:04: MatchStatus: Score: 0:12 on map "awp1v1" RoundsPlayed: 12
+L 08/30/2025 - 22:15:04: World triggered "Round_End"
+Client 2 'ИС' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+SV:  Dropped client 'ИС' from server(2): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+292.046875 Long frame (RoundOver): 202.66ms elapsed, 202.29ms sim time, 1 ticks, 18691..18691.
+Server asked to sleep for 13.507ms, but plat time advanced by 2.952ms.  (We woke up 10.556ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "656_awp1v1.dem":
+	Recording time 291.1,
+	Size 10363616 (556 per tick).
+	Animation data size 1136397 (60 per tick).
+L 08/30/2025 - 22:15:05: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 08/30/2025 - 22:15:05: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 08/30/2025 - 22:15:05: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write pat[22:15:06.155] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

@@ -1,0 +1,118 @@
+Changing map to aim_kingdom
+21:05:12 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+Changing map to aim_kingdom
+17047..17048.
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+266.406250 Long frame (WarmupPeriod): 27.44ms elapsed, 2.35ms sim time, 2 ticks, 17049..17050.
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+266.437500 Long frame (WarmupPeriod): 27.36ms elapsed, 2.25ms sim time, 2 ticks, 17051..17052.
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+266.468750 Long frame (WarmupPeriod): 26.78ms elapsed, 2.24ms sim time, 2 ticks, 17053..17054.
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+266.500000 Long frame (WarmupPeriod): 27.54ms elapsed, 2.25ms sim time, 2 ticks, 17055..17056.
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+266.515625 Long frame (WarmupPeriod): 26.91ms elapsed, 1.57ms sim time, 1 ticks, 17057..17057.
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+266.562500 Long frame (WarmupPeriod): 27.09ms elapsed, 1.39ms sim time, 1 ticks, 17060..17060.
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+266.609375 Long frame (WarmupPeriod): 33.19ms elapsed, 1.22ms sim time, 1 ticks, 17063..17063.
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+266.656250 Long frame (WarmupPeriod): 24.94ms elapsed, 1.30ms sim time, 1 ticks, 17066..17066.
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+266.718750 Long frame (WarmupPeriod): 28.31ms elapsed, 0.97ms sim time, 1 ticks, 17070..17070.
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 5 )
+HostStateRequest::Start(HSR_QUIT)
+changelevel aim_kingdom:  invalid map name
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "512_aim_map.dem":
+	Recording time 106.4,
+	Size 899846 (132 per tick).
+	Animation data size 14009 (2 per tick).
+L 07/08/2025 - 21:05:12: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerS[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[21:05:13.003] CSSharp: CGameSystem::Shutdown
+teamAPIDeactivated()
+L 07/08/2025 - 21:05:12: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 07/08/2025 - 21:05:12: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+Requested non-existent write path USRLOCAL!
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code null

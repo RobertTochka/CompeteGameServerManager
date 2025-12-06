@@ -1,0 +1,187 @@
+21:57:37 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+ with "inferno" (damage "8") (damage_armor "0") (health "31") (armor "100") (hitgroup "generic")
+L 04/28/2025 - 21:57:34: "EVGESIO<5><[U:1:1662760680]><CT>" sv_throw_hegrenade -545.641 -2275.790 -140.673 0.000 0.000 0.000 49.981 25.182 -194.613 600.000 -960.000 0.000 44 3.000
+L 04/28/2025 - 21:57:34: "EVGESIO<5><[U:1:1662760680]><CT>" [-550 -2278 -175] attacked "EVGESIO<5><[U:1:1662760680]><CT>" [-550 -2278 -175] with "inferno" (damage "8") (damage_armor "0") (health "23") (armor "100") (hitgroup "generic")
+[#504843823 UDP steamid:76561198874435663@45.8.88.247:53973 'ИС'] closed by peer (1002): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Steam Net connection #504843823 UDP steamid:76561198874435663@45.8.88.247:53973 'ИС' closed by peer, reason 1002: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Netchan 'ИС' closed unexpectedly: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+CloseSteamNetConnection handle #504843823 (userdata 3)
+Disassociating NetChan ИС @ 45.8.88.247:53973 (45.8.88.247:53973) from Steam Net Connection handle #504843823 (userdata 3)
+Removing Steam Net Connection for 45.8.88.247:53973, handle #504843823
+Disconnect client 'ИС' from server: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+L 04/28/2025 - 21:57:34: "ИС<6><[U:1:914169935]><TERRORIST>" disconnected (reason "NETWORK_DISCONNECT_DISCONNECT_BY_USER")
+L 04/28/2025 - 21:57:34: "ИС<6><[U:1:914169935]><TERRORIST>" [1217 324 -228] committed suicide with "world"
+Client 6 'ИС' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+SV:  Dropped client 'ИС' from server(2): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+L 04/28/2025 - 21:57:34: "EVGESIO<5><[U:1:1662760680]><CT>" [-550 -2278 -175] attacked "EVGESIO<5><[U:1:1662760680]><CT>" [-550 -2278 -175] with "inferno" (damage "8") (damage_armor "0") (health "15") (armor "100") (hitgroup "generic")
+L 04/28/2025 - 21:57:35: "EVGESIO<5><[U:1:1662760680]><CT>" [-550 -2278 -175] attacked "EVGESIO<5><[U:1:1662760680]><CT>" [-550 -2278 -175] with "inferno" (damage "8") (damage_armor "0") (health "7") (armor "100") (hitgroup "generic")
+L 04/28/2025 - 21:57:35: "EVGESIO<5><[U:1:1662760680]><CT>" [-548 -2276 -175] attacked "EVGESIO<5><[U:1:1662760680]><CT>" [-548 -2276 -175] with "inferno" (damage "8") (damage_armor "0") (health "0") (armor "100") (hitgroup "generic")
+L 04/28/2025 - 21:57:35: "EVGESIO<5><[U:1:1662760680]><CT>" [-548 -2276 -175] committed suicide with "inferno"
+L 04/28/2025 - 21:57:36: "EVGESIO<5><[U:1:1662760680]><CT>" threw hegrenade [-517 -2261 -178]
+267.906250 Long frame (WarmupPeriod): 37.09ms elapsed, 36.78ms sim time, 1 ticks, 17146..17146.
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 5 )
+L 04/28/2025 - 21:57:37: World triggered "Warmup_End"
+"SourceTV<0><BOT><Unassigned>" OnPreResetRound => CTMDBG, team 0  will switch 0 268.03 
+"EVGESIO<3><STEAM_ID_PENDING><TERRORIST>" OnPreResetRound => CTMDBG, team 2  will switch 0 268.03 
+"FamasHD<4><STEAM_ID_PENDING><TERRORIST>" OnPreResetRound => CTMDBG, team 2  will switch 0 268.03 
+"EVGESIO<5><[U:1:1662760680]><CT>" OnPreResetRound => CTMDBG, team 3  will switch 0 268.03 
+"ИС<6><STEAM_ID_PENDING><TERRORIST>" OnPreResetRound => CTMDBG, team 2  will switch 0 268.03 
+Using spawn points configuration 0x80303064
+L 04/28/2025 - 21:57:37: Starting Freeze period
+L 04/28/2025 - 21:57:37: JSON_BEGIN{
+L 04/28/2025 - 21:57:37: "name": "round_stats",
+L 04/28/2025 - 21:57:37: "round_number" : "1",
+L 04/28/2025 - 21:57:37: "score_t" : "0",
+L 04/28/2025 - 21:57:37: "score_ct" : "0",
+L 04/28/2025 - 21:57:37: "map" : "de_mirage",
+L 04/28/2025 - 21:57:37: "server" : "Counter-Strike 2",
+L 04/28/2025 - 21:57:37: "fields" : "             accountid,   team,  money,  kills, deaths,assists,    dmg,    hsp,    kdr,    adr,    mvp,     ef,     ud,     3k,     4k,     5k,clutchk, firstk,pistolk,sniperk, blindk,  bombk,firedmg,uniquek,  dinks,chickenk"
+L 04/28/2025 - 21:57:37: "players" : {
+L 04/28/2025 - 21:57:37: "player_0" : "                   0,      0,  60000,      0,      0,      0,      0,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0"
+L 04/28/2025 - 21:57:37: "player_3" : "          1437927508,      2,  60000,      0,      0,      0,      0,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0"
+L 04/28/2025 - 21:57:37: "player_4" : "           288567078,      2,  60000,      0,      0,      0,      0,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0"
+L 04/28/2025 - 21:57:37: "player_5" : "          1662760680,      3,  60000,      0,      0,      0,      0,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0"
+L 04/28/2025 - 21:57:37: "player_6" : "           914169935,      2,  60000,      0,      0,      0,      0,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0"
+L 04/28/2025 - 21:57:37: }}JSON_END
+L 04/28/2025 - 21:57:37: "EVGESIO<5><[U:1:1662760680]><CT>" picked up "knife"
+L 04/28/2025 - 21:57:37: "EVGESIO<5><[U:1:1662760680]><CT>" picked up "hkp2000"
+L 04/28/2025 - 21:57:37: World triggered "Match_Start" on "de_mirage"
+L 04/28/2025 - 21:57:37: MatchStatus: Team "CT" is unset.
+L 04/28/2025 - 21:57:37: MatchStatus: Team "TERRORIST" is unset.
+L 04/28/2025 - 21:57:37: MatchStatus: Score: 0:0 on map "de_mirage" RoundsPlayed: 0
+HostStateRequest::Start(HSR_QUIT)
+268.031250 Long frame (FreezePeriod): 34.17ms elapsed, 33.71ms sim time, 1 ticks, 17154..17154.
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+L 04/28/2025 - 21:57:38: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+Disconnect client 'EVGESIO' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 5 'EVGESIO' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+CloseSteamNetConnection handle #3591211846 (userdata 2)
+Disassociating NetChan EVGESIO @  (unknown) from Steam Net Connection handle #3591211846 (userdata 2)
+Summary of connection [#3591211846 UDP steamid:76561199623026408@37.212.39.233:4472 'EVGESIO']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  64.0 pkts/sec  26.2 K/sec
+            Recv:  64.0 pkts/sec  47.8 K/sec
+            Ping:18ms    Max latency variance: 5.7ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:     12,058 pkts       4,163,523 bytes
+                Recv:     12,212 pkts       7,778,417 bytes
+                Recv w seq:     12,211 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (11388 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    11378       10        0        0        0        0        0        0        0
+                    99.9%     0.1%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               18ms   18ms   18ms   19ms   19ms
+            Connection quality histogram: (37 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     37      0      0      0      0      0      0      0      0
+     [S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+            100.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th
+              100%  100%  100%
+            Latency variance histogram: (12209 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   11954     169      50      20      15       1
+                   97.9%    1.4%    0.4%    0.2%    0.1%    0.0%
+        Rate stats received from remote host 9.7s ago:
+            Sent:  63.9 pkts/sec  42.7 K/sec
+            Recv:  64.1 pkts/sec  25.4 K/sec
+            Ping:17ms    Max latency variance: 1.4ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        Lifetime stats received from remote host 70.0s ago:
+            Totals
+                Sent:      7,733 pkts       4,804,608 bytes
+                Recv:      7,576 pkts       2,436,096 bytes
+                Recv w seq:      7,574 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (7321 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                     7315        6        0        0        0        0        0        0        0
+                    99.9%     0.1%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               18ms   18ms   18ms   19ms   19ms
+            Connection quality histogram: (23 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     23      0      0      0      0      0      0      0      0
+                 100.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th
+              100%  100%  100%
+            Latency variance histogram: (7569 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                    7139     364      62       3       1       0
+                   94.3%    4.8%    0.8%    0.0%    0.0%    0.0%
+    
+[#3591211846 UDP steamid:76561199623026408@37.212.39.233:4472 'EVGESIO'] closed by app, linger requested but not needed (1001) NETWORK_DISCONNECT_SHUTDOWN
+Removing Steam Net Connection for 37.212.39.233:4472, handle #3591211846
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 04/28/2025 - 21:57:38: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 04/28/2025 - 21:57:38: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Req[21:57:38.532] CSSharp: CGameSystem::Shutdown
+uested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code null

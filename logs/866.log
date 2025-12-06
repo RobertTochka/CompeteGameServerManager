@@ -1,0 +1,81 @@
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+vateAllSystems done
+SV:  } IGameSystem::LoopActivateAllSystems done
+Created physics for aim_centros
+CNavGenParams - Nav mesh requests project default generation parameters but actual parameters
+  used during construction differ from defaults. Please re-export the map.
+SV:  64 player server started
+SV:  addon='3568677994'
+ClientPutInServer create new player controller [Hugg]
+[Hugg] cl_interp_ratio='', LerpTime=0
+"Hugg<0><BOT><Unassigned>" ChangeTeam() CTMDBG , team 0, req team 2 willSwitch 0, 1.11 
+ClientPutInServer create new player controller [Jaques]
+[Jaques] cl_interp_ratio='', LerpTime=0
+"Jaques<1><BOT><Unassigned>" ChangeTeam() CTMDBG , team 0, req team 3 willSwitch 0, 1.11 
+Host activate: Changelevel (aim_centros)
+2.250000 UNEXPECTED LONG FRAME DETECTED: 27.78ms elapsed, 0.09ms sim time, 1 ticks, 144..144.  (Last amnesty was 'TerminateRound', 0.62s ago)
+19.484375 UNEXPECTED LONG FRAME DETECTED: 42.50ms elapsed, 0.11ms sim time, 1 ticks, 1247..1247.
+22.843750 UNEXPECTED LONG FRAME DETECTED: 25.82ms elapsed, 0.09ms sim time, 1 ticks, 1462..1462.
+29.140625 UNEXPECTED LONG FRAME DETECTED: 20.51ms elapsed, 0.09ms sim time, 1 ticks, 1865..1865.
+32.890625 UNEXPECTED LONG FRAME DETECTED: 22.94ms elapsed, 0.09ms sim time, 1 ticks, 2105..2105.
+33.656250 UNEXPECTED LONG FRAME DETECTED: 30.20ms elapsed, 0.11ms sim time, 1 ticks, 2154..2154.
+35.343750 UNEXPECTED LONG FRAME DETECTED: 19.87ms elapsed, 1.00ms sim time, 1 ticks, 2262..2262.
+36.921875 UNEXPECTED LONG FRAME DETECTED: 22.55ms elapsed, 0.10ms sim time, 1 ticks, 2363..2363.
+38.406250 UNEXPECTED LONG FRAME DETECTED: 32.54ms elapsed, 0.13ms sim time, 1 ticks, 2458..2458.
+43.187500 UNEXPECTED LONG FRAME DETECTED: 20.46ms elapsed, 0.09ms sim time, 1 ticks, 2764..2764.
+50.171875 UNEXPECTED LONG FRAME DETECTED: 29.55ms elapsed, 0.16ms sim time, 1 ticks, 3211..3211.
+54.171875 UNEXPECTED LONG FRAME DETECTED: 46.01ms elapsed, 0.10ms sim time, 1 ticks, 3467..3467.
+54.343750 UNEXPECTED LONG FRAME DETECTED: 24.10ms elapsed, 0.10ms sim time, 1 ticks, 3478..3478.
+56.218750 UNEXPECTED LONG FRAME DETECTED: 26.78ms elapsed, 0.09ms sim time, 1 ticks, 3598..3598.
+61.781250 UNEXPECTED LONG FRAME DETECTED: 50.88ms elapsed, 0.09ms sim time, 1 ticks, 3954..3954.
+66.921875 UNEXPECTED LONG FRAME DETECTED: 38.69ms elapsed, 0.08ms sim time, 1 ticks, 4283..4283.
+70.390625 UNEXPECTED LONG FRAME DETECTED: 31.06ms elapsed, 0.09ms sim time, 1 ticks, 4505..4505.
+80.796875 UNEXPECTED LONG FRAME DETECTED: 20.45ms elapsed, 0.12ms sim time, 1 ticks, 5171..5171.
+86.156250 UNEXPECTED LONG FRAME DETECTED: 37.20ms elapsed, 0.15ms sim time, 1 ticks, 5514..5514.
+87.906250 UNEXPECTED LONG FRAME DETECTED: 19.87ms elapsed, 0.11ms sim time, 1 ticks, 5626..5626.
+88.296875 UNEXPECTED LONG FRAME DETECTED: 23.19ms elapsed, 0.09ms sim time, 1 ticks, 5651..5651.
+Server asked to sleep for 15.150ms, but plat time advanced by 10.273ms.  (We woke up 4.877ms early)
+SIGTERM received while server hibernating.
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 13 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 13 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+[META] Loaded 0 plugins.
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+MainLoop returning
+CSharedEdictChangeInfo high water mark 431
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vsnap!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vpost!
+
+Process exited with code 0

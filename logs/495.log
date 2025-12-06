@@ -1,0 +1,83 @@
+18:21:57 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+Long frame (WarmupPeriod): 32.69ms elapsed, 1.43ms sim time, 1 ticks, 11184..11184.
+176.343750 Long frame (WarmupPeriod): 26.85ms elapsed, 26.45ms sim time, 1 ticks, 11286..11286.
+183.312500 Long frame (WarmupPeriod): 26.69ms elapsed, 1.40ms sim time, 1 ticks, 11732..11732.
+187.843750 Long frame (WarmupPeriod): 16.23ms elapsed, 16.00ms sim time, 1 ticks, 12022..12022.
+192.656250 Long frame (WarmupPeriod): 19.51ms elapsed, 19.19ms sim time, 1 ticks, 12330..12330.
+193.640625 Long frame (WarmupPeriod): 19.89ms elapsed, 1.23ms sim time, 1 ticks, 12393..12393.
+206.406250 Long frame (WarmupPeriod): 15.87ms elapsed, 15.56ms sim time, 1 ticks, 13210..13210.
+207.687500 Long frame (WarmupPeriod): 38.24ms elapsed, 1.43ms sim time, 1 ticks, 13292..13292.
+209.656250 Long frame (WarmupPeriod): 23.45ms elapsed, 23.08ms sim time, 1 ticks, 13418..13418.
+209.828125 Long frame (WarmupPeriod): 15.88ms elapsed, 15.64ms sim time, 1 ticks, 13429..13429.
+214.109375 Long frame (WarmupPeriod): 29.29ms elapsed, 28.98ms sim time, 1 ticks, 13703..13703.
+221.125000 Long frame (WarmupPeriod): 17.80ms elapsed, 17.46ms sim time, 1 ticks, 14152..14152.
+223.687500 Long frame (WarmupPeriod): 31.84ms elapsed, 1.27ms sim time, 1 ticks, 14316..14316.
+227.625000 Long frame (WarmupPeriod): 30.99ms elapsed, 30.61ms sim time, 1 ticks, 14568..14568.
+228.078125 Long frame (WarmupPeriod): 40.40ms elapsed, 40.03ms sim time, 1 ticks, 14597..14597.
+231.000000 Long frame (WarmupPeriod): 30.80ms elapsed, 1.39ms sim time, 1 ticks, 14784..14784.
+231.921875 Long frame (WarmupPeriod): 30.83ms elapsed, 30.55ms sim time, 1 ticks, 14843..14843.
+232.625000 Long frame (WarmupPeriod): 30.62ms elapsed, 1.33ms sim time, 1 ticks, 14888..14888.
+234.234375 Long frame (WarmupPeriod): 17.42ms elapsed, 17.11ms sim time, 1 ticks, 14991..14991.
+243.703125 Long frame (WarmupPeriod): 21.79ms elapsed, 21.54ms sim time, 1 ticks, 15597..15597.
+255.250000 Long frame (WarmupPeriod): 29.08ms elapsed, 1.31ms sim time, 1 ticks, 16336..16336.
+255.796875 Long frame (WarmupPeriod): 24.06ms elapsed, 1.38ms sim time, 1 ticks, 16371..16371.
+259.921875 Long frame (WarmupPeriod): 23.43ms elapsed, 1.27ms sim time, 1 ticks, 16635..16635.
+260.781250 Long frame (WarmupPeriod): 20.68ms elapsed, 1.44ms sim time, 1 ticks, 16690..16690.
+263.593750 Long frame (WarmupPeriod): 21.40ms elapsed, 21.07ms sim time, 1 ticks, 16870..16870.
+264.078125 Long frame (WarmupPeriod): 29.39ms elapsed, 29.08ms sim time, 1 ticks, 16901..16901.
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 9 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+L 07/08/2025 - 18:21:57: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 07/08/2025 - 18:21:57: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem[18:21:57.799] CSSharp: CGameSystem::Shutdown
+::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 07/08/2025 - 18:21:57: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code null

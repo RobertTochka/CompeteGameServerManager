@@ -1,0 +1,73 @@
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+12399.
+196.406250 UNEXPECTED LONG FRAME DETECTED: 27.03ms elapsed, 0.08ms sim time, 1 ticks, 12570..12570.
+210.937500 UNEXPECTED LONG FRAME DETECTED: 26.20ms elapsed, 0.11ms sim time, 1 ticks, 13500..13500.
+231.953125 UNEXPECTED LONG FRAME DETECTED: 19.27ms elapsed, 0.08ms sim time, 1 ticks, 14845..14845.
+236.421875 UNEXPECTED LONG FRAME DETECTED: 21.71ms elapsed, 0.07ms sim time, 1 ticks, 15131..15131.
+237.171875 UNEXPECTED LONG FRAME DETECTED: 29.05ms elapsed, 0.08ms sim time, 1 ticks, 15179..15179.
+259.937500 UNEXPECTED LONG FRAME DETECTED: 22.77ms elapsed, 0.07ms sim time, 1 ticks, 16636..16636.
+276.609375 UNEXPECTED LONG FRAME DETECTED: 24.69ms elapsed, 0.08ms sim time, 1 ticks, 17703..17703.
+278.375000 UNEXPECTED LONG FRAME DETECTED: 21.18ms elapsed, 0.08ms sim time, 1 ticks, 17816..17816.
+291.921875 UNEXPECTED LONG FRAME DETECTED: 20.61ms elapsed, 0.07ms sim time, 1 ticks, 18683..18683.
+293.203125 UNEXPECTED LONG FRAME DETECTED: 27.71ms elapsed, 0.07ms sim time, 1 ticks, 18765..18765.
+294.140625 UNEXPECTED LONG FRAME DETECTED: 42.04ms elapsed, 0.08ms sim time, 1 ticks, 18825..18825.
+300.687500 UNEXPECTED LONG FRAME DETECTED: 42.66ms elapsed, 0.09ms sim time, 1 ticks, 19244..19244.
+303.687500 UNEXPECTED LONG FRAME DETECTED: 22.07ms elapsed, 0.08ms sim time, 1 ticks, 19436..19436.
+324.468750 UNEXPECTED LONG FRAME DETECTED: 35.38ms elapsed, 0.09ms sim time, 1 ticks, 20766..20766.
+343.296875 UNEXPECTED LONG FRAME DETECTED: 29.28ms elapsed, 0.09ms sim time, 1 ticks, 21971..21971.
+349.765625 UNEXPECTED LONG FRAME DETECTED: 38.64ms elapsed, 0.08ms sim time, 1 ticks, 22385..22385.
+357.125000 UNEXPECTED LONG FRAME DETECTED: 28.64ms elapsed, 0.08ms sim time, 1 ticks, 22856..22856.
+360.828125 UNEXPECTED LONG FRAME DETECTED: 34.48ms elapsed, 0.19ms sim time, 1 ticks, 23093..23093.
+362.718750 UNEXPECTED LONG FRAME DETECTED: 41.21ms elapsed, 0.10ms sim time, 1 ticks, 23214..23214.
+369.906250 UNEXPECTED LONG FRAME DETECTED: 28.13ms elapsed, 0.07ms sim time, 1 ticks, 23674..23674.
+374.546875 UNEXPECTED LONG FRAME DETECTED: 24.97ms elapsed, 0.08ms sim time, 1 ticks, 23971..23971.
+378.875000 UNEXPECTED LONG FRAME DETECTED: 45.71ms elapsed, 0.10ms sim time, 1 ticks, 24248..24248.
+386.296875 UNEXPECTED LONG FRAME DETECTED: 22.30ms elapsed, 0.07ms sim time, 1 ticks, 24723..24723.
+387.953125 UNEXPECTED LONG FRAME DETECTED: 26.93ms elapsed, 0.17ms sim time, 1 ticks, 24829..24829.
+391.078125 UNEXPECTED LONG FRAME DETECTED: 23.34ms elapsed, 0.11ms sim time, 1 ticks, 25029..25029.
+401.921875 UNEXPECTED LONG FRAME DETECTED: 38.07ms elapsed, 0.08ms sim time, 1 ticks, 25723..25723.
+Server asked to sleep for 15.236ms, but plat time advanced by 0.504ms.  (We woke up 14.732ms early)
+SIGTERM received while server hibernating.
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+[META] Failed to load plugin addons/counterstrikesharp/bin/linuxsteamrt64/counterstrikesharp: /home/steam/cs2/game/csgo/addons/counterstrikesharp/bin/linuxsteamrt64/counterstrikesharp.so: undefined symbol: _ZN24CUtlMemoryBlockAllocator5PurgeEv
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+Requested non-existent write path USRLOCAL!
+MainLoop returning
+CSharedEdictChangeInfo high water mark 473
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code 0

@@ -1,0 +1,101 @@
+Changing map to de_mirage
+Changing map to de_mirage
+22:55:41 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+Changing map to de_mirage
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+nvalid map name
+changelevel workshop/aim_kingdom:  invalid map name
+changelevel workshop/aim_kingdom:  invalid map name
+changelevel workshop/aim_kingdom:  invalid map name
+changelevel workshop/aim_kingdom:  invalid map name
+267.500000 Long frame (FreezePeriod): 24.38ms elapsed, 17.09ms sim time, 1 ticks, 17120..17120.
+changelevel workshop/aim_kingdom:  invalid map name
+changelevel workshop/aim_kingdom:  invalid map name
+changelevel workshop/aim_kingdom:  invalid map name
+changelevel workshop/aim_kingdom:  invalid map name
+changelevel workshop/aim_kingdom:  invalid map name
+changelevel workshop/aim_kingdom:  invalid map name
+changelevel workshop/aim_kingdom:  invalid map name
+changelevel workshop/aim_kingdom:  invalid map name
+changelevel workshop/aim_kingdom:  invalid map name
+changelevel workshop/aim_kingdom:  invalid map name
+changelevel workshop/aim_kingdom:  invalid map name
+changelevel workshop/aim_kingdom:  invalid map name
+changelevel workshop/aim_kingdom:  invalid map name
+changelevel workshop/aim_kingdom:  invalid map name
+changelevel workshop/aim_kingdom:  invalid map name
+changelevel workshop/aim_kingdom:  invalid map name
+changelevel workshop/aim_kingdom:  invalid map name
+changelevel workshop/aim_kingdom:  invalid map name
+changelevel workshop/aim_kingdom:  invalid map name
+changelevel workshop/aim_kingdom:  invalid map name
+changelevel workshop/aim_kingdom:  invalid map name
+changelevel workshop/aim_kingdom:  invalid map name
+changelevel workshop/aim_kingdom:  invalid map name
+changelevel workshop/aim_kingdom:  invalid map name
+changelevel workshop/aim_kingdom:  invalid map name
+changelevel workshop/aim_kingdom:  invalid map name
+changelevel workshop/aim_kingdom:  invalid map name
+changelevel workshop/aim_kingdom:  invalid map name
+changelevel workshop/aim_kingdom:  invalid map name
+changelevel workshop/aim_kingdom:  invalid map name
+changelevel workshop/aim_kingdom:  invalid map name
+changelevel workshop/aim_kingdom:  invalid map name
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+changelevel workshop/aim_kingdom:  invalid map name
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "484_aim_map.dem":
+	Recording time 106.0,
+	Size 542763 (79 per tick).
+	Animation data size 6429 (0 per tick).
+L 07/06/2025 - 22:55:42: "SourceTV<1><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 07/06/2025 - 22:55:42: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 07/06/2025 - 22:55:42: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Requested n[22:55:42.632] CSSharp: CGameSystem::Shutdown
+on-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code null

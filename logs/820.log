@@ -1,0 +1,75 @@
+19:48:01 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+19:48:03 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из @event: 0
+19:48:03 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из UserId: 0
+19:48:03 [WARN] (plugin:Managin plugin) Не удалось получить SteamID при дисконнекте
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+/2025 - 19:48:00: "Seal<13><BOT>" switched from team <Unassigned> to <CT>
+L 10/14/2025 - 19:48:00: "Seal<13><BOT><CT>" picked up "knife"
+L 10/14/2025 - 19:48:00: "Seal<13><BOT><CT>" picked up "hkp2000"
+L 10/14/2025 - 19:48:00: "Rex<14><BOT><>" connected, address "(unknown)"
+ClientPutInServer create new player controller [Rex]
+L 10/14/2025 - 19:48:00: "Rex<14><BOT><>" entered the game
+[Rex] cl_interp_ratio='', LerpTime=0
+"Rex<14><BOT><Unassigned>" ChangeTeam() CTMDBG , team 0, req team 3 willSwitch 0, 454.22 
+L 10/14/2025 - 19:48:00: "Rex<14><BOT>" switched from team <Unassigned> to <CT>
+L 10/14/2025 - 19:48:00: "Rex<14><BOT><CT>" picked up "knife"
+L 10/14/2025 - 19:48:00: "Rex<14><BOT><CT>" picked up "hkp2000"
+L 10/14/2025 - 19:48:00: "Voltzmann<15><BOT><>" connected, address "(unknown)"
+ClientPutInServer create new player controller [Voltzmann]
+L 10/14/2025 - 19:48:00: "Voltzmann<15><BOT><>" entered the game
+[Voltzmann] cl_interp_ratio='', LerpTime=0
+"Voltzmann<15><BOT><Unassigned>" ChangeTeam() CTMDBG , team 0, req team 3 willSwitch 0, 454.22 
+L 10/14/2025 - 19:48:00: "Voltzmann<15><BOT>" switched from team <Unassigned> to <CT>
+L 10/14/2025 - 19:48:00: "Voltzmann<15><BOT><CT>" picked up "knife"
+L 10/14/2025 - 19:48:00: "Voltzmann<15><BOT><CT>" picked up "hkp2000"
+L 10/14/2025 - 19:48:00: "Robert.<0><STEAM_ID_PENDING><CT>" left buyzone with [ ]
+454.250000 Long frame (FreezePeriod): 256.89ms elapsed, 256.33ms sim time, 3 ticks, 29070..29072.
+L 10/14/2025 - 19:48:00: "Krikey<12><BOT><CT>" picked up "m4a1"
+454.359375 Long frame (FreezePeriod): 59.14ms elapsed, 58.06ms sim time, 7 ticks, 29073..29079.
+454.406250 Long frame (FreezePeriod): 26.74ms elapsed, 26.16ms sim time, 3 ticks, 29080..29082.
+454.437500 Long frame (FreezePeriod): 17.82ms elapsed, 17.37ms sim time, 2 ticks, 29083..29084.
+454.453125 Long frame (FreezePeriod): 31.60ms elapsed, 31.23ms sim time, 1 ticks, 29085..29085.
+454.484375 Long frame (FreezePeriod): 41.01ms elapsed, 34.76ms sim time, 2 ticks, 29086..29087.
+454.531250 Long frame (FreezePeriod): 25.33ms elapsed, 21.83ms sim time, 3 ticks, 29088..29090.
+454.593750 Long frame (FreezePeriod): 28.23ms elapsed, 27.82ms sim time, 1 ticks, 29094..29094.
+454.625000 Long frame (FreezePeriod): 31.02ms elapsed, 30.46ms sim time, 1 ticks, 29096..29096.
+454.656250 Long frame (FreezePeriod): 21.43ms elapsed, 21.00ms sim time, 2 ticks, 29097..29098.
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "820_de_nuke.dem":
+	Recording time 449.2,
+	Size 16835587 (585 per tick).
+	Animation data size 1250718 (43 per tick).
+L 10/14/2025 - 19:48:03: "SourceTV<1><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 10/14/2025 - 19:48:03: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTa[19:48:04.795] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

@@ -1,0 +1,136 @@
+ - 21:55:11: "Romanov<10><BOT><CT>" picked up "knife"
+L 10/29/2025 - 21:55:11: "Romanov<10><BOT><CT>" picked up "hkp2000"
+L 10/29/2025 - 21:55:11: "kamilaxaip<6><STEAM_ID_PENDING><CT>" left buyzone with [ ]
+363.531250 Long frame (FreezePeriod): 22.90ms elapsed, 22.54ms sim time, 1 ticks, 23266..23266.
+363.781250 Long frame (FreezePeriod): 26.49ms elapsed, 25.87ms sim time, 1 ticks, 23282..23282.
+364.078125 Long frame (FreezePeriod): 17.52ms elapsed, 17.23ms sim time, 1 ticks, 23301..23301.
+[#2973126986 UDP steamid:76561198993436077@193.228.130.129:61596 'Robert.'] recv queue overflow 100 messages already queued.
+[#2973126986 UDP steamid:76561198993436077@193.228.130.129:61596 'Robert.'] recv queue overflow 100 messages already queued.
+[#2973126986 UDP steamid:76561198993436077@193.228.130.129:61596 'Robert.'] recv queue overflow 100 messages already queued.
+365.312500 Long frame (FreezePeriod): 3018.99ms elapsed, 3018.51ms sim time, 1 ticks, 23380..23380.
+L 10/29/2025 - 21:55:16: Match pause is disabled - mp_unpause_match
+Netchan queued message new high water mark reached by Robert. at 41 messages
+Netchan queued message new high water mark reached by Robert. at 50 messages
+Netchan queued message new high water mark reached by Robert. at 62 messages
+Netchan queued message new high water mark reached by Robert. at 77 messages
+Netchan queued message new high water mark reached by Robert. at 97 messages
+Netchan queued message new high water mark reached by Robert. at 121 messages
+Netchan queued message new high water mark reached by Robert. at 150 messages
+Netchan queued message new high water mark reached by Robert. at 189 messages
+Netchan queued message new high water mark reached by Robert. at 233 messages
+Netchan queued message new high water mark reached by Robert. at 293 messages
+Netchan queued message new high water mark reached by Robert. at 365 messages
+[Tick 23388]['Robert.' depth=5 (22418..22422) ping=9ms, loss in/out = 5.49%/5.49%] CQ bloat: removed 94, max: 4, 1 ticks this frame
+365.515625 Long frame (FreezePeriod): 37.51ms elapsed, 37.13ms sim time, 1 ticks, 23393..23393.
+Server asked to sleep for 12.244ms, but plat time advanced by 2.735ms.  (We woke up 9.509ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+[Robert. @ 193.228.130.129:61596] high frame misdelivery 12.1%, 93/0 of 766 frames dropped/reordered, 0ms ping, 28ms peak jitter
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "844_de_nuke.dem":
+	Recording time 232.5,
+	Size 11879752 (798 per tick).
+	Animation data size 1917773 (128 per tick).
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+Disconnect client 'Robert.' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 3 'Robert.' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+CloseSteamNetConnection handle #2973126986 (userdata 0)
+Disassociating NetChan Robert. @  (unknown) from Steam Net Connection handle #2973126986 (userdata 0)
+Summary of connection [#2973126986 UDP steamid:76561198993436077@193.228.130.129:61596 'Robert.']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  40.0 pkts/sec  10.6 K/sec
+            Recv:  63.4 pkts/sec  18.0 K/sec
+            Ping:9ms    Max latency variance: 25.3ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:     22,241 pkts       6,720,193 bytes
+                Recv:     23,765 pkts       8,871,120 bytes
+                Recv w seq:     23,761 pkts
+                Dropped   :         38 pkts   0.16%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (20112 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    20040       69        3        0        0        0        0        0        0
+                    99.6%     0.3%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+                9ms   10ms   10ms   12ms   13ms
+            Connection quality histogram: (73 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     46     27      0      0      0      0      0      0      0
+                  63.0%  37.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%   99%   99%   99%
+            Latency variance histogram: (23719 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   21105    1280     888     190     198      58
+                   89.0%    5.4%    3.7%    0.8%    0.8%    0.2%
+        Rate stats received from remote host 7.4s ago:
+            Sent:  64.2 pkts/sec  24.5 K/sec
+            Recv:  62.6 pkts/sec  14.8 K/sec
+            Ping:9ms    Max latency variance: 2.8ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        Lifetime stats received from remote host 7.9s ago:
+            Totals
+                Sent:     23,304 pkts       8,744,960 bytes
+                Recv:     21,810 pkts       6,608,896 bytes
+                Recv w seq:     21,808 pkts
+                Dropped   :         95 pkts   0.43%
+                OutOfOrder:          1 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (19500 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    19491        8        1        0        0        0        0        0        0
+                   100.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+                9ms   10ms   10ms   12ms   13ms
+            Connection quality histogram: (71 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     18     48      5      0      0      0      0      0      0
+                  25.4%  67.6%   7.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+               99%   99%   98%   98%
+            Latency variance histogram: (21694 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   19850    1502     321       4      11       6
+                   91.5%    6.9%    1.5%    0.0%    0.1%    0.0%
+    
+[#2973126986 UDP steamid:76561198993436077@193.228.130.129:61596 'Robert.'] closed by app, linger requested but not needed (1001) NETWORK_DISCONNECT_SHUTDOWN
+Removing Steam Net Connection for 193.228.130.129:61596, handle #2973126986
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDeb[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[21:55:17.210] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

@@ -1,0 +1,186 @@
+13:49:11 [EROR] (cssharp:Core) Error invoking callback
+System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.
+ ---> System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.
+ ---> CounterStrikeSharp.API.Core.NativeException: Invalid function pointer
+   at CounterStrikeSharp.API.Core.NativeAPI.ExecuteVirtualFunction[T](IntPtr function, Object[] arguments) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/API.cs:line 1272
+   at CounterStrikeSharp.API.Modules.Memory.DynamicFunctions.MemoryFunctionVoid`6.Invoke(T1 arg1, T2 arg2, T3 arg3, T4 arg4, T5 arg5, T6 arg6) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Modules/Memory/DynamicFunctions/MemoryFunctionVoid.cs:line 156
+   at ManagingPlugin.StartSideApplyingProcedure()
+   at ManagingPlugin.OnAllConnected()
+   at ManagingPlugin.OnTick()
+   at InvokeStub_OnTick.Invoke(Object, Object, IntPtr*)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+   --- End of inner exception stack trace ---
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at CounterStrikeSharp.API.Core.BasePlugin.<>c__DisplayClass51_0`1.<RegisterListener>b__2(ScriptContext context) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/BasePlugin.cs:line 298
+   at InvokeStub_Action`1.Invoke(Object, Span`1)
+   at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   --- End of inner exception stack trace ---
+   at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at CounterStrikeSharp.API.Core.FunctionReference.<CreateWrappedCallback>b__18_1(fxScriptContext* context)
+13:49:11 [EROR] (cssharp:Core) Error invoking callback
+System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.
+ ---> System.Reflection.TargetInvocationException: Exception has been thrown by the target of an invocation.
+ ---> CounterStrikeSharp.API.Core.NativeException: Invalid function pointer
+   at CounterStrikeSharp.API.Core.NativeAPI.ExecuteVirtualFunction[T](IntPtr function, Object[] arguments) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/API.cs:line 1272
+   at CounterStrikeSharp.API.Modules.Memory.DynamicFunctions.MemoryFunctionVoid`6.Invoke(T1 arg1, T2 arg2, T3 arg3, T4 arg4, T5 arg5, T6 arg6) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Modules/Memory/DynamicFunctions/MemoryFunctionVoid.cs:line 156
+   at ManagingPlugin.StartSideApplyingProcedure()
+   at ManagingPlugin.OnAllConnected()
+   at ManagingPlugin.OnTick()
+   at InvokeStub_OnTick.Invoke(Object, Object, IntPtr*)
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+   --- End of inner exception stack trace ---
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at CounterStrikeSharp.API.Core.BasePlugin.<>c__DisplayClass51_0`1.<RegisterListener>b__2(ScriptContext context) in /home/runner/work/CounterStrikeSharp/CounterStrikeSharp/managed/CounterStrikeSharp.API/Core/BasePlugin.cs:line 298
+   at InvokeStub_Action`1.Invoke(Object, Span`1)
+   at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   --- End of inner exception stack trace ---
+   at System.Reflection.MethodBaseInvoker.InvokeWithOneArg(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)
+   at System.Delegate.DynamicInvokeImpl(Object[] args)
+   at CounterStrikeSharp.API.Core.FunctionReference.<CreateWrappedCallback>b__18_1(fxScriptContext* context)
+ LATE Recv usercmd 24314.  Margin:  5.5ms net +-1 queue =-10.2 total
+[Tick 25874]['[DM]QDAST' depth=5 (24317..24321) ping=20ms, loss in/out = 76.50%/76.50%] CQ bloat: removed 1, max: 4, 1 ticks this frame
+L 07/09/2025 - 13:49:05: World triggered "SFUI_Notice_Round_Draw" (CT "0") (T "0")
+L 07/09/2025 - 13:49:05: Team "CT" scored "0" with "0" players
+L 07/09/2025 - 13:49:05: Team "TERRORIST" scored "0" with "2" players
+L 07/09/2025 - 13:49:05: MatchStatus: Team "CT" is unset.
+L 07/09/2025 - 13:49:05: MatchStatus: Team "TERRORIST" is unset.
+L 07/09/2025 - 13:49:05: MatchStatus: Score: 0:0 on map "aim_map" RoundsPlayed: 0
+L 07/09/2025 - 13:49:05: World triggered "Round_End"
+406.953125 Long frame (RoundOver): 23.59ms elapsed, 2.54ms sim time, 1 ticks, 26045..26045.
+[Tick 26056]['[DM]QDAST' depth=5 (24500..24504) ping=17ms, loss in/out = 31.47%/31.47%] CQ bloat: removed 1, max: 4, 1 ticks this frame
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "534_aim_map.dem":
+	Recording time 247.0,
+	Size 3046978 (192 per tick).
+	Animation data size 69731 (4 per tick).
+L 07/09/2025 - 13:49:11: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+Disconnect client '[DM]QDAST' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 3 '[DM]QDAST' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+CloseSteamNetConnection handle #3529993009 (userdata 0)
+Disassociating NetChan [DM]QDAST @  (unknown) from Steam Net Connection handle #3529993009 (userdata 0)
+Summary of connection [#3529993009 UDP steamid:76561199180617881@95.32.25.200:1585 '[DM]QDAST']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  64.2 pkts/sec   9.7 K/sec
+            Recv:  64.2 pkts/sec  18.9 K/sec
+            Ping:17ms    Max latency variance: 177.6ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:     25,056 pkts       4,065,129 bytes
+                Recv:     25,703 pkts       7,133,229 bytes
+                Recv w seq:     25,702 pkts
+                Dropped   :         18 pkts   0.07%
+                OutOfOrder:        120 pkts   0.47%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (13284 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    11081      781      166       96       83       68      113      156      740
+                    83.4%     5.9%     1.2%     0.7%     0.6%     0.5%     0.9%     1.2%     5.6%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               17ms   17ms   20ms  462ms 1424ms
+            Connection quality histogram: (82 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     59     16      4      2      0      0      1      0      0
+                  72.0%  19.5%   4.9%   2.4%   0.0%   0.0%   1.2%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%   99%   98%   95%
+            Latency variance histogram: (25404 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   11091    1733    2178    1660    7039    1703
+                   43.7%    6.8%    8.6%    6.5%   27.7%    6.7%
+        Rate stats received from remote host 11.8s ago:
+            Sent:  63.9 pkts/sec  21.[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[13:49:12.136] CSSharp: CGameSystem::Shutdown
+4 K/sec
+            Recv:  42.7 pkts/sec   6.4 K/sec
+            Ping:1314ms    Max latency variance: 170.7ms
+            Quality: 86.0%  (Dropped:14.0%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        Lifetime stats received from remote host 33.0s ago:
+            Totals
+                Sent:     23,583 pkts       6,440,960 bytes
+                Recv:     22,743 pkts       3,715,072 bytes
+                Recv w seq:     22,741 pkts
+                Dropped   :          4 pkts   0.02%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (11600 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    10394      808      119       52       31       34       44       20       98
+                    89.6%     7.0%     1.0%     0.4%     0.3%     0.3%     0.4%     0.2%     0.8%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               17ms   17ms   19ms   34ms   63ms
+            Connection quality histogram: (73 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     69      4      0      0      0      0      0      0      0
+                  94.5%   5.5%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%  100%   99%   99%
+            Latency variance histogram: (22646 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   10302    1578    2209    1363    6292     902
+                   45.5%    7.0%    9.8%    6.0%   27.8%    4.0%
+    
+[#3529993009 UDP steamid:76561199180617881@95.32.25.200:1585 '[DM]QDAST'] closed by app, linger requested but not needed (1001) NETWORK_DISCONNECT_SHUTDOWN
+Removing Steam Net Connection for 95.32.25.200:1585, handle #3529993009
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 07/09/2025 - 13:49:11: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 07/09/2025 - 13:49:11: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code null

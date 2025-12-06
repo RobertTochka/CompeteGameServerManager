@@ -1,0 +1,166 @@
+21:50:01 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+nnection: connected
+        Current rates:
+            Sent:  63.9 pkts/sec  16.7 K/sec
+            Recv:  63.7 pkts/sec  39.3 K/sec
+            Ping:15ms    Max latency variance: 12.1ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:     16,379 pkts       5,227,668 bytes
+                Recv:     16,754 pkts      10,526,135 bytes
+                Recv w seq:     16,753 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (15710 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    15661       49        0        0        0        0        0        0        0
+                    99.7%     0.3%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               15ms   16ms   16ms   17ms   17ms
+            Connection quality histogram: (52 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     52      0      0      0      0      0      0      0      0
+                 100.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%  100%  100%  100%
+            Latency variance histogram: (16750 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   16293     220      85      66      78       8
+                   97.3%    1.3%    0.5%    0.4%    0.5%    0.0%
+        Rate stats received from remote host 0.4s ago:
+            Sent:  63.7 pkts/sec  39.4 K/sec
+            Recv:  63.9 pkts/sec  16.7 K/sec
+            Ping:15ms    Max latency variance: 8.7ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        Lifetime stats received from remote host 20.8s ago:
+            Totals
+                Sent:     15,419 pkts       9,588,736 bytes
+                Recv:     15,050 pkts       4,834,304 bytes
+                Recv w seq:     15,048 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (14466 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    14443       23        0        0        0        0        0        0        0
+                    99.8%     0.2%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               15ms   16ms   16ms   16ms   17ms
+            Connection quality histogram: (47 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     47      0      0      0      0      0      0      0      0
+                 100.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th
+              100%  100%  100%
+            Latency variance histogram: (15040 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   14092     761     131      23      32       1
+                   93.7%    5.1%    0.9%    0.2%    0.2%    0.0%
+    
+[#2265605937 UDP steamid:76561199623026408@37.212.39.233:4417 'EVGESIO'] closed by app, linger requested but not needed (1001) NETWORK_DISCONNECT_SHUTDOWN
+Removing Steam Net Connection for 37.212.39.23eResetRound => CTMDBG, team 2  will switch 0 268.45 
+"EVGESIO<5><[U:1:1662760680]><CT>" OnPreResetRound => CTMDBG, team 3  will switch 0 268.45 
+"ИС<6><STEAM_ID_PENDING><TERRORIST>" OnPreResetRound => CTMDBG, team 2  will switch 0 268.45 
+Using spawn points configuration 0x0410E874
+L 04/28/2025 - 21:50:00: Starting Freeze period
+L 04/28/2025 - 21:50:00: JSON_BEGIN{
+L 04/28/2025 - 21:50:00: "name": "round_stats",
+L 04/28/2025 - 21:50:00: "round_number" : "1",
+L 04/28/2025 - 21:50:00: "score_t" : "0",
+L 04/28/2025 - 21:50:00: "score_ct" : "0",
+L 04/28/2025 - 21:50:00: "map" : "de_dust2",
+L 04/28/2025 - 21:50:00: "server" : "Counter-Strike 2",
+L 04/28/2025 - 21:50:00: "fields" : "             accountid,   team,  money,  kills, deaths,assists,    dmg,    hsp,    kdr,    adr,    mvp,     ef,     ud,     3k,     4k,     5k,clutchk, firstk,pistolk,sniperk, blindk,  bombk,firedmg,uniquek,  dinks,chickenk"
+L 04/28/2025 - 21:50:00: "players" : {
+L 04/28/2025 - 21:50:00: "player_0" : "                   0,      0,  60000,      0,      0,      0,      0,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0"
+L 04/28/2025 - 21:50:00: "player_3" : "           288567078,      2,  60000,      0,      0,      0,      0,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0"
+L 04/28/2025 - 21:50:00: "player_4" : "          1437927508,      2,  60000,      0,      0,      0,      0,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0"
+L 04/28/2025 - 21:50:00: "player_5" : "          1662760680,      3,  60000,      0,      0,      0,      0,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0"
+L 04/28/2025 - 21:50:00: "player_6" : "           914169935,      2,  60000,      0,      0,      0,      0,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0"
+L 04/28/2025 - 21:50:00: }}JSON_END
+L 04/28/2025 - 21:50:00: "EVGESIO<5><[U:1:1662760680]><CT>" picked up "knife"
+L 04/28/2025 - 21:50:00: "EVGESIO<5><[U:1:1662760680]><CT>" picked up "hkp2000"
+L 04/28/2025 - 21:50:00: World triggered "Match_Start" on "de_dust2"
+L 04/28/2025 - 21:50:00: MatchStatus: Team "CT" is unset.
+L 04/28/2025 - 21:50:00: MatchStatus: Team "TERRORIST" is unset.
+L 04/28/2025 - 21:50:00: MatchStatus: Score: 0:0 on map "de_dust2" RoundsPlayed: 0
+268.453125 Long frame (FreezePeriod): 30.55ms elapsed, 30.16ms sim time, 1 ticks, 17181..17181.
+[Tick 17193]['EVGESIO' depth=5 (16414..16418) ping=15ms] CQ bloat: removed 1, max: 4, 1 ticks this frame
+SteamNetworkingSockets lock held for 6.5ms.  (Performance warning.)  SendMessages
+This is usually a symptom of a general performance problem such as thread starvation.
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 6 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+L 04/28/2025 - 21:50:01: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+Disconnect client 'EVGESIO' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 5 'EVGESIO' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+CloseSteamNetConnection handle #2265605937 (userdata 2)
+Disassociating NetChan EVGESIO @  (unknown) from Steam Net Connection handle #2265605937 (userdata 2)
+Summary of connection [#2265605937 UDP steamid:76561199623026408@37.212.39.233:4417 'EVGESIO']:
+    End-to-end co[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[21:50:02.263] CSSharp: CGameSystem::Shutdown
+3:4417, handle #2265605937
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 04/28/2025 - 21:50:01: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 04/28/2025 - 21:50:01: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+Requested non-existent write path USRLOCAL!
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code null

@@ -1,0 +1,115 @@
+22:52:46 [INFO] (plugin:Managin plugin) Сервер уведомлен о смене карты
+distribution:
+                5th   50th   75th   95th   98th
+               21ms   21ms   21ms   22ms   22ms
+            Connection quality histogram: (287 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                    286      1      0      0      0      0      0      0      0
+                  99.7%   0.3%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%  100%  100%  100%
+            Latency variance histogram: (91750 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   90921     309     297     171      51       1
+                   99.1%    0.3%    0.3%    0.2%    0.1%    0.0%
+        Rate stats received from remote host 15.7s ago:
+            Sent:  63.9 pkts/sec  26.1 K/sec
+            Recv:  63.9 pkts/sec  10.0 K/sec
+            Ping:21ms    Max latency variance: 7.0ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        Lifetime stats received from remote host 118.1s ago:
+            Totals
+                Sent:     84,221 pkts      40,748,032 bytes
+                Recv:     84,390 pkts      38,047,744 bytes
+                Recv w seq:     84,388 pkts
+                Dropped   :          1 pkts   0.00%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (80380 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    80069      311        0        0        0        0        0        0        0
+                    99.6%     0.4%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               21ms   21ms   21ms   22ms   23ms
+            Connection quality histogram: (263 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                    262      1      0      0      0      0      0      0      0
+                  99.6%   0.4%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%  100%  100%  100%
+            Latency variance histogram: (84379 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   74926    6588    2507     335      22       1
+                   88.8%    7.8%    3.0%    0.4%    0.0%    0.0%
+    
+[#322004393 UDP steamid:76561199398193236@88.80.62.5:59059 'EVGESIO'] closed by app, linger requested but not needed (2039) NETWORK_DISCONNECT_KICKED
+Removing Steam Net Connection for 88.80.62.5:59059, handle #322004393
+1463.906250 UNEXPECTED LONG FRAME DETECTED: 20.52ms elapsed, 20.22ms sim time, 1 ticks, 93690..93690.  (Last amnesty was 'client_disconnected', 4.44s ago)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 6 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "97_de_dust2.dem":
+	Recording time 1457.4,
+	Size 103345343 (1107 per tick).
+	Animation data size 22476336 (240 per tick).
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGr[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[22:52:48.329] CSSharp: CGameSystem::Shutdown
+oupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 04/28/2025 - 22:52:47: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 04/28/2025 - 22:52:47: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+Requested non-existent write path USRLOCAL!
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code null

@@ -1,0 +1,96 @@
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[20:14:55.803] CSSharp: CGameSystem::Shutdown
+57%    0.04ms  EventFrameBoundary_t
+  0.03ms    3.39%    0.03ms  Client Rendering
+  0.01ms    1.10%    0.01ms  GraphicsMisc
+  0.01ms    0.83%    0.01ms  Jobs/Coroutines
+  0.00ms    0.51%    0.00ms  Present_RenderDevice
+  0.00ms    0.31%    0.00ms  Server Send Networking
+
+409.343750 Long frame (FrameRateSpikeDump): 46.00ms elapsed, 0.15ms sim time, 1 ticks, 26198..26198.
+412.093750 UNEXPECTED LONG FRAME DETECTED: 21.01ms elapsed, 0.14ms sim time, 1 ticks, 26374..26374.  (Last amnesty was 'FrameRateSpikeDump', 2.07s ago)
+Framerate spike report
+FrameTotal:    0.77ms, tolerance:    2.10ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.25ms   32.51%   21.06ms  Unaccounted
+  0.19ms   24.65%    0.19ms  Server LateWake
+  0.16ms   20.63%    0.16ms  Server Simulation
+  0.06ms    7.25%    0.12ms  Frame Boundary
+  0.04ms    5.58%    0.04ms  Client Input/Output
+  0.03ms    3.48%    0.03ms  EventFrameBoundary_t
+  0.02ms    2.96%    0.03ms  Client Rendering
+  0.01ms    0.94%    0.01ms  GraphicsMisc
+  0.01ms    0.71%    0.01ms  Jobs/Coroutines
+  0.00ms    0.53%    0.00ms  Present_RenderDevice
+  0.00ms    0.28%    0.00ms  Server Send Networking
+
+414.687500 UNEXPECTED LONG FRAME DETECTED: 19.73ms elapsed, 0.15ms sim time, 1 ticks, 26540..26540.  (Last amnesty was 'FrameRateSpikeDump', 1.82s ago)
+Framerate spike report
+FrameTotal:    0.91ms, tolerance:    1.97ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.26ms   28.96%   19.79ms  Unaccounted
+  0.18ms   19.64%    0.26ms  Frame Boundary
+  0.17ms   18.72%    0.17ms  Server LateWake
+  0.17ms   18.36%    0.17ms  Server Simulation
+  0.04ms    4.80%    0.04ms  Client Input/Output
+  0.03ms    3.18%    0.04ms  Client Rendering
+  0.03ms    3.02%    0.04ms  EventFrameBoundary_t
+  0.01ms    0.99%    0.01ms  Present_RenderDevice
+  0.01ms    0.86%    0.01ms  GraphicsMisc
+  0.01ms    0.72%    0.01ms  Jobs/Coroutines
+  0.00ms    0.26%    0.00ms  Server Physics
+
+SIGTERM received while server hibernating.
+CHostStateMgr::QueueNewRequest( Quitting, 3 )
+HostStateRequest::Start(HSR_QUIT)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code null

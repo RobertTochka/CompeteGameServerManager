@@ -1,0 +1,219 @@
+20:17:36 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из @event: 0
+20:17:36 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из UserId: 0
+20:17:36 [WARN] (plugin:Managin plugin) Не удалось получить SteamID при дисконнекте
+618.734375 Long frame (FreezePeriod): 3027.31ms elapsed, 3026.92ms sim time, 1 ticks, 39599..39599.
+L 10/12/2025 - 20:17:35: Match pause is disabled - mp_unpause_match
+Netchan queued message new high water mark reached by Robert. at 365 messages
+[Tick 39607]['Robert.' depth=5 (39908..39912) ping=10ms, loss in/out = 0.14%/0.14%] CQ bloat: removed 93, max: 4, 1 ticks this frame
+[Tick 39607]['секс' depth=5 (14484..14488) ping=11ms, loss in/out = 0.00%/0.00%] CQ bloat: removed 93, max: 4, 1 ticks this frame
+[Tick 39611]['Robert.' depth=5 (39913..39917) ping=10ms, loss in/out = 0.14%/0.14%] CQ bloat: removed 1, max: 4, 1 ticks this frame
+[Tick 39612]['Robert.' depth=5 (39915..39919) ping=10ms, loss in/out = 0.14%/0.14%] CQ bloat: removed 1, max: 4, 1 ticks this frame
+Server asked to sleep for 11.104ms, but plat time advanced by 4.674ms.  (We woke up 6.430ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "812_de_nuke.dem":
+	Recording time 618.0,
+	Size 28971044 (732 per tick).
+	Animation data size 3682978 (93 per tick).
+L 10/12/2025 - 20:17:36: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+Disconnect client 'секс' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 6 'секс' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+CloseSteamNetConnection handle #3185875263 (userdata 3)
+Disassociating NetChan секс @  (unknown) from Steam Net Connection handle #3185875263 (userdata 3)
+Summary of connection [#3185875263 UDP steamid:76561199750649325@80.251.227.244:1518 'секс']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  38.6 pkts/sec   5.4 K/sec
+            Recv:  64.4 pkts/sec  35.0 K/sec
+            Ping:2ms    Max latency variance: 5.4ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:     13,389 pkts       3,608,153 bytes
+                Recv:     14,929 pkts       7,580,456 bytes
+                Recv w seq:     14,928 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (11820 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                     9341     2395       79        3        2        0        0        0        0
+                    79.0%    20.3%     0.7%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+                2ms    8ms   22ms   42ms   45ms
+            Connection quality histogram: (46 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     46      0      0      0      0      0      0      0      0
+                 100.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th
+              100%  100%  100%
+            Latency variance histogram: (14926 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   12034     778    1077     616     373      48
+                   80.6%    5.2%    7.2%    4.1%    2.5%    0.3%
+        Rate stats received from remote host 11.7s ago:
+            Sent:  64.0 pkts/sec  35.2 K/sec
+            Recv:  63.6 pkts/sec  12.1 K/sec
+            Ping:2ms    Max latency variance: 15.2ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        Lifetime stats received from remote host 112.1s ago:
+            Totals
+                Sent:      7,737 pkts       3,809,280 bytes
+                Recv:      6,752 pkts       2,162,688 bytes
+                Recv w seq:      6,750 pkts
+                Dropped   :         20 pkts   0.30%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (6188 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                     5263      917        8        0        0        0        0        0        0
+                    85.1%    14.8%     0.1%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+                2ms    6ms   18ms   36ms   42ms
+            Connection quality histogram: (23 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     14      8      1      0      0      0      0      0      0
+                  60.9%  34.8%   4.3%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th
+              100%   99%   99%
+            Latency variance histogram: (6725 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                    3050    1120    1707     724     115       9
+                   45.4%   16.7%   25.4%   10.8%    1.7%    0.1%
+    
+[#3185875263 UDP steamid:76561199750649325@80.251.227.244:1518 'секс'] closed by app, linger requested but not needed (1001) NETWORK_DISCONNECT_SHUTDOWN
+Removing Steam Net Connection for 80.251.227.244:1518, handle #3185875263
+Disconnect client 'Robert.' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 3 'Robert.' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+CloseSteamNetConnection handle #2505882347 (userdata 0)
+Disassociating NetChan Robert. @  (unknown) from Steam Net Connection handle #2505882347 (userdata 0)
+Summary of connection [#2505882347 UDP steamid:76561198993436077@193.228.130.129:65009 'Robert.']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  44.1 pkts/sec   7.8 K/sec
+            Recv:  64.2 pkts/sec  18.1 K/sec
+            Ping:10ms    Max latency variance: 10.0ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:     36,276 pkts      10,643,988 bytes
+                Recv:     39,648 pkts      13,350,035 bytes
+                Recv w seq:     39,647 pkts
+                Dropped   :         33 pkts   0.08%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          1 pkts   0.00%
+            Ping histogram: (30485 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    30211      240       21        7        2        3        0        0        1
+                    99.1%     0.8%     0.1%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               10ms   11ms   13ms   15ms   18ms
+            Connection quality histogram: (124 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     96     28      0      0      0      0      0      0      0
+                  77.4%  22.6%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+            [S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+  50th  25th   5th   2nd
+              100%  100%   99%   99%
+            Latency variance histogram: (39609 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   29133    3394    3793    1981    1071     237
+                   73.6%    8.6%    9.6%    5.0%    2.7%    0.6%
+        Rate stats received from remote host 9.1s ago:
+            Sent:  64.0 pkts/sec  26.7 K/sec
+            Recv:  63.2 pkts/sec  12.9 K/sec
+            Ping:10ms    Max latency variance: 11.7ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        Lifetime stats received from remote host 29.9s ago:
+            Totals
+                Sent:     38,168 pkts      12,776,448 bytes
+                Recv:     34,453 pkts      10,254,336 bytes
+                Recv w seq:     34,451 pkts
+                Dropped   :        155 pkts   0.45%
+                OutOfOrder:          1 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (28932 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    28878       54        0        0        0        0        0        0        0
+                    99.8%     0.2%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               10ms   12ms   13ms   16ms   18ms
+            Connection quality histogram: (119 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     35     72     12      0      0      0      0      0      0
+                  29.4%  60.5%  10.1%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+               99%   99%   98%   98%
+            Latency variance histogram: (34288 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   29174    3731    1288      53      35       7
+                   85.1%   10.9%    3.8%    0.2%    0.1%    0.0%
+    
+[#2505882347 UDP steamid:76561198993436077@193.228.130.129:65009 'Robert.'] closed by app, linger requested but not needed (1001) NETWORK_DISCONNECT_SHUTDOWN
+Removing Steam Net Connection for 193.228.130.129:65009, handle #2505882347
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 10/12/2025 - 20:17:37: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 10/12/2025 - 20:17:37: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested n[20:17:37.531] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

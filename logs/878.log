@@ -1,0 +1,47 @@
+0 Long frame (WarmupPeriod): 20.15ms elapsed, 19.89ms sim time, 1 ticks, 6802..6802.
+107.562500 Long frame (WarmupPeriod): 26.25ms elapsed, 26.00ms sim time, 1 ticks, 6884..6884.
+108.953125 Long frame (WarmupPeriod): 17.09ms elapsed, 16.72ms sim time, 1 ticks, 6973..6973.
+115.656250 Long frame (WarmupPeriod): 15.97ms elapsed, 15.50ms sim time, 1 ticks, 7402..7402.
+121.484375 Long frame (WarmupPeriod): 17.14ms elapsed, 16.84ms sim time, 1 ticks, 7775..7775.
+124.109375 Long frame (WarmupPeriod): 36.58ms elapsed, 36.13ms sim time, 1 ticks, 7943..7943.
+131.984375 Long frame (WarmupPeriod): 34.06ms elapsed, 1.45ms sim time, 1 ticks, 8447..8447.
+134.687500 Long frame (WarmupPeriod): 19.54ms elapsed, 19.24ms sim time, 1 ticks, 8620..8620.
+135.656250 Long frame (WarmupPeriod): 19.55ms elapsed, 19.28ms sim time, 1 ticks, 8682..8682.
+138.796875 Long frame (WarmupPeriod): 22.89ms elapsed, 22.66ms sim time, 1 ticks, 8883..8883.
+139.734375 Long frame (WarmupPeriod): 29.21ms elapsed, 28.96ms sim time, 1 ticks, 8943..8943.
+140.312500 Long frame (WarmupPeriod): 23.01ms elapsed, 1.71ms sim time, 1 ticks, 8980..8980.
+140.343750 Long frame (WarmupPeriod): 15.91ms elapsed, 15.45ms sim time, 2 ticks, 8981..8982.
+'Mae' took 7.9ms to execute 1 commands, backlog is 0 commands
+143.375000 Long frame (WarmupPeriod): 16.63ms elapsed, 16.35ms sim time, 1 ticks, 9176..9176.
+146.375000 Long frame (WarmupPeriod): 23.29ms elapsed, 2.25ms sim time, 1 ticks, 9368..9368.
+146.921875 Long frame (WarmupPeriod): 52.10ms elapsed, 2.35ms sim time, 1 ticks, 9403..9403.
+147.328125 Long frame (WarmupPeriod): 25.45ms elapsed, 25.02ms sim time, 1 ticks, 9429..9429.
+147.453125 Long frame (WarmupPeriod): 41.18ms elapsed, 2.13ms sim time, 1 ticks, 9437..9437.
+147.500000 Long frame (WarmupPeriod): 29.96ms elapsed, 29.50ms sim time, 3 ticks, 9438..9440.
+147.515625 Long frame (WarmupPeriod): 15.72ms elapsed, 15.00ms sim time, 1 ticks, 9441..9441.
+147.546875 Long frame (WarmupPeriod): 29.09ms elapsed, 28.67ms sim time, 2 ticks, 9442..9443.
+148.890625 Long frame (WarmupPeriod): 22.72ms elapsed, 22.36ms sim time, 1 ticks, 9529..9529.
+154.015625 Long frame (WarmupPeriod): 44.72ms elapsed, 1.58ms sim time, 1 ticks, 9857..9857.
+154.640625 Long frame (WarmupPeriod): 34.46ms elapsed, 34.18ms sim time, 1 ticks, 9897..9897.
+163.906250 Long frame (WarmupPeriod): 20.04ms elapsed, 2.00ms sim time, 1 ticks, 10490..10490.
+164.984375 Long frame (WarmupPeriod): 19.15ms elapsed, 18.84ms sim time, 1 ticks, 10559..10559.
+169.968750 Long frame (WarmupPeriod): 33.33ms elapsed, 1.95ms sim time, 1 ticks, 10878..10878.
+170.796875 Long frame (WarmupPeriod): 16.15ms elapsed, 15.82ms sim time, 1 ticks, 10931..10931.
+179.437500 Long frame (WarmupPeriod): 18.18ms elapsed, 17.94ms sim time, 1 ticks, 11484..11484.
+180.093750 Long frame (WarmupPeriod): 22.65ms elapsed, 1.72ms sim time, 1 ticks, 11526..11526.
+185.906250 Long frame (WarmupPeriod): 27.43ms elapsed, 27.18ms sim time, 1 ticks, 11898..11898.
+186.125000 Long frame (WarmupPeriod): 19.45ms elapsed, 1.70ms sim time, 1 ticks, 11912..11912.
+187.671875 Long frame (WarmupPeriod): 24.60ms elapsed, 2.94ms sim time, 1 ticks, 12011..12011.
+188.015625 Long frame (WarmupPeriod): 16.49ms elapsed, 16.21ms sim time, 1 ticks, 12033..12033.
+190.140625 Long frame (WarmupPeriod): 17.24ms elapsed, 16.98ms sim time, 1 ticks, 12169..12169.
+193.437500 Long frame (WarmupPeriod): 15.93ms elapsed, 15.63ms sim time, 1 ticks, 12380..12380.
+204.468750 Long frame (WarmupPeriod): 18.81ms elapsed, 18.55ms sim time, 1 ticks, 13086..13086.
+205.921875 Long frame (WarmupPeriod): 25.59ms elapsed, 2.05ms sim time, 1 ticks, 13179..13179.
+206.750000 Long frame (WarmupPeriod): 28.04ms elapsed, 27.72ms sim time, 1 ticks, 13232..13232.
+207.265625 Long frame (WarmupPeriod): 27.49ms elapsed, 26.90ms sim time, 1 ticks, 13265..13265.
+212.828125 Long frame (WarmupPeriod): 47.15ms elapsed, 46.88ms sim time, 1 ticks, 13621..13621.
+215.171875 Long frame (WarmupPeriod): 24.86ms elapsed, 24.59ms sim time, 1 ticks, 13771..13771.
+Server asked to sleep for 13.468ms, but plat time advanced by 2.809ms. [S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[18:18:12.572] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

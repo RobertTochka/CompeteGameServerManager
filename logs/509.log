@@ -1,0 +1,113 @@
+Changing map to workshop/3322402053/aim_kingdom
+Changing map to workshop/3322402053/aim_kingdom
+Changing map to workshop/3322402053/aim_kingdom
+Changing map to workshop/3322402053/aim_kingdom
+Changing map to workshop/3322402053/aim_kingdom
+20:31:50 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+Changing map to workshop/3322402053/aim_kingdom
+Changing map to workshop/3322402053/aim_kingdom
+Changing map to workshop/3322402053/aim_kingdom
+Changing map to workshop/3322402053/aim_kingdom
+Changing map to workshop/3322402053/aim_kingdom
+Changing map to workshop/3322402053/aim_kingdom
+Changing map to workshop/3322402053/aim_kingdom
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+235.734375 Long frame (FreezePeriod): 95.66ms elapsed, 1.57ms sim time, 7 ticks, 15081..15087.
+changelevel workshop/3322402053/aim_kingdom:  invalid map name
+changelevel workshop/3322402053/aim_kingdom:  invalid map name
+changelevel workshop/3322402053/aim_kingdom:  invalid map name
+changelevel workshop/3322402053/aim_kingdom:  invalid map name
+changelevel workshop/3322402053/aim_kingdom:  invalid map name
+changelevel workshop/3322402053/aim_kingdom:  invalid map name
+changelevel workshop/3322402053/aim_kingdom:  invalid map name
+235.828125 Long frame (FreezePeriod): 112.27ms elapsed, 1.57ms sim time, 6 ticks, 15088..15093.
+changelevel workshop/3322402053/aim_kingdom:  invalid map name
+changelevel workshop/3322402053/aim_kingdom:  invalid map name
+changelevel workshop/3322402053/aim_kingdom:  invalid map name
+changelevel workshop/3322402053/aim_kingdom:  invalid map name
+changelevel workshop/3322402053/aim_kingdom:  invalid map name
+changelevel workshop/3322402053/aim_kingdom:  invalid map name
+235.921875 Long frame (FreezePeriod): 90.95ms elapsed, 1.36ms sim time, 6 ticks, 15094..15099.
+changelevel workshop/3322402053/aim_kingdom:  invalid map name
+changelevel workshop/3322402053/aim_kingdom:  invalid map name
+changelevel workshop/3322402053/aim_kingdom:  invalid map name
+changelevel workshop/3322402053/aim_kingdom:  invalid map name
+changelevel workshop/3322402053/aim_kingdom:  invalid map name
+changelevel workshop/3322402053/aim_kingdom:  invalid map name
+236.015625 Long frame (FreezePeriod): 91.57ms elapsed, 1.52ms sim time, 6 ticks, 15100..15105.
+changelevel workshop/3322402053/aim_kingdom:  invalid map name
+changelevel workshop/3322402053/aim_kingdom:  invalid map name
+changelevel workshop/3322402053/aim_kingdom:  invalid map name
+changelevel workshop/3322402053/aim_kingdom:  invalid map name
+changelevel workshop/3322402053/aim_kingdom:  invalid map name
+changelevel workshop/3322402053/aim_kingdom:  invalid map name
+236.109375 Long frame (FreezePeriod): 96.33ms elapsed, 1.44ms sim time, 6 ticks, 15106..15111.
+changelevel workshop/3322402053/aim_kingdom:  invalid map name
+changelevel workshop/3322402053/aim_kingdom:  invalid map name
+changelevel workshop/3322402053/aim_kingdom:  invalid map name
+changelevel workshop/3322402053/aim_kingdom:  invalid map name
+changelevel workshop/3322402053/aim_kingdom:  invalid map name
+changelevel workshop/3322402053/aim_kingdom:  invalid map name
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+236.203125 Long frame (FreezePeriod): 96.36ms elapsed, 1.83ms sim time, 6 ticks, 15112..15117.
+changelevel workshop/3322402053/aim_kingdom:  invalid map name
+changelevel workshop/3322402053/aim_kingdom:  invalid map name
+changelevel workshop/3322402053/aim_kingdom:  invalid map name
+changelevel workshop/3322402053/aim_kingdom:  invalid map name
+changelevel workshop/3322402053/aim_kingdom:  invalid map name
+changelevel workshop/3322402053/aim_kingdom:  invalid map name
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "509_aim_map.dem":
+	Recording time 106.9,
+	Size 194512 (28 per tick).
+	Animation data size 6429 (0 per tick).
+L 07/08/2025 - 20:31:51: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 07/08/2025 - 20:31:51: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSy[20:31:51.588] CSSharp: CGameSystem::Shutdown
+stem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 07/08/2025 - 20:31:51: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+Requested non-existent write path USRLOCAL!
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code null

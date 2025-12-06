@@ -1,0 +1,76 @@
+20:12:25 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[20:12:26.612] CSSharp: CGameSystem::Shutdown
+cks, 15956..15956.
+251.718750 Long frame (WarmupPeriod): 15.85ms elapsed, 15.51ms sim time, 1 ticks, 16110..16110.
+252.890625 Long frame (WarmupPeriod): 35.69ms elapsed, 2.51ms sim time, 1 ticks, 16185..16185.
+257.500000 Long frame (WarmupPeriod): 19.23ms elapsed, 2.47ms sim time, 1 ticks, 16480..16480.
+258.531250 Long frame (WarmupPeriod): 29.08ms elapsed, 28.65ms sim time, 1 ticks, 16546..16546.
+258.687500 Long frame (WarmupPeriod): 25.43ms elapsed, 25.15ms sim time, 1 ticks, 16556..16556.
+259.140625 Long frame (WarmupPeriod): 20.59ms elapsed, 20.17ms sim time, 1 ticks, 16585..16585.
+260.140625 Long frame (WarmupPeriod): 21.13ms elapsed, 20.82ms sim time, 1 ticks, 16649..16649.
+260.828125 Long frame (WarmupPeriod): 29.12ms elapsed, 28.80ms sim time, 1 ticks, 16693..16693.
+261.343750 Long frame (WarmupPeriod): 24.60ms elapsed, 24.18ms sim time, 1 ticks, 16726..16726.
+263.406250 Long frame (WarmupPeriod): 34.08ms elapsed, 33.77ms sim time, 1 ticks, 16858..16858.
+263.515625 Long frame (WarmupPeriod): 34.19ms elapsed, 2.97ms sim time, 1 ticks, 16865..16865.
+268.000000 Long frame (WarmupPeriod): 20.42ms elapsed, 20.06ms sim time, 1 ticks, 17152..17152.
+268.593750 Long frame (WarmupPeriod): 32.13ms elapsed, 31.85ms sim time, 1 ticks, 17190..17190.
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 5 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+L 05/05/2025 - 20:12:26: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 05/05/2025 - 20:12:26: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 05/05/2025 - 20:12:26: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+Requested non-existent write path USRLOCAL!
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code null

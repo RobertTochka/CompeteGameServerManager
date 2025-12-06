@@ -1,0 +1,140 @@
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libengine2.so, got 0x55f6fb1ecbc0
+Using breakpad crash handler
+Setting breakpad minidump AppID = 2347773
+Forcing breakpad minidump interfaces to load
+Looking up breakpad interfaces from steamclient
+Calling BreakpadMiniDumpSystemInit
+
+Console initialized.
+Steam AppId(730), BreakpadId(2347771)
+InitSteamLogin_Internal: Initializing breakpad.
+Steam Universe is invalid, possibly asking before Steam was successfully initialized.
+ResetBreakpadAppId: Universe is 0 (k_EUniverseInvalid)
+ResetBreakpadAppId: Setting dedicated server app id: 2347773
+Loaded libSDL3.so.0, got 0x55f6fb2fe720
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libtier0.so, got 0x55f6fb1d68b0
+Visibility enabled.
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libfilesystem_stdio.so, got 0x55f6fb2feef0
+USRLOCAL path not found!
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/liblocalize.so, got 0x55f6fb312540
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/librendersystemempty.so, got 0x55f6fb324a40
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libresourcesystem.so, got 0x55f6fb337360
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libschemasystem.so, got 0x55f6fb349c80
+Trying to set dxlevel (111) which is higher than the card can support (110)!
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libmaterialsystem2.so, got 0x55f6fb35c180
+---------------
+Path ID:             File Path:
+ADDONS               "/home/steam/cs2/game/csgo_addons/" 
+CONTENT              "/home/steam/cs2/content/csgo/addons/metamod/" 
+CONTENT              "/home/steam/cs2/content/csgo/" 
+CONTENT              "/home/steam/cs2/content/csgo_imported/" 
+CONTENT              "/home/steam/cs2/content/csgo_core/" 
+CONTENT              "/home/steam/cs2/content/core/" 
+CONTENTADDONS        "/home/steam/cs2/content/csgo_addons/" 
+CONTENTROOT          "/home/steam/cs2/content/" 
+DEFAULT_WRITE_PATH   "/home/steam/cs2/game/csgo/addons/metamod/" 
+EXECUTABLE_PATH      "/home/steam/cs2/game/bin/linuxsteamrt64/" 
+GAME                 "/home/steam/cs2/game/csgo/pak01.vpk" (vpk) /home/steam/cs2/game/csgo/pak01.vpk
+GAME                 "/home/steam/cs2/game/csgo_imported/pak01.vpk" (vpk) /home/steam/cs2/game/csgo_imported/pak01.vpk
+GAME                 "/home/steam/cs2/game/csgo_core/pak01.vpk" (vpk) /home/steam/cs2/game/csgo_core/pak01.vpk
+GAME                 "/home/steam/cs2/game/core/pak01.vpk" (vpk) /home/steam/cs2/game/core/pak01.vpk
+GAME                 "/home/steam/cs2/game/csgo/shaders_vulkan.vpk" (vpk) /home/steam/cs2/game/csgo/shaders_vulkan.vpk
+GAME                 "/home/steam/cs2/game/csgo_core/shaders_vulkan.vpk" (vpk) /home/steam/cs2/game/csgo_core/shaders_vulkan.vpk
+GAME                 "/home/steam/cs2/game/core/shaders_vulkan.vpk" (vpk) /home/steam/cs2/game/core/shaders_vulkan.vpk
+GAME                 "/home/steam/cs2/game/csgo/addons/metamod/" 
+GAME                 "/home/steam/cs2/game/csgo/" 
+GAME                 "/home/steam/cs2/game/csgo_imported/" 
+GAME                 "/home/steam/cs2/game/csgo_core/" 
+GAME                 "/home/steam/cs2/game/core/" 
+GAMEBIN              "/home/steam/cs2/game/csgo/addons/metamod/bin/linuxsteamrt64/" 
+GAMEBIN              "/home/steam/cs2/game/csgo/addons/metamod/bin/" 
+GAMEBIN              "/home/steam/cs2/game/csgo/bin/linuxsteamrt64/" 
+GAMEBIN              "/home/steam/cs2/game/csgo/bin/" 
+GAMEBIN              "/home/steam/cs2/game/csgo_imported/bin/linuxsteamrt64/" 
+GAMEBIN              "/home/steam/cs2/game/csgo_imported/bin/" 
+GAMEBIN              "/home/steam/cs2/game/csgo_core/bin/linuxsteamrt64/" 
+GAMEBIN              "/home/steam/cs2/game/csgo_core/bin/" 
+GAMEBIN              "/home/steam/cs2/game/core/bin/linuxsteamrt64/" 
+GAMEBIN              "/home/steam/cs2/game/core/bin/" 
+GAMEROOT             "/home/steam/cs2/game/" 
+MOD                  "/home/steam/cs2/game/csgo/pak01.vpk" (vpk) /home/steam/cs2/game/csgo/pak01.vpk
+MOD                  "/home/steam/cs2/game/csgo_imported/pak01.vpk" (vpk) /home/steam/cs2/game/csgo_imported/pak01.vpk
+MOD                  "/home/steam/cs2/game/csgo_core/pak01.vpk" (vpk) /home/steam/cs2/game/csgo_core/pak01.vpk
+MOD                  "/home/steam/cs2/game/csgo/" 
+MOD                  "/home/steam/cs2/game/csgo_imported/" 
+MOD                  "/home/steam/cs2/game/csgo_core/" 
+OFFICIAL_ADDONS      "/home/steam/cs2/game/csgo_community_addons/" 
+PLATFORM             "/home/steam/cs2/game/core/pak01.vpk" (vpk) /home/steam/cs2/game/core/pak01.vpk
+PLATFORM             "/home/steam/cs2/game/core/" 
+SHADER_SOURCE        "/home/steam/cs2/src/shaders/csgo/addons/metamod/" 
+SHADER_SOURCE        "/home/steam/cs2/src/shaders/csgo/" 
+SHADER_SOURCE        "/home/steam/cs2/src/shaders/csgo_imported/" 
+SHADER_SOURCE        "/home/steam/cs2/src/shaders/csgo_core/" 
+SHADER_SOURCE        "/home/steam/cs2/src/shaders/core/" 
+SHADER_SOURCE        "/home/steam/cs2/src/shaders/csgo_community_addons/" 
+SHADER_SOURCE_MOD    "/home/steam/cs2/src/shaders/csgo/addons/metamod/" 
+SHADER_SOURCE_ROOT   "/home/steam/cs2/src/shaders/" 
+command line arguments:
+-dedicated +hostport 27215 +map de_nuke sv_setsteamaccount CF96FF115AF2C82C9374A034FF18E719 -authkey AB4812231FDF1B99CDDE317137E0794D
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libmeshsystem.so, got 0x55f6fb36eec0
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libworldrenderer.so, got 0x55f6fb3817e0
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libpulse_system.so, got 0x55f6fb394520
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libvscript.so, got 0x55f6fb3a8ae0
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libnetworksystem.so, got 0x55f6fb3bafe0
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libanimationsystem.so, got 0x55f6fb3cfa00
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libvphysics2.so, got 0x55f6fb3e6100
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libsoundsystem.so, got 0x55f6fb3f8a20
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libscenesystem.so, got 0x55f6fb40f960
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libv8system.so, got 0x55f6fb426480
+Network System Initialized
+MOD desires lightbinner GPU but is unsupported by HW (SupportsCompute=0 CubeMapArrays=0)
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libserver_valve.so, got (nil)
+ failed to dlopen "libserver_valve.so" error=libserver_valve.so: cannot open shared object file: No such file or directory
+ failed to dlopen "/home/steam/cs2/game/bin/linuxsteamrt64/libserver_valve.so" error=/home/steam/cs2/game/bin/linuxsteamrt64/libserver_valve.so: cannot open shared object file: No such file or directory
+ failed to dlopen /home/steam/cs2/game/bin/linuxsteamrt64/libserver_valve.so error=/home/steam/cs2/game/bin/linuxsteamrt64/libserver_valve.so: cannot open shared object file: No such file or directory
+Loaded libserver_valve.so, got (nil)
+ failed to dlopen libserver_valve.so error=libserver_valve.so: cannot open shared object file: No such file or directory
+Loaded /home/steam/cs2/game/csgo/addons/metamod/bin/linuxsteamrt64/libserver.so, got 0x55f6fb449350
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libengine2.so, got 0x55f6fb1ecbc0
+Physics Console Communications is not initialized
+Loaded /home/steam/cs2/game/csgo/bin/linuxsteamrt64/libhost.so, got 0x55f6fb47aaf0
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libscenefilecache.so, got 0x55f6fb48e070
+Loaded /home/steam/cs2/game/bin/linuxsteamrt64/libparticles.so, got 0x55f6fb4a0990
+Loaded /home/steam/cs2/game/csgo/bin/linuxsteamrt64/libmatchmaking.so, got 0x55f6fb4b4330
+[19:55:02.509] CSSharp: Initializing
+[19:55:02.510] CSSharp: CoreConfig loaded.
+[19:55:02.510] CSSharp: Auto-update is not currently supported on this platform.
+[19:55:02.566] CSSharp: Copying bytes from disk for /home/steam/cs2/game/bin/linuxsteamrt64/libengine2.so
+[19:55:02.834] CSSharp: Copying bytes from disk for /home/steam/cs2/game/bin/linuxsteamrt64/../../csgo/bin/linuxsteamrt64//libserver.so
+[19:55:02.932] CSSharp: Globals loaded.
+[19:55:02.993] CSSharp: Initialized GameSystem.
+[19:55:02.993] CSSharp: Loading .NET runtime...
+[19:55:02.993] CSSharp: Loading hostfxr from /home/steam/cs2/game/csgo/addons/counterstrikesharp/dotnet/host/fxr/8.0.3/libhostfxr.so
+[19:55:02.994] CSSharp: .NET Runtime Initialised.
+[19:55:02.994] CSSharp: Loading CSS API, Runtime Config: /home/steam/cs2/game/csgo/addons/counterstrikesharp/api/CounterStrikeSharp.API.runtimeconfig.json
+No .vcds loaded or no scenes/scenes.vrman
+GameTypes: missing mapgroupsSP entry for game type/mode (custom/custom).
+GameTypes: missing mapgroupsSP entry for game type/mode (cooperative/cooperative).
+GameTypes: missing mapgroupsSP entry for game type/mode (cooperative/coopmission).
+19:55:03 [INFO] (cssharp:Core) CounterStrikeSharp is starting up...
+19:55:03 [INFO] (cssharp:CoreConfig) Successfully loaded core configuration
+19:55:03 [INFO] (cssharp:GameDataProvider) Successfully loaded 44 game data entries from /home/steam/cs2/game/csgo/addons/counterstrikesharp/gamedata/gamedata.json
+19:55:03 [INFO] (cssharp:Core) Loading Admins from /home/steam/cs2/game/csgo/addons/counterstrikesharp/configs/admins.json
+19:55:03 [WARN] (cssharp:AdminManager) Admin data file not found. Skipping admin data load.
+19:55:03 [INFO] (cssharp:Core) Loading Admin Groups from /home/steam/cs2/game/csgo/addons/counterstrikesharp/configs/admin_groups.json
+Admin groups file not found. Skipping admin groups load.
+19:55:03 [INFO] (cssharp:Core) Loading Admin Command Overrides from /home/steam/cs2/game/csgo/addons/counterstrikesharp/configs/admin_overrides.json
+Admin command overrides file not found. Skipping admin command overrides load.
+19:55:03 [INFO] (cssharp:PluginContext) Loading plugin CS2TestPlugin
+19:55:03 [INFO] (plugin:) УДАЛЕННЫЙ ХОСТ - compete.wtf
+19:55:03 [INFO] (plugin:Managin plugin) ============CS2TestPlugin is loaded============
+19:55:03 [INFO] (plugin:Managin plugin) Применение стандартного конфига
+Инициализация сервера
+Попытка получения конфига
+Попытка получения конфига
+Попытка получения конфига
+Попытка получения конфига
+Попытка получения конфига
+Попытка получения конфига
+Попытка получения конфига
+Попытка получения конфига

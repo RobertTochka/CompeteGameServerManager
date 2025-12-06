@@ -1,0 +1,81 @@
+: 10.6ms net +-2 queue =-20.6 total
+[Tick 10120]['[DM]QDAST' empty starved x2=31.2ms ping=48ms, loss in/out = 1.81%/1.81%] LATE Recv usercmd 9655.  Margin: 10.6ms net +-1 queue = -5.0 total
+[Tick 10122]['[DM]QDAST' empty starved x1=15.6ms ping=47ms, loss in/out = 1.81%/1.81%] LATE Recv usercmd 9657.  Margin: 14.8ms net +-1 queue = -0.8 total
+[Tick 10124]['[DM]QDAST' empty starved x1=15.6ms ping=47ms, loss in/out = 1.81%/1.81%] LATE Recv usercmd 9659.  Margin: 15.4ms net +-1 queue = -0.2 total
+[Tick 10127]['[DM]QDAST' empty starved x2=31.2ms ping=41ms, loss in/out = 1.81%/1.81%] LATE Recv usercmd 9661.  Margin: 14.0ms net +-2 queue =-17.3 total
+[Tick 10127]['[DM]QDAST' empty starved x2=31.2ms ping=41ms, loss in/out = 1.81%/1.81%] LATE Recv usercmd 9662.  Margin: 14.0ms net +-1 queue = -1.6 total
+Server asked to sleep for 13.434ms, but plat time advanced by 4.425ms.  (We woke up 9.009ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+Disconnect client '[DM]QDAST' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 2 '[DM]QDAST' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+Server is hibernating
+ResetGameConVarsToDefaults
+CSource2Server::ApplyGameSettings game settings payload received:
+  ::ExecGameTypeCfg {
+    map {
+      mapname aim_map1v1cfg
+    }
+    launchoptions {
+      customgamemode 3418431100
+      levelname aim_map1v1cfg
+      mode dedicated
+      loadmap int( 1 = 0x1 )
+      changelevel int( 1 = 0x1 )
+      map aim_map1v1cfg
+      mapgroup 
+      requires_attr 
+      requires_attr_value int( -1 = 0xFFFFFFFF )
+      requires_attr_reward 
+      reward_drop_list int( -1 = 0xFFFFFFFF )
+      numSlots int( 10 = 0xA )
+      c_game_type int( 0 = 0x0 )
+      c_game_mode int( 1 = 0x1 )
+      default_game_type int( -1 = 0xFFFFFFFF )
+      default_game_mode int( -1 = 0xFFFFFFFF )
+      ct_arms 
+      t_arms 
+    }
+  }
+CloseSteamNetConnection handle #2275951273 (userdata 0)
+Disassociating NetChan [DM]QDAST @  (unknown) from Steam Net Connection handle #2275951273 (userdata 0)
+Summary of connection [#2275951273 UDP steamid:76561199180617881@95.32.201.136:2354 '[DM]QDAST']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  63.1 pkts/sec  19.0 K/sec
+            Recv:  63.5 pkts/sec  37.9 K/sec
+            Ping:24ms    Max latency variance: 23.1ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:     10,224 pkts       3,030,681 bytes
+                Recv:     10,028 pkts       4,555,064 bytes
+                Recv w seq:     10,027 pkts
+                Dropped   :         70 pkts   0.69%
+                OutOfOrder:        906 pkts   8.97%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (7101 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                     3478     2514      228      137       85       74      117      151      317
+                    49.0%    35.4%     3.2%     1.9%     1.2%     1.0%     1.6%     2.1%     4.5%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               17ms   26ms   37ms  283ms  456ms
+            Connection quality histogram: (31 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                      4      7      3      4      1      9      3      0      0
+                  12.9%  22.6%   9.7%  12.9%   3.2%  29.0%   9.7%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th
+               96%   78%   71%
+           [S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[19:56:24.087] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

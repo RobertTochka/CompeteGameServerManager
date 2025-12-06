@@ -1,0 +1,74 @@
+15:44:42 [INFO] (plugin:Managin plugin) Changing map to aim_kingdom
+15:44:42 [INFO] (plugin:Managin plugin) Changing map to aim_kingdom
+15:44:42 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[15:44:42.995] CSSharp: CGameSystem::Shutdown
+surement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                    118      1      0      0      0      0      0      0      0
+                  99.2%   0.8%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%  100%  100%  100%
+            Latency variance histogram: (37875 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   29785    2130    3264     945    1486     265
+                   78.6%    5.6%    8.6%    2.5%    3.9%    0.7%
+    
+[#3839494514 UDP steamid:76561199180617881@95.32.25.200:1332 '[DM]QDAST'] closed by app, linger requested but not needed (2158) NETWORK_DISCONNECT_KICKED_IDLE
+Removing Steam Net Connection for 95.32.25.200:1332, handle #3839494514
+707.515625 Long frame (RoundOver): 26.36ms elapsed, 26.04ms sim time, 1 ticks, 45281..45281.
+L 07/09/2025 - 15:44:41: Match pause is enabled - mp_pause_match
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "547_aim_map.dem":
+	Recording time 544.4,
+	Size 6895100 (197 per tick).
+	Animation data size 340182 (9 per tick).
+L 07/09/2025 - 15:44:42: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 07/09/2025 - 15:44:42: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 07/09/2025 - 15:44:42: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code null

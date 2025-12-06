@@ -1,0 +1,100 @@
+7.
+208.421875 Long frame (WarmupPeriod): 18.63ms elapsed, 18.36ms sim time, 1 ticks, 13339..13339.
+209.984375 Long frame (WarmupPeriod): 28.11ms elapsed, 27.83ms sim time, 1 ticks, 13439..13439.
+213.843750 Long frame (WarmupPeriod): 24.00ms elapsed, 23.70ms sim time, 1 ticks, 13686..13686.
+214.281250 Long frame (WarmupPeriod): 27.29ms elapsed, 2.68ms sim time, 1 ticks, 13714..13714.
+214.312500 Long frame (WarmupPeriod): 35.16ms elapsed, 34.72ms sim time, 2 ticks, 13715..13716.
+214.375000 Long frame (WarmupPeriod): 21.35ms elapsed, 5.45ms sim time, 1 ticks, 13720..13720.
+214.406250 Long frame (WarmupPeriod): 15.47ms elapsed, 15.08ms sim time, 2 ticks, 13721..13722.
+215.171875 Long frame (WarmupPeriod): 26.74ms elapsed, 26.10ms sim time, 1 ticks, 13771..13771.
+215.375000 Long frame (WarmupPeriod): 17.46ms elapsed, 17.13ms sim time, 1 ticks, 13784..13784.
+215.421875 Long frame (WarmupPeriod): 20.18ms elapsed, 2.37ms sim time, 1 ticks, 13787..13787.
+215.687500 Long frame (WarmupPeriod): 23.28ms elapsed, 22.98ms sim time, 1 ticks, 13804..13804.
+216.156250 Long frame (WarmupPeriod): 16.42ms elapsed, 16.13ms sim time, 1 ticks, 13834..13834.
+216.203125 Long frame (WarmupPeriod): 24.13ms elapsed, 23.80ms sim time, 1 ticks, 13837..13837.
+217.421875 Long frame (WarmupPeriod): 18.16ms elapsed, 17.47ms sim time, 1 ticks, 13915..13915.
+222.281250 Long frame (WarmupPeriod): 18.75ms elapsed, 18.45ms sim time, 1 ticks, 14226..14226.
+228.937500 Long frame (WarmupPeriod): 28.85ms elapsed, 2.49ms sim time, 1 ticks, 14652..14652.
+230.609375 Long frame (WarmupPeriod): 23.24ms elapsed, 22.94ms sim time, 1 ticks, 14759..14759.
+231.703125 Long frame (WarmupPeriod): 27.73ms elapsed, 27.45ms sim time, 1 ticks, 14829..14829.
+235.203125 Long frame (WarmupPeriod): 24.34ms elapsed, 23.85ms sim time, 1 ticks, 15053..15053.
+235.593750 Long frame (WarmupPeriod): 26.72ms elapsed, 26.35ms sim time, 1 ticks, 15078..15078.
+235.812500 Long frame (WarmupPeriod): 28.57ms elapsed, 2.78ms sim time, 1 ticks, 15092..15092.
+235.968750 Long frame (WarmupPeriod): 19.27ms elapsed, 18.98ms sim time, 1 ticks, 15102..15102.
+236.812500 Long frame (WarmupPeriod): 15.50ms elapsed, 15.25ms sim time, 1 ticks, 15156..15156.
+238.078125 Long frame (WarmupPeriod): 20.17ms elapsed, 19.87ms sim time, 1 ticks, 15237..15237.
+239.984375 Long frame (WarmupPeriod): 19.78ms elapsed, 19.48ms sim time, 1 ticks, 15359..15359.
+244.328125 Long frame (WarmupPeriod): 26.07ms elapsed, 25.79ms sim time, 1 ticks, 15637..15637.
+245.906250 Long frame (WarmupPeriod): 16.97ms elapsed, 16.70ms sim time, 1 ticks, 15738..15738.
+246.921875 Long frame (WarmupPeriod): 17.21ms elapsed, 16.87ms sim time, 1 ticks, 15803..15803.
+247.515625 Long frame (WarmupPeriod): 17.82ms elapsed, 17.55ms sim time, 1 ticks, 15841..15841.
+251.203125 Long frame (WarmupPeriod): 21.94ms elapsed, 21.58ms sim time, 1 ticks, 16077..16077.
+251.421875 Long frame (WarmupPeriod): 15.59ms elapsed, 15.01ms sim time, 1 ticks, 16091..16091.
+252.390625 Long frame (WarmupPeriod): 21.20ms elapsed, 20.92ms sim time, 1 ticks, 16153..16153.
+253.500000 Long frame (WarmupPeriod): 26.89ms elapsed, 26.56ms sim time, 1 ticks, 16224..16224.
+255.781250 Long frame (WarmupPeriod): 33.72ms elapsed, 1.88ms sim time, 1 ticks, 16370..16370.
+257.250000 Long frame (WarmupPeriod): 27.38ms elapsed, 26.93ms sim time, 1 ticks, 16464..16464.
+257.484375 Long frame (WarmupPeriod): 18.64ms elapsed, 18.34ms sim time, 1 ticks, 16479..16479.
+257.546875 Long frame (WarmupPeriod): 21.84ms elapsed, 2.09ms sim time, 1 ticks, 16483..16483.
+264.296875 Long frame (WarmupPeriod): 15.94ms elapsed, 15.61ms sim time, 1 ticks, 16915..16915.
+268.750000 Long frame (WarmupPeriod): 38.79ms elapsed, 38.45ms sim time, 1 ticks, 17200..17200.
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 5 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+L 06/28/2025 - 14:00:56: "SourceTV<0><BOT><Unassigned>" disconnected (rea[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[14:00:57.625] CSSharp: CGameSystem::Shutdown
+14:00:57 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+son "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 06/28/2025 - 14:00:57: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 06/28/2025 - 14:00:57: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+Requested non-existent write path USRLOCAL!
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code null

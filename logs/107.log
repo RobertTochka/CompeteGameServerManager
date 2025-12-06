@@ -1,0 +1,85 @@
+18:07:19 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+moved 4, max: 4, 1 ticks this frame
+[Tick 15265]['Robert.' depth=5 (4074..4078) ping=12ms, loss in/out = 0.00%/0.00%] CQ bloat: removed 3, max: 4, 1 ticks this frame
+[Tick 15269]['Robert.' depth=5 (4082..4086) ping=12ms, loss in/out = 0.00%/0.00%] CQ bloat: removed 4, max: 4, 1 ticks this frame
+[Tick 15270]['Robert.' depth=5 (4084..4088) ping=12ms, loss in/out = 0.00%/0.00%] CQ bloat: removed 1, max: 4, 1 ticks this frame
+[Tick 15289]['Robert.' depth=5 (4097..4101) ping=12ms, loss in/out = 0.00%/0.00%] CQ bloat: removed 2, max: 4, 1 ticks this frame
+[Tick 15331]['Robert.' depth=5 (4119..4123) ping=12ms, loss in/out = 0.00%/0.00%] CQ bloat: removed 5, max: 4, 1 ticks this frame
+[Tick 15332]['Robert.' depth=5 (4121..4125) ping=12ms, loss in/out = 0.00%/0.00%] CQ bloat: removed 1, max: 4, 1 ticks this frame
+[Tick 15333]['Robert.' depth=5 (4125..4129) ping=12ms, loss in/out = 0.00%/0.00%] CQ bloat: removed 3, max: 4, 1 ticks this frame
+[Tick 15336]['Robert.' depth=5 (4135..4139) ping=12ms, loss in/out = 0.00%/0.00%] CQ bloat: removed 7, max: 4, 1 ticks this frame
+[Tick 15343]['Robert.' depth=5 (4149..4153) ping=12ms, loss in/out = 0.00%/0.00%] CQ bloat: removed 7, max: 4, 1 ticks this frame
+[Tick 15346]['Robert.' depth=5 (4160..4164) ping=12ms, loss in/out = 0.00%/0.00%] CQ bloat: removed 8, max: 4, 1 ticks this frame
+[Tick 15347]['Robert.' depth=5 (4164..4168) ping=12ms, loss in/out = 0.00%/0.00%] CQ bloat: removed 3, max: 4, 1 ticks this frame
+[Tick 15348]['Robert.' depth=5 (4168..4172) ping=12ms, loss in/out = 0.00%/0.00%] CQ bloat: removed 3, max: 4, 1 ticks this frame
+[Tick 15349]['Robert.' depth=5 (4172..4176) ping=12ms, loss in/out = 0.00%/0.00%] CQ bloat: removed 3, max: 4, 1 ticks this frame
+[#112357282 UDP steamid:76561198993436077@213.217.0.59:53367 'Robert.'] closed by peer (1002): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Steam Net connection #112357282 UDP steamid:76561198993436077@213.217.0.59:53367 'Robert.' closed by peer, reason 1002: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Netchan 'Robert.' closed unexpectedly: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+CloseSteamNetConnection handle #112357282 (userdata 0)
+Disassociating NetChan Robert. @ 213.217.0.59:53367 (213.217.0.59:53367) from Steam Net Connection handle #112357282 (userdata 0)
+Removing Steam Net Connection for 213.217.0.59:53367, handle #112357282
+Disconnect client 'Robert.' from server: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+L 04/30/2025 - 18:06:52: "Robert.<3><[U:1:1033170349]><CT>" disconnected (reason "NETWORK_DISCONNECT_DISCONNECT_BY_USER")
+L 04/30/2025 - 18:06:52: "Robert.<3><[U:1:1033170349]><CT>" [-448 1728 31] committed suicide with "world"
+Client 3 'Robert.' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+SV:  Dropped client 'Robert.' from server(2): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+L 04/30/2025 - 18:06:52: "Robert.<3><STEAM_ID_PENDING><CT>" left buyzone with [ ]
+268.093750 Long frame (WarmupPeriod): 37.28ms elapsed, 36.98ms sim time, 1 ticks, 17158..17158.
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 5 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+L 04/30/2025 - 18:07:19: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closin[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[18:07:19.789] CSSharp: CGameSystem::Shutdown
+g 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 04/30/2025 - 18:07:19: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 04/30/2025 - 18:07:19: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+Requested non-existent write path USRLOCAL!
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code null

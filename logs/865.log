@@ -1,0 +1,210 @@
+ 0.08ms  Prediction
+
+SteamNetworkingSockets lock held for 8.9ms.  (Performance warning.)  SendMessages
+This is usually a symptom of a general performance problem such as thread starvation.
+278.578125 UNEXPECTED LONG FRAME DETECTED: 37.17ms elapsed, 36.77ms sim time, 1 ticks, 17829..17829.  (Last amnesty was 'FrameRateSpikeDump', 3.41s ago)
+Framerate spike report
+FrameTotal:   37.30ms, tolerance:    3.72ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+ 31.77ms   85.18%   31.84ms  Server Animation
+  3.31ms    8.88%    3.31ms  NPCs
+  0.39ms    1.03%    0.59ms  UserCommands
+  0.29ms    0.79%   36.79ms  Server Simulation
+  0.25ms    0.67%   36.16ms  Server Game
+  0.22ms    0.60%    0.22ms  Server PackEntities
+  0.14ms    0.38%    0.15ms  Server Physics
+  0.14ms    0.37%    0.23ms  Frame Boundary
+  0.13ms    0.35%   37.19ms  Unaccounted
+  0.12ms    0.31%    0.12ms  Animation
+  0.11ms    0.30%    0.11ms  Server LateWake
+
+281.140625 UNEXPECTED LONG FRAME DETECTED: 26.08ms elapsed, 2.04ms sim time, 1 ticks, 17993..17993.  (Last amnesty was 'FrameRateSpikeDump', 1.79s ago)
+Framerate spike report
+FrameTotal:    2.60ms, tolerance:    2.61ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.44ms   16.82%    0.63ms  UserCommands
+  0.37ms   14.21%    0.43ms  Server Animation
+  0.36ms   13.93%    0.36ms  NPCs
+  0.28ms   10.61%    2.06ms  Server Simulation
+  0.17ms    6.46%   26.13ms  Unaccounted
+  0.15ms    5.88%    0.15ms  Server PackEntities
+  0.13ms    4.91%    0.13ms  EventFrameBoundary_t
+  0.12ms    4.71%    0.12ms  Server LateWake
+  0.11ms    4.15%    0.11ms  Animation
+  0.10ms    3.79%    1.56ms  Server Game
+  0.08ms    2.95%    0.08ms  Server Physics
+
+[Tick 18213]['Robert.' empty starved x1=15.6ms ping=9ms, loss in/out = 0.02%/0.02%] LATE Recv usercmd 7213.  Margin:  9.9ms net +-1 queue = -5.7 total
+285.109375 UNEXPECTED LONG FRAME DETECTED: 26.27ms elapsed, 26.03ms sim time, 1 ticks, 18247..18247.  (Last amnesty was 'FrameRateSpikeDump', 3.20s ago)
+Framerate spike report
+FrameTotal:   26.39ms, tolerance:    2.63ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+ 24.50ms   92.83%   24.55ms  Server Animation
+  0.31ms    1.16%   26.05ms  Server Simulation
+  0.27ms    1.04%    0.44ms  UserCommands
+  0.27ms    1.02%    0.27ms  NPCs
+  0.15ms    0.57%    0.15ms  Server PackEntities
+  0.15ms    0.56%   25.52ms  Server Game
+  0.12ms    0.45%    0.12ms  Server LateWake
+  0.11ms    0.40%   26.27ms  Unaccounted
+  0.10ms    0.38%    0.11ms  Server Physics
+  0.09ms    0.34%    0.09ms  Animation
+  0.05ms    0.20%    0.05ms  NavMesh
+
+[Tick 18577]['Robert.' empty starved x1=15.6ms ping=9ms, loss in/out = 0.16%/0.16%] LATE Recv usercmd 7577.  Margin: 14.6ms net +-1 queue = -1.0 total
+Server asked to sleep for 12.572ms, but plat time advanced by 1.687ms.  (We woke up 10.885ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+Disconnect client 'Robert.' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 2 'Robert.' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+Server is hibernating
+ResetGameConVarsToDefaults
+CSource2Server::ApplyGameSettings game settings payload received:
+  ::ExecGameTypeCfg {
+    map {
+      mapname aim_centros
+    }
+    launchoptions {
+      customgamemode 3568677994
+      levelname aim_centros
+      mode dedicated
+      loadmap int( 1 = 0x1 )
+      changelevel int( 1 = 0x1 )
+      map aim_centros
+      mapgroup 
+      requires_attr 
+      requires_attr_value int( -1 = 0xFFFFFFFF )
+      requires_attr_reward 
+      reward_drop_list int( -1 = 0xFFFFFFFF )
+      numSlots int( 10 = 0xA )
+      c_game_type int( 0 = 0x0 )
+      c_game_mode int( 1 = 0x1 )
+      default_game_type int( -1 = 0xFFFFFFFF )
+      default_game_mode int( -1 = 0xFFFFFFFF )
+      ct_arms 
+      t_arms 
+    }
+  }
+CloseSteamNetConnection handle #792952815 (userdata 0)
+Disassociating NetChan Robert. @  (unknown) from Steam Net Connection handle #792952815 (userdata 0)
+Summary of connection [#792952815 UDP steamid:76561198993436077@194.32.230.151:55633 'Robert.']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  63.9 pkts/sec  10.2 K/sec
+            Recv:  63.9 pkts/sec  16.2 K/sec
+            Ping:9ms    Max latency variance: 11.3ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:      7,751 pkts       1,501,758 bytes
+                Recv:     10,324 pkts       2,467,079 bytes
+                Recv w seq:     10,323 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (7028 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                     7010       16        1        0        1        0        0        0        0
+                    99.7%     0.2%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+                9ms    9ms    9ms   10ms   10ms
+            Connection quality histogram: (35 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     35      0      0      0      0      0      0      0      0
+                 100.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th
+              100%  100%  100%
+            Latency variance histogram: (10319 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   10092      48      57      42      55      25
+                   97.8%    0.5%    0.6%    0.4%    0.5%    0.2%
+        Rate stats received from remote host 17.1s ago:
+            Sent:  64.3 pkts/sec  16.5 K/sec
+            Recv:  62.9 pkts/sec  10.4 K/sec
+            Ping:9ms    Max latency variance: 0.8ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        Lifetime stats received from remote host 57.3s ago:
+            Totals
+                Sent:      6,657 pkts       1,516,544 bytes
+                Recv:      4,095 pkts         917,504 bytes
+                Recv w seq:      4,093 pkts
+                Dropped   :          5 pkts   0.12%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (3730 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                     3729        0        0        0        1        0        0        0        0
+                   100.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+                9ms    9ms    9ms   10ms   10ms
+            Connection quality histogram: (16 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     14      2      0      0      0      0      0      0      0
+                  87.5%  12.5%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th
+              100%  100%
+            Latency variance histogram: (4029 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                    4019       4       4       2       0      [S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+ 0
+                   99.8%    0.1%    0.1%    0.0%    0.0%    0.0%
+    
+[#792952815 UDP steamid:76561198993436077@194.32.230.151:55633 'Robert.'] closed by app, linger requested but not needed (1001) NETWORK_DISCONNECT_SHUTDOWN
+Removing Steam Net Connection for 194.32.230.151:55633, handle #792952815
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 13 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 13 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+[META] Loaded 0 plugins.
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+Requested non-existent write path USRLOCAL!
+MainLoop returning
+CSharedEdictChangeInfo high water mark 475
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vsnap!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vpost!
+
+Process exited with code 0

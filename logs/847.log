@@ -1,0 +1,134 @@
+21:17:53 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из @event: 0
+21:17:53 [INFO] (plugin:Managin plugin) Некорректный игрок
+21:17:53 [INFO] (plugin:Managin plugin) False
+21:17:53 [INFO] (plugin:Managin plugin) False
+21:17:53 [INFO] (plugin:Managin plugin) True
+21:17:53 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из UserId: 0
+21:17:53 [WARN] (plugin:Managin plugin) Не удалось получить SteamID при дисконнекте
+p "deagle"
+L 11/02/2025 - 21:17:13: "K<6><BOT><TERRORIST>" picked up "knife"
+177.750000 Long frame (FreezePeriod): 25.25ms elapsed, 25.02ms sim time, 1 ticks, 11376..11376.
+178.859375 Long frame (FreezePeriod): 15.54ms elapsed, 15.25ms sim time, 1 ticks, 11447..11447.
+180.171875 Long frame (FreezePeriod): 20.80ms elapsed, 2.58ms sim time, 1 ticks, 11531..11531.
+180.562500 Long frame (FreezePeriod): 21.50ms elapsed, 21.17ms sim time, 1 ticks, 11556..11556.
+180.906250 Long frame (FreezePeriod): 30.92ms elapsed, 30.61ms sim time, 1 ticks, 11578..11578.
+182.187500 Long frame (FreezePeriod): 24.09ms elapsed, 23.80ms sim time, 1 ticks, 11660..11660.
+182.359375 Long frame (FreezePeriod): 46.78ms elapsed, 2.38ms sim time, 1 ticks, 11671..11671.
+183.906250 Long frame (FreezePeriod): 23.53ms elapsed, 23.28ms sim time, 1 ticks, 11770..11770.
+187.984375 Long frame (FreezePeriod): 33.97ms elapsed, 33.67ms sim time, 1 ticks, 12031..12031.
+189.859375 Long frame (FreezePeriod): 21.53ms elapsed, 21.23ms sim time, 1 ticks, 12151..12151.
+191.312500 Long frame (FreezePeriod): 15.61ms elapsed, 15.25ms sim time, 1 ticks, 12244..12244.
+195.203125 Long frame (FreezePeriod): 16.68ms elapsed, 16.38ms sim time, 1 ticks, 12493..12493.
+199.437500 Long frame (FreezePeriod): 24.16ms elapsed, 23.79ms sim time, 1 ticks, 12764..12764.
+201.109375 Long frame (FreezePeriod): 21.08ms elapsed, 2.40ms sim time, 1 ticks, 12871..12871.
+205.125000 Long frame (FreezePeriod): 43.94ms elapsed, 2.63ms sim time, 1 ticks, 13128..13128.
+208.031250 Long frame (FreezePeriod): 60.21ms elapsed, 2.47ms sim time, 1 ticks, 13314..13314.
+212.734375 Long frame (FreezePeriod): 18.01ms elapsed, 17.65ms sim time, 1 ticks, 13615..13615.
+[#2460756267 UDP steamid:76561198874435663@188.126.61.111:55643 'ИС'] recv queue overflow 100 messages already queued.
+[#2460756267 UDP steamid:76561198874435663@188.126.61.111:55643 'ИС'] recv queue overflow 100 messages already queued.
+[#2460756267 UDP steamid:76561198874435663@188.126.61.111:55643 'ИС'] recv queue overflow 100 messages already queued.
+212.781250 Long frame (FreezePeriod): 3025.89ms elapsed, 3025.54ms sim time, 1 ticks, 13618..13618.
+L 11/02/2025 - 21:17:52: Match pause is disabled - mp_unpause_match
+Netchan queued message new high water mark reached by ИС at 41 messages
+Netchan queued message new high water mark reached by ИС at 50 messages
+Netchan queued message new high water mark reached by ИС at 62 messages
+Netchan queued message new high water mark reached by ИС at 77 messages
+Netchan queued message new high water mark reached by ИС at 97 messages
+Netchan queued message new high water mark reached by ИС at 121 messages
+Netchan queued message new high water mark reached by ИС at 150 messages
+Netchan queued message new high water mark reached by ИС at 189 messages
+Netchan queued message new high water mark reached by ИС at 233 messages
+Netchan queued message new high water mark reached by ИС at 293 messages
+Netchan queued message new high water mark reached by ИС at 365 messages
+[Tick 13627]['ИС' depth=5 (12080..12084) ping=2ms, loss in/out = 18.17%/18.17%] CQ bloat: removed 93, max: 4, 1 ticks this frame
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "847_aim_centros.dem":
+	Recording time 211.8,
+	Size 4413079 (325 per tick).
+	Animation data size 448931 (33 per tick).
+L 11/02/2025 - 21:17:53: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+Disconnect client 'ИС' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 3 'ИС' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+CloseSteamNetConnection handle #2460756267 (userdata 0)
+Disassociating NetChan ИС @  (unknown) from Steam Net Connection handle #2460756267 (userdata 0)
+Summary of connection [#2460756267 UDP steamid:76561198874435663@188.126.61.111:55643 'ИС']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  63.4 pkts/sec  10.0 K/sec
+            Recv:  63.6 pkts/sec  14.6 K/sec
+            Ping:2ms    Max latency variance: 2.9ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:     12,031 pkts       2,636,582 bytes
+                Recv:     12,332 pkts       3,140,247 bytes
+                Recv w seq:     12,331 pkts
+                Dropped   :         13 pkts   0.11%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (11310 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    11300       10        0        0        0        0        0        0        0
+                    99.9%     0.1%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+                2ms    2ms    2ms    3ms    4ms
+            Connection quality histogram: (38 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     27     11      0      0      0      0      0      0      0
+                  71.1%  28.9%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th
+              100%   99%   99%
+            Latency variance histogram: (12316 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   12002      71      88      67      70      18
+                   97.5%    0.6%    0.7%    0.5%    0.6%    0.1%
+        Rate stats received from remote host 14.7s ago:
+            Sent:  63.9 pkts/sec  15.1 K/sec
+            Recv:  63.9 pkts/sec  10.2 K/sec
+            Ping:2ms    Max latency variance: 5.1ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        Lifetime stats received from remote host 74.9s ago:
+            Totals
+                Sent:      7,554 pkts       1,973,248 bytes
+                Recv:      7,377 pkts       1,693,696 bytes
+                Recv w seq:      7,375 pkts
+                Dropped   :          1 pkts   0.01%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (6894 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                     6894        0        0        0        0        0        0        0        0
+                   100.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+                2ms    2ms    2ms    3ms    5ms
+            Connection quality histogram: (23 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     22      1      0      0      0      0      0      0      0
+                  95.7%   4.3%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th
+              100%  100%  100%
+            Latency variance histogram: (7367 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                    6605     406     281      71       4       0
+                   89.7%    5.5%    3.8%    1.0%    0.1%    0.0[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[21:17:54.138] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

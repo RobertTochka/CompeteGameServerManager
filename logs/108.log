@@ -1,0 +1,93 @@
+20:14:55 [INFO] (plugin:Managin plugin) Сервер уведомлен о смене карты
+ total
+[Tick 62709]['QDAST' empty starved x1=15.6ms ping=16ms, loss in/out = 1.26%/1.26%] LATE Recv usercmd 60492.  Margin: 13.3ms net +-1 queue = -2.3 total
+[Tick 62710]['QDAST' empty starved x2=31.2ms ping=16ms, loss in/out = 1.26%/1.26%] LATE Recv usercmd 60493.  Margin: 13.1ms net +-1 queue = -2.6 total
+[Tick 62711]['QDAST' empty starved x4=62.5ms ping=16ms, loss in/out = 1.26%/1.26%] generating substitute command 60494 from 60494
+[Tick 62712]['QDAST' empty starved x4=62.5ms ping=16ms, loss in/out = 1.26%/1.26%] LATE Recv usercmd 60494.  Margin: 10.3ms net +-1 queue = -5.3 total
+[Tick 62720]['QDAST' empty starved x1=15.6ms ping=16ms, loss in/out = 0.94%/0.94%] LATE Recv usercmd 60501.  Margin:  4.7ms net +-1 queue =-10.9 total
+[Tick 62721]['QDAST' empty starved x2=31.2ms ping=16ms, loss in/out = 0.94%/0.94%] LATE Recv usercmd 60502.  Margin:  2.3ms net +-1 queue =-13.3 total
+[Tick 62722]['QDAST' empty starved x3=46.9ms ping=16ms, loss in/out = 0.94%/0.94%] LATE Recv usercmd 60503.  Margin:  5.0ms net +-1 queue =-10.6 total
+[Tick 62722]['QDAST' empty starved x4=62.5ms ping=16ms, loss in/out = 0.94%/0.94%] generating substitute command 60503 from 60503
+[Tick 62729]['QDAST' empty starved x1=15.6ms ping=17ms, loss in/out = 0.94%/0.94%] LATE Recv usercmd 60509.  Margin: 15.4ms net +-1 queue = -0.3 total
+[#1382727813 UDP steamid:76561199180617881@95.32.210.149:1051 'QDAST'] closed by peer (1002): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+[Tick 62730]['QDAST' empty starved x2=31.2ms ping=17ms, loss in/out = 0.71%/0.71%] LATE Recv usercmd 60510.  Margin: 15.5ms net +-1 queue = -0.2 total
+Steam Net connection #1382727813 UDP steamid:76561199180617881@95.32.210.149:1051 'QDAST' closed by peer, reason 1002: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Netchan 'QDAST' closed unexpectedly: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+CloseSteamNetConnection handle #1382727813 (userdata 0)
+Disassociating NetChan QDAST @ 95.32.210.149:1051 (95.32.210.149:1051) from Steam Net Connection handle #1382727813 (userdata 0)
+Removing Steam Net Connection for 95.32.210.149:1051, handle #1382727813
+Disconnect client 'QDAST' from server: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+L 04/30/2025 - 20:14:25: "QDAST<3><[U:1:1220352153]><TERRORIST>" disconnected (reason "NETWORK_DISCONNECT_DISCONNECT_BY_USER")
+Client 3 'QDAST' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+SV:  Dropped client 'QDAST' from server(2): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+983.234375 UNEXPECTED LONG FRAME DETECTED: 18.39ms elapsed, 18.00ms sim time, 1 ticks, 62927..62927.  (Last amnesty was 'client_disconnected', 2.52s ago)
+985.140625 UNEXPECTED LONG FRAME DETECTED: 19.61ms elapsed, 1.75ms sim time, 1 ticks, 63049..63049.  (Last amnesty was 'client_disconnected', 4.43s ago)
+985.390625 UNEXPECTED LONG FRAME DETECTED: 17.70ms elapsed, 17.42ms sim time, 1 ticks, 63065..63065.  (Last amnesty was 'client_disconnected', 4.68s ago)
+987.078125 UNEXPECTED LONG FRAME DETECTED: 17.13ms elapsed, 16.67ms sim time, 1 ticks, 63173..63173.
+987.484375 UNEXPECTED LONG FRAME DETECTED: 23.08ms elapsed, 1.70ms sim time, 1 ticks, 63199..63199.
+993.234375 UNEXPECTED LONG FRAME DETECTED: 17.96ms elapsed, 17.63ms sim time, 1 ticks, 63567..63567.
+1000.296875 UNEXPECTED LONG FRAME DETECTED: 16.38ms elapsed, 16.03ms sim time, 1 ticks, 64019..64019.
+SourceTV kicked by Console (NETWORK_DISCONNECT_KICKED)
+L 04/30/2025 - 20:14:49: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_KICKED")
+1006.781250 UNEXPECTED LONG FRAME DETECTED: 28.94ms elapsed, 1.13ms sim time, 1 ticks, 64434..64434.  (Last amnesty was 'client_disconnected', 1.61s ago)
+1008.671875 UNEXPECTED LONG FRAME DETECTED: 15.63ms elapsed, 15.32ms sim time, 1 ticks, 64555..64555.  (Last amnesty was 'client_disconnected', 3.48s ago)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 5 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "108[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[20:14:56.262] CSSharp: CGameSystem::Shutdown
+_de_mirage.dem":
+	Recording time 1003.4,
+	Size 32765851 (510 per tick).
+	Animation data size 7775237 (121 per tick).
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 04/30/2025 - 20:14:56: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 04/30/2025 - 20:14:56: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code null

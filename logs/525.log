@@ -1,0 +1,203 @@
+Changing map to aim_kingdom
+Changing map to aim_kingdom
+Changing map to aim_kingdom
+ngelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+changelevel aim_kingdom:  invalid map name
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+changelevel aim_kingdom:  invalid map name
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "525_aim_map.dem":
+	Recording time 532.9,
+	Size 6786144 (198 per tick).
+	Animation data size 336796 (9 per tick).
+L 07/08/2025 - 22:28:46: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+Disconnect client '[DM]QDAST' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 3 '[DM]QDAST' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+CloseSteamNetConnection handle #3157808295 (userdata 0)
+Disassociating NetChan [DM]QDAST @  (unknown) from Steam Net Connection handle #3157808295 (userdata 0)
+Summary of connection [#3157808295 UDP steamid:76561199180617881@95.32.25.200:1547 '[DM]QDAST']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  63.6 pkts/sec   9.1 K/sec
+            Recv:  64.2 pkts/sec  17.0 K/sec
+            Ping:17ms    Max latency variance: 55.3ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:     44,032 pkts       7,101,881 bytes
+                Recv:     44,216 pkts      11,705,055 bytes
+                Recv w seq:     44,215 pkts
+                Dropped   :          3 pkts   0.01%
+                OutOfOrder:          1 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (32258 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    28312     3036      449      145       77       64       70       49       56
+                    87.8%     9.4%     1.4%     0.4%     0.2%     0.2%     0.2%     0.2%     0.2%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               17ms   18ms   20ms   43ms   65ms
+            Connection quality histogram: (139 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                    136      3      0      0      0      0      0      0      0
+                  97.8%   2.2%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%  100%  100%   99%
+            Latency variance histogram: (44183 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   26974    2775    4519    3969    3291    2655
+                   61.1%    6.3%   10.2%    9.0%    7.4%    6.0%
+        Rate stats received from remote host 17.1s ago:
+            Sent:  63.9 pkts/sec  16.4 K/sec
+            Recv:  63.7 pkts/sec   9.3 K/sec
+            Ping:17ms    Max latency variance: 24.1ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        Lifetime stats received from remote host 98.2s ago:
+            Totals
+                Sent:     37,945 pkts      10,041,344 bytes
+                Recv:     37,798 pkts       6,168,576 bytes
+                Recv w seq:     37,796 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (25935 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    24006     1635      175       48       14       14       20       15        8
+                    92.6%     6.3%     0.7%     0.2%     0.1%     0.1%     0.1%     0.1%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               17ms   18ms   19ms   29ms   40ms
+            Connection quality histogram: (119 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                    119      0      0      0      0      0      0      0      0
+                 100.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%  100%  100%  100%
+            Latency variance histogram: (37778 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   26881    2464    3559    2226    2201     447
+                   71.2%    6.5%    9.4%    5.9%    5.8%    1.2%
+    
+[#3157808295 UDP steamid:76561199180617881@95.32.25.200:1547 '[DM]QDAST'] closed by app, linger requested but not needed (1001) NETWORK_DISCONNECT_SHUTDOWN
+Removing Steam Net Connection for 95.32.25.200:1547, handle #3157808295
+CPlayerVoiceListener::PostSpa[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[22:28:47.547] CSSharp: CGameSystem::Shutdown
+wnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 07/08/2025 - 22:28:47: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 07/08/2025 - 22:28:47: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code null

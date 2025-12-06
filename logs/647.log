@@ -1,0 +1,79 @@
+13:58:24 [INFO] (plugin:Managin plugin) Сервер уведомлен о смене карты
+    134      5      0      0      0      1      0      0      0
+                  95.7%   3.6%   0.0%   0.0%   0.0%   0.7%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%  100%  100%   99%
+            Latency variance histogram: (45218 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   44642     137     145     163     121      10
+                   98.7%    0.3%    0.3%    0.4%    0.3%    0.0%
+        Rate stats received from remote host 15.1s ago:
+            Sent:  64.3 pkts/sec  15.9 K/sec
+            Recv:  65.7 pkts/sec  10.7 K/sec
+            Ping:10ms    Max latency variance: 13.2ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        Lifetime stats received from remote host 115.9s ago:
+            Totals
+                Sent:     38,082 pkts      16,667,648 bytes
+                Recv:     35,761 pkts       9,857,024 bytes
+                Recv w seq:     35,759 pkts
+                Dropped   :         38 pkts   0.11%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (32587 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    32582        3        0        1        1        0        0        0        0
+                   100.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               10ms   10ms   10ms   10ms   10ms
+            Connection quality histogram: (114 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     83     31      0      0      0      0      0      0      0
+                  72.8%  27.2%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%   99%   99%   99%
+            Latency variance histogram: (35675 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   35560      67      20      12      12       4
+                   99.7%    0.2%    0.1%    0.0%    0.0%    0.0%
+    
+[#2670285273 UDP steamid:76561198993436077@213.217.1.26:56877 'Robert.'] closed by app, linger requested but not needed (2039) NETWORK_DISCONNECT_KICKED
+Removing Steam Net Connection for 213.217.1.26:56877, handle #2670285273
+Setting shared equipment for 1220352153
+Equipping 0 in slot 15 for team 3
+Setting shared equipment for 1033170349
+Equipping 0 in slot 6 for team 2
+Setting shared equipment for 1033170349
+Equipping 0 in slot 6 for team 3
+722.812500 UNEXPECTED LONG FRAME DETECTED: 16.81ms elapsed, 16.56ms sim time, 1 ticks, 46260..46260.  (Last amnesty was 'client_disconnected', 4.44s ago)
+Server asked to sleep for 13.865ms, but plat time advanced by 6.515ms.  (We woke up 7.350ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "647_aim_redline.dem":
+	Recording time 715.8,
+	Size 25607561 (559 per tick).
+	Animation data size 2967623 (64 per tick).
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::G[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[13:58:26.299] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

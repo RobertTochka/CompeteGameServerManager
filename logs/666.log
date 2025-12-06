@@ -1,0 +1,51 @@
+21:03:52 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+ilaxaip<1><[U:1:834193910]><CT>" picked up "deagle"
+L 09/02/2025 - 21:03:35: "kamilaxaip<1><[U:1:834193910]><CT>" picked up "ak47"
+L 09/02/2025 - 21:03:35: World triggered "Match_Start" on "aim_minecraft"
+L 09/02/2025 - 21:03:35: MatchStatus: Team "CT" is unset.
+L 09/02/2025 - 21:03:35: MatchStatus: Team "TERRORIST" is unset.
+L 09/02/2025 - 21:03:35: MatchStatus: Score: 0:0 on map "aim_minecraft" RoundsPlayed: -1
+Recording SourceTV replay to 666_aim_minecraft.dem...
+playdemo 666_aim_minecraft.dem
+SV:  Sending full update to client ИС (reason:  initial update)
+ИС @ 45.8.88.247:59662:  NetChan Setting Timeout to 20.00 seconds
+"ИС<2><[U:1:914169935]><Unassigned>" ChangeTeam() CTMDBG , team 0, req team 2 willSwitch 0, 30.52 
+L 09/02/2025 - 21:03:36: "ИС<2><[U:1:914169935]>" switched from team <Unassigned> to <TERRORIST>
+L 09/02/2025 - 21:03:36: "ИС<2><[U:1:914169935]><TERRORIST>" picked up "knife"
+L 09/02/2025 - 21:03:36: "ИС<2><[U:1:914169935]><TERRORIST>" picked up "deagle"
+L 09/02/2025 - 21:03:36: "ИС<2><[U:1:914169935]><TERRORIST>" picked up "ak47"
+L 09/02/2025 - 21:03:37: World triggered "Warmup_Start"
+33.734375 Long frame (WarmupPeriod): 20.98ms elapsed, 2.17ms sim time, 1 ticks, 2159..2159.
+33.921875 Long frame (WarmupPeriod): 26.85ms elapsed, 2.24ms sim time, 1 ticks, 2171..2171.
+39.734375 Long frame (WarmupPeriod): 21.23ms elapsed, 20.99ms sim time, 1 ticks, 2543..2543.
+[#947003220 UDP steamid:76561198794459638@95.32.201.163:2564 'kamilaxaip'] closed by peer (1002): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Steam Net connection #947003220 UDP steamid:76561198794459638@95.32.201.163:2564 'kamilaxaip' closed by peer, reason 1002: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Netchan 'kamilaxaip' closed unexpectedly: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+CloseSteamNetConnection handle #947003220 (userdata 0)
+Disassociating NetChan kamilaxaip @ 95.32.201.163:2564 (95.32.201.163:2564) from Steam Net Connection handle #947003220 (userdata 0)
+Removing Steam Net Connection for 95.32.201.163:2564, handle #947003220
+Disconnect client 'kamilaxaip' from server: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+L 09/02/2025 - 21:03:46: "kamilaxaip<1><[U:1:834193910]><CT>" disconnected (reason "NETWORK_DISCONNECT_DISCONNECT_BY_USER")
+L 09/02/2025 - 21:03:46: "kamilaxaip<1><[U:1:834193910]><CT>" [6368 -5423 -120] committed suicide with "world"
+Client 1 'kamilaxaip' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+SV:  Dropped client 'kamilaxaip' from server(2): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+42.187500 Long frame (WarmupPeriod): 17.32ms elapsed, 17.01ms sim time, 1 ticks, 2700..2700.
+44.734375 Long frame (WarmupPeriod): 30.86ms elapsed, 1.89ms sim time, 1 ticks, 2863..2863.
+[#771360026 UDP steamid:76561198874435663@45.8.88.247:59662 'ИС'] closed by peer (1002): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Steam Net connection #771360026 UDP steamid:76561198874435663@45.8.88.247:59662 'ИС' closed by peer, reason 1002: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Netchan 'ИС' closed unexpectedly: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+CloseSteamNetConnection handle #771360026 (userdata 1)
+Disassociating NetChan ИС @ 45.8.88.247:59662 (45.8.88.247:59662) from Steam Net Connection handle #771360026 (userdata 1)
+Removing Steam Net Connection for 45.8.88.247:59662, handle #771360026
+Disconnect client 'ИС' from server: NETWORK_DISCONNECT_SNAPSHOTERROR
+L 09/02/2025 - 21:03:52: "ИС<2><[U:1:914169935]><TERRORIST>" disconnected (reason "NETWORK_DISCONNECT_SNAPSHOTERROR")
+L 09/02/2025 - 21:03:52: "ИС<2><[U:1:914169935]><TERRORIST>" [-5798 -5714 -120] committed suicide with "world"
+Client 2 'ИС' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+SV:  Dropped client 'ИС' from server(25): NETWORK_DISCONNECT_SNAPSHOTERROR
+46.218750 Long frame (WarmupPeriod): 17.85ms elapsed, 17.59ms sim time, 1 ticks, 2958..2958.
+Server asked to sleep for 13.137ms, but plat time advanced by 7.879ms.  (We woke up 5.258ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[21:03:53.326] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

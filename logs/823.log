@@ -1,0 +1,7 @@
+786.187500 UNEXPECTED LONG FRAME DETECTED: 31.14ms elapsed, 30.75ms sim time, 1 ticks, 50316..50316.  (Last amnesty was 'client_disconnected', 2.32s ago)
+786.281250 UNEXPECTED LONG FRAME DETECTED: 20.70ms elapsed, 20.36ms sim time, 1 ticks, 50322..50322.  (Last amnesty was 'client_disconnected', 2.40s ago)
+(null)20:56:13 [INFO] (plugin:Managin plugin) Сервер уведомлен о смене карты
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[20:56:16.130] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

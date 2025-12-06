@@ -1,0 +1,178 @@
+s frame
+[Tick 16781]['Robert.' depth=5 (7790..7794) ping=9ms, loss in/out = 1.96%/1.96%] CQ bloat: removed 2, max: 4, 1 ticks this frame
+[Tick 16784]['Robert.' depth=5 (7795..7799) ping=9ms, loss in/out = 1.96%/1.96%] CQ bloat: removed 2, max: 4, 1 ticks this frame
+[Tick 16785]['Robert.' depth=5 (7800..7804) ping=9ms, loss in/out = 1.96%/1.96%] CQ bloat: removed 4, max: 4, 1 ticks this frame
+[Tick 16788]['Robert.' depth=5 (7805..7809) ping=9ms, loss in/out = 1.96%/1.96%] CQ bloat: removed 2, max: 4, 1 ticks this frame
+[Tick 16789]['Robert.' depth=5 (7809..7813) ping=9ms, loss in/out = 1.96%/1.96%] CQ bloat: removed 3, max: 4, 1 ticks this frame
+[Tick 16793]['Robert.' depth=5 (7815..7819) ping=9ms, loss in/out = 1.96%/1.96%] CQ bloat: removed 2, max: 4, 1 ticks this frame
+[Tick 16794]['Robert.' depth=5 (7820..7824) ping=9ms, loss in/out = 1.96%/1.96%] CQ bloat: removed 4, max: 4, 1 ticks this frame
+[Tick 16797]['Robert.' depth=5 (7825..7829) ping=9ms, loss in/out = 2.06%/2.06%] CQ bloat: removed 2, max: 4, 1 ticks this frame
+[Tick 16798]['Robert.' depth=5 (7829..7833) ping=9ms, loss in/out = 2.06%/2.06%] CQ bloat: removed 3, max: 4, 1 ticks this frame
+[Tick 16801]['Robert.' depth=5 (7833..7837) ping=9ms, loss in/out = 2.06%/2.06%] CQ bloat: removed 1, max: 4, 1 ticks this frame
+[Tick 16802]['Robert.' depth=5 (7837..7841) ping=9ms, loss in/out = 2.06%/2.06%] CQ bloat: removed 3, max: 4, 1 ticks this frame
+263.515625 Long frame (WarmupPeriod): 49.29ms elapsed, 2.08ms sim time, 1 ticks, 16865..16865.
+264.296875 Long frame (WarmupPeriod): 26.15ms elapsed, 25.77ms sim time, 1 ticks, 16915..16915.
+264.546875 Long frame (WarmupPeriod): 31.67ms elapsed, 2.37ms sim time, 1 ticks, 16931..16931.
+267.359375 Long frame (WarmupPeriod): 24.46ms elapsed, 1.96ms sim time, 1 ticks, 17111..17111.
+268.203125 Long frame (WarmupPeriod): 42.47ms elapsed, 42.10ms sim time, 1 ticks, 17165..17165.
+268.562500 Long frame (WarmupPeriod): 19.04ms elapsed, 18.62ms sim time, 1 ticks, 17188..17188.
+L 04/26/2025 - 19:48:45: World triggered "Warmup_End"
+"SourceTV<0><BOT><Unassigned>" OnPreResetRound => CTMDBG, team 0  will switch 0 268.97 
+"Robert.<3><[U:1:1033170349]><CT>" OnPreResetRound => CTMDBG, team 3  will switch 0 268.97 
+Using spawn points configuration 0xFF5BA211
+L 04/26/2025 - 19:48:45: Starting Freeze period
+L 04/26/2025 - 19:48:45: JSON_BEGIN{
+L 04/26/2025 - 19:48:45: "name": "round_stats",
+L 04/26/2025 - 19:48:45: "round_number" : "1",
+L 04/26/2025 - 19:48:45: "score_t" : "0",
+L 04/26/2025 - 19:48:45: "score_ct" : "0",
+L 04/26/2025 - 19:48:45: "map" : "de_ancient",
+L 04/26/2025 - 19:48:45: "server" : "Counter-Strike 2",
+L 04/26/2025 - 19:48:45: "fields" : "             accountid,   team,  money,  kills, deaths,assists,    dmg,    hsp,    kdr,    adr,    mvp,     ef,     ud,     3k,     4k,     5k,clutchk, firstk,pistolk,sniperk, blindk,  bombk,firedmg,uniquek,  dinks,chickenk"
+L 04/26/2025 - 19:48:45: "players" : {
+L 04/26/2025 - 19:48:45: "player_0" : "                   0,      0,  60000,      0,      0,      0,      0,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0"
+L 04/26/2025 - 19:48:45: "player_3" : "          1033170349,      3,  60000,      0,      0,      0,      0,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0"
+L 04/26/2025 - 19:48:45: }}JSON_END
+L 04/26/2025 - 19:48:45: "Robert.<3><[U:1:1033170349]><CT>" picked up "knife"
+L 04/26/2025 - 19:48:45: "Robert.<3><[U:1:1033170349]><CT>" picked up "hkp2000"
+L 04/26/2025 - 19:48:45: World triggered "Match_Start" on "de_ancient"
+L 04/26/2025 - 19:48:45: MatchStatus: Team "CT" is unset.
+L 04/26/2025 - 19:48:45: MatchStatus: Team "TERRORIST" is unset.
+L 04/26/2025 - 19:48:45: MatchStatus: Score: 0:0 on map "de_ancient" RoundsPlayed: 0
+268.968750 Long frame (FreezePeriod): 28.78ms elapsed, 28.42ms sim time, 1 ticks, 17214..17214.
+SIGTERM received while server was **not** hibernating!  Sh19:48:45 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+utting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 5 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+L 04/26/2025 - 19:48:45: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+Disconnect client 'Robert.' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 3 'Robert.' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+CloseSteamNetConnection handle #2822494397 (userdata 0)
+Disassociating NetChan Robert. @  (unknown) from Steam Net Connection handle #2822494397 (userdata 0)
+Summary of connection [#2822494397 UDP steamid:76561198993436077@213.217.0.59:61970 'Robert.']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  63.1 pkts/sec   9.8 K/sec
+            Recv:  58.1 pkts/sec  13.9 K/sec
+            Ping:9ms    Max latency variance: 31.8ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:      9,387 pkts       1,746,676 bytes
+                Recv:     12,485 pkts       2,153,689 bytes
+                Recv w seq:     12,484 pkts
+                Dropped   :          4 pkts   0.03%
+                OutOfOrder:          4 pkts   0.03%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (6185 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                     6169       15        0        0        1        0        0        0        0
+                    99.7%     0.2%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+                9ms    9ms   10ms   11ms   12ms
+            Connection quality histogram: (44 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     37      7      0      0      0      0      0      0      0
+                  84.1%  15.9%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th
+              100%  100%   99%
+            Latency variance histogram: (12419 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   11511     629     149      68      53       9
+                   92.7%    5.1%    1.2%    0.5%    0.4%    0.1%
+        Rate stats received from remote host 0.3s ago:
+            Sent:  63.7 pkts/sec  16.2 K/sec
+            Recv:  63.0 pkts/sec   9.9 K/sec
+            Ping:9ms    Max latency variance: 11.0ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        Lifetime stats received from remote host 21.1s ago:
+            Totals
+                Sent:     11,180 pkts       1,828,864 bytes
+                Recv:      8,026 pkts       1,523,712 bytes
+                Recv w seq:      8,024 pkts
+                Dropped   :         19 pkts   0.24%
+                OutOfOrder:          1 pkts   0.01%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (5138 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                     5134        3        0        0        1        0        0        0        0
+                    99.9%     0.1%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+    [S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[19:48:46.741] CSSharp: CGameSystem::Shutdown
+            9ms    9ms   10ms   11ms   12ms
+            Connection quality histogram: (34 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     20     14      0      0      0      0      0      0      0
+                  58.8%  41.2%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th
+              100%   99%   99%
+            Latency variance histogram: (7897 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                    7270     467     122      23      12       3
+                   92.1%    5.9%    1.5%    0.3%    0.2%    0.0%
+    
+[#2822494397 UDP steamid:76561198993436077@213.217.0.59:61970 'Robert.'] closed by app, linger requested but not needed (1001) NETWORK_DISCONNECT_SHUTDOWN
+Removing Steam Net Connection for 213.217.0.59:61970, handle #2822494397
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 04/26/2025 - 19:48:46: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 04/26/2025 - 19:48:46: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+} Dispatched EventAppShutdown_t
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code null

@@ -1,0 +1,74 @@
+22:25:31 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[22:25:32.785] CSSharp: CGameSystem::Shutdown
+[#1377054908 UDP steamid:76561198794459638@95.32.159.242:1205 'kamilaxaip'] closed by peer (1002): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+[Tick 17870]['kamilaxaip' empty starved x4=62.5ms ping=11ms, loss in/out = 0.09%/0.09%] generating substitute command 17178 from 17178
+Steam Net connection #1377054908 UDP steamid:76561198794459638@95.32.159.242:1205 'kamilaxaip' closed by peer, reason 1002: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Netchan 'kamilaxaip' closed unexpectedly: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+CloseSteamNetConnection handle #1377054908 (userdata 1)
+Disassociating NetChan kamilaxaip @ 95.32.159.242:1205 (95.32.159.242:1205) from Steam Net Connection handle #1377054908 (userdata 1)
+SteamNetworkingSockets lock held for 5.5ms.  (Performance warning.)  CloseConnection,SendUDPacket
+This is usually a symptom of a general performance problem such as thread starvation.
+Removing Steam Net Connection for 95.32.159.242:1205, handle #1377054908
+Disconnect client 'kamilaxaip' from server: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+L 09/23/2025 - 22:25:31: "kamilaxaip<4><[U:1:834193910]><TERRORIST>" disconnected (reason "NETWORK_DISCONNECT_DISCONNECT_BY_USER")
+"kamilaxaip<4><[U:1:834193910]><TERRORIST>" ChangeTeam() CTMDBG , team 2, req team 0 willSwitch 0, 279.23 
+L 09/23/2025 - 22:25:31: "kamilaxaip<4><[U:1:834193910]>" switched from team <TERRORIST> to <Unassigned>
+Client 4 'kamilaxaip' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+SV:  Dropped client 'kamilaxaip' from server(2): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+279.234375 Long frame (client_disconnected): 195.33ms elapsed, 194.85ms sim time, 1 ticks, 17871..17871.
+L 09/23/2025 - 22:25:31: Match pause is enabled - mp_pause_match
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "748_aim_map1v1cfg.dem":
+	Recording time 278.2,
+	Size 7539639 (423 per tick).
+	Animation data size 531255 (29 per tick).
+L 09/23/2025 - 22:25:32: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 09/23/2025 - 22:25:32: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 09/23/2025 - 22:25:32: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+MainLoop returning
+CSharedEdictChangeInfo high water mark 503
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove
+Process exited with code null

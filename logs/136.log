@@ -1,0 +1,94 @@
+15:45:01 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+ elapsed, 18.83ms sim time, 1 ticks, 7858..7858.
+123.125000 Long frame (WarmupPeriod): 17.17ms elapsed, 16.85ms sim time, 1 ticks, 7880..7880.
+132.265625 Long frame (WarmupPeriod): 16.22ms elapsed, 15.97ms sim time, 1 ticks, 8465..8465.
+132.671875 Long frame (WarmupPeriod): 25.75ms elapsed, 25.46ms sim time, 1 ticks, 8491..8491.
+144.500000 Long frame (WarmupPeriod): 17.99ms elapsed, 17.71ms sim time, 1 ticks, 9248..9248.
+158.359375 Long frame (WarmupPeriod): 33.99ms elapsed, 1.66ms sim time, 1 ticks, 10135..10135.
+160.671875 Long frame (WarmupPeriod): 17.65ms elapsed, 17.37ms sim time, 1 ticks, 10283..10283.
+164.375000 Long frame (WarmupPeriod): 36.41ms elapsed, 1.51ms sim time, 1 ticks, 10520..10520.
+167.578125 Long frame (WarmupPeriod): 24.41ms elapsed, 24.08ms sim time, 1 ticks, 10725..10725.
+169.500000 Long frame (WarmupPeriod): 23.99ms elapsed, 1.79ms sim time, 1 ticks, 10848..10848.
+176.031250 Long frame (WarmupPeriod): 21.40ms elapsed, 21.11ms sim time, 1 ticks, 11266..11266.
+177.500000 Long frame (WarmupPeriod): 21.68ms elapsed, 21.42ms sim time, 1 ticks, 11360..11360.
+178.437500 Long frame (WarmupPeriod): 21.25ms elapsed, 1.63ms sim time, 1 ticks, 11420..11420.
+180.390625 Long frame (WarmupPeriod): 16.32ms elapsed, 16.01ms sim time, 1 ticks, 11545..11545.
+181.671875 Long frame (WarmupPeriod): 31.11ms elapsed, 30.81ms sim time, 1 ticks, 11627..11627.
+185.734375 Long frame (WarmupPeriod): 20.15ms elapsed, 19.86ms sim time, 1 ticks, 11887..11887.
+189.609375 Long frame (WarmupPeriod): 17.63ms elapsed, 17.31ms sim time, 1 ticks, 12135..12135.
+198.765625 Long frame (WarmupPeriod): 18.12ms elapsed, 17.86ms sim time, 1 ticks, 12721..12721.
+199.515625 Long frame (WarmupPeriod): 27.80ms elapsed, 27.51ms sim time, 1 ticks, 12769..12769.
+201.328125 Long frame (WarmupPeriod): 17.39ms elapsed, 17.10ms sim time, 1 ticks, 12885..12885.
+208.468750 Long frame (WarmupPeriod): 19.66ms elapsed, 19.36ms sim time, 1 ticks, 13342..13342.
+210.953125 Long frame (WarmupPeriod): 25.99ms elapsed, 1.74ms sim time, 1 ticks, 13501..13501.
+211.359375 Long frame (WarmupPeriod): 16.91ms elapsed, 16.64ms sim time, 1 ticks, 13527..13527.
+213.062500 Long frame (WarmupPeriod): 19.19ms elapsed, 18.89ms sim time, 1 ticks, 13636..13636.
+213.968750 Long frame (WarmupPeriod): 24.17ms elapsed, 1.40ms sim time, 1 ticks, 13694..13694.
+219.765625 Long frame (WarmupPeriod): 19.78ms elapsed, 19.47ms sim time, 1 ticks, 14065..14065.
+227.234375 Long frame (WarmupPeriod): 17.70ms elapsed, 17.39ms sim time, 1 ticks, 14543..14543.
+229.578125 Long frame (WarmupPeriod): 20.75ms elapsed, 1.53ms sim time, 1 ticks, 14693..14693.
+239.484375 Long frame (WarmupPeriod): 25.29ms elapsed, 24.96ms sim time, 1 ticks, 15327..15327.
+241.781250 Long frame (WarmupPeriod): 16.42ms elapsed, 16.04ms sim time, 1 ticks, 15474..15474.
+243.203125 Long frame (WarmupPeriod): 20.65ms elapsed, 20.36ms sim time, 1 ticks, 15565..15565.
+246.437500 Long frame (WarmupPeriod): 20.95ms elapsed, 20.61ms sim time, 1 ticks, 15772..15772.
+246.656250 Long frame (WarmupPeriod): 28.15ms elapsed, 2.06ms sim time, 1 ticks, 15786..15786.
+258.875000 Long frame (WarmupPeriod): 22.35ms elapsed, 1.67ms sim time, 1 ticks, 16568..16568.
+267.421875 Long frame (WarmupPeriod): 34.11ms elapsed, 33.62ms sim time, 1 ticks, 17115..17115.
+268.390625 Long frame (WarmupPeriod): 27.02ms elapsed, 26.73ms sim time, 1 ticks, 17177..17177.
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 5 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+L 05/05/2025 - 15:45:01: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnlo[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[15:45:02.519] CSSharp: CGameSystem::Shutdown
+ad()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 05/05/2025 - 15:45:02: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 05/05/2025 - 15:45:02: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+Requested non-existent write path USRLOCAL!
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code null

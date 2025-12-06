@@ -1,0 +1,79 @@
+19:33:03 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+ms elapsed, 23.26ms sim time, 1 ticks, 15983..15983.
+253.859375 Long frame (WarmupPeriod): 25.59ms elapsed, 1.92ms sim time, 1 ticks, 16247..16247.
+255.656250 Long frame (WarmupPeriod): 23.54ms elapsed, 23.22ms sim time, 1 ticks, 16362..16362.
+[Tick 16374]['Robert.' depth=5 (2488..2492) ping=13ms, loss in/out = 0.11%/0.11%] CQ bloat: removed 5, max: 4, 1 ticks this frame
+257.218750 Long frame (WarmupPeriod): 22.45ms elapsed, 22.13ms sim time, 1 ticks, 16462..16462.
+[Tick 16481]['Robert.' depth=5 (2593..2597) ping=13ms, loss in/out = 0.01%/0.01%] CQ bloat: removed 2, max: 4, 1 ticks this frame
+[Tick 16482]['Robert.' depth=5 (2597..2601) ping=13ms, loss in/out = 0.01%/0.01%] CQ bloat: removed 3, max: 4, 1 ticks this frame
+[#1345043004 UDP steamid:76561198993436077@213.217.0.59:61836 'Robert.'] closed by peer (1002): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Steam Net connection #1345043004 UDP steamid:76561198993436077@213.217.0.59:61836 'Robert.' closed by peer, reason 1002: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Netchan 'Robert.' closed unexpectedly: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+CloseSteamNetConnection handle #1345043004 (userdata 0)
+Disassociating NetChan Robert. @ 213.217.0.59:61836 (213.217.0.59:61836) from Steam Net Connection handle #1345043004 (userdata 0)
+Removing Steam Net Connection for 213.217.0.59:61836, handle #1345043004
+Disconnect client 'Robert.' from server: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+L 05/11/2025 - 19:32:54: "Robert.<3><[U:1:1033170349]><CT>" disconnected (reason "NETWORK_DISCONNECT_DISCONNECT_BY_USER")
+L 05/11/2025 - 19:32:54: "Robert.<3><[U:1:1033170349]><CT>" [-192 1696 26] committed suicide with "world"
+Client 3 'Robert.' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+SV:  Dropped client 'Robert.' from server(2): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+L 05/11/2025 - 19:32:54: "Robert.<3><STEAM_ID_PENDING><CT>" left buyzone with [ ]
+266.734375 Long frame (WarmupPeriod): 22.62ms elapsed, 1.22ms sim time, 1 ticks, 17071..17071.
+268.703125 Long frame (WarmupPeriod): 33.16ms elapsed, 32.85ms sim time, 1 ticks, 17197..17197.
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 5 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+L 05/11/2025 - 19:33:03: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 05/11/2025 - 19:33:04: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 05/11/2025 - 19:33:04: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing u[19:33:04.477] CSSharp: CGameSystem::Shutdown
+ser config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code null

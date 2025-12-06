@@ -1,0 +1,69 @@
+19:15:05 [INFO] (plugin:Managin plugin) Сервер уведомлен о смене карты
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+0  200-300     300+
+                    19802        1        0        0        0        0        0        0        0
+                   100.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+                9ms   10ms   10ms   10ms   11ms
+            Connection quality histogram: (70 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     63      7      0      0      0      0      0      0      0
+                  90.0%  10.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%  100%   99%   99%
+            Latency variance histogram: (21247 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   21102     110      20       7       7       1
+                   99.3%    0.5%    0.1%    0.0%    0.0%    0.0%
+    
+[#765215064 UDP steamid:76561198993436077@194.32.230.173:63392 'Robert.'] closed by app, linger requested but not needed (2039) NETWORK_DISCONNECT_KICKED
+Removing Steam Net Connection for 194.32.230.173:63392, handle #765215064
+365.406250 Long frame (client_disconnected): 26.45ms elapsed, 5.08ms sim time, 1 ticks, 23386..23386.
+365.671875 Long frame (client_disconnected): 35.15ms elapsed, 1.94ms sim time, 1 ticks, 23403..23403.
+Setting shared equipment for 1220352153
+Equipping 0 in slot 15 for team 3
+Setting shared equipment for 1033170349
+Equipping 0 in slot 6 for team 2
+Setting shared equipment for 1033170349
+Equipping 0 in slot 6 for team 3
+366.281250 UNEXPECTED LONG FRAME DETECTED: 20.42ms elapsed, 4.47ms sim time, 1 ticks, 23442..23442.  (Last amnesty was 'client_disconnected', 0.32s ago)
+367.781250 UNEXPECTED LONG FRAME DETECTED: 17.14ms elapsed, 16.79ms sim time, 1 ticks, 23538..23538.  (Last amnesty was 'client_disconnected', 1.81s ago)
+367.859375 UNEXPECTED LONG FRAME DETECTED: 30.97ms elapsed, 30.64ms sim time, 1 ticks, 23543..23543.  (Last amnesty was 'client_disconnected', 1.91s ago)
+368.390625 UNEXPECTED LONG FRAME DETECTED: 22.27ms elapsed, 21.92ms sim time, 1 ticks, 23577..23577.  (Last amnesty was 'client_disconnected', 2.43s ago)
+368.484375 UNEXPECTED LONG FRAME DETECTED: 21.40ms elapsed, 1.42ms sim time, 1 ticks, 23583..23583.  (Last amnesty was 'client_disconnected', 2.53s ago)
+Server asked to sleep for 13.615ms, but plat time advanced by 10.922ms.  (We woke up 2.693ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "692_aim_deagle_bench.dem":
+	Recording time 364.2,
+	Size 13657699 (585 per tick).
+	Animation data size 1602728 (68 per tick).
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+Work thread 'CJobMgr::m_WorkThreadPool:1' is marked exited, but we could not immediately join prior to deleting -- proceeding without join
+CSource2Server::GameServerSteamAPIDeactivated()
+L 09/13/2025 - 19:15:07: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown un[19:15:07.802] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

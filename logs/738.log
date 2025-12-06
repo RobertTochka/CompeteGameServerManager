@@ -1,0 +1,59 @@
+22:27:37 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[Tick 20596]['ИС' empty starved x4=62.5ms ping=11ms, loss in/out = 3.75%/3.75%] generating substitute command 19463 from 19463
+[Tick 20601]['ИС' empty starved x8=125.0ms ping=11ms, loss in/out = 2.81%/2.81%] LATE Recv usercmd 19461.  Margin: 10.2ms net +-3 queue =-36.7 total
+[Tick 20601]['ИС' empty starved x8=125.0ms ping=11ms, loss in/out = 2.81%/2.81%] LATE Recv usercmd 19462.  Margin: 10.2ms net +-2 queue =-21.1 total
+[Tick 20601]['ИС' empty starved x8=125.0ms ping=11ms, loss in/out = 2.81%/2.81%] LATE Recv usercmd 19463.  Margin: 10.2ms net +-1 queue = -5.5 total
+[Tick 20603]['ИС' depth=5 (19468..19472) ping=11ms, loss in/out = 2.81%/2.81%] CQ bloat: removed 2, max: 4, 1 ticks this frame
+[Tick 20604]['ИС' depth=5 (19472..19476) ping=11ms, loss in/out = 2.81%/2.81%] CQ bloat: removed 3, max: 4, 1 ticks this frame
+[Tick 20605]['ИС' depth=5 (19474..19478) ping=11ms, loss in/out = 2.81%/2.81%] CQ bloat: removed 1, max: 4, 1 ticks this frame
+[#692595235 UDP steamid:76561198874435663@95.32.20.184:1307 'ИС'] closed by peer (1002): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+[Tick 20615]['ИС' empty starved x4=62.5ms ping=11ms, loss in/out = 2.81%/2.81%] generating substitute command 19483 from 19483
+Steam Net connection #692595235 UDP steamid:76561198874435663@95.32.20.184:1307 'ИС' closed by peer, reason 1002: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Netchan 'ИС' closed unexpectedly: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+CloseSteamNetConnection handle #692595235 (userdata 0)
+Disassociating NetChan ИС @ 95.32.20.184:1307 (95.32.20.184:1307) from Steam Net Connection handle #692595235 (userdata 0)
+Removing Steam Net Connection for 95.32.20.184:1307, handle #692595235
+Disconnect client 'ИС' from server: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+L 09/20/2025 - 22:27:36: "ИС<2><[U:1:914169935]><TERRORIST>" disconnected (reason "NETWORK_DISCONNECT_DISCONNECT_BY_USER")
+L 09/20/2025 - 22:27:36: "ИС<2><[U:1:914169935]><TERRORIST>" [135 -394 103] committed suicide with "world"
+L 09/20/2025 - 22:27:36: World triggered "SFUI_Notice_Round_Draw" (CT "9") (T "3")
+L 09/20/2025 - 22:27:36: Team "CT" scored "9" with "2" players
+L 09/20/2025 - 22:27:36: Team "TERRORIST" scored "3" with "2" players
+L 09/20/2025 - 22:27:36: MatchStatus: Team "CT" is unset.
+L 09/20/2025 - 22:27:36: MatchStatus: Team "TERRORIST" is unset.
+L 09/20/2025 - 22:27:36: MatchStatus: Score: 9:3 on map "awp1v1" RoundsPlayed: 12
+L 09/20/2025 - 22:27:36: World triggered "Round_End"
+Client 2 'ИС' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+SV:  Dropped client 'ИС' from server(2): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+322.140625 Long frame (RoundOver): 27.94ms elapsed, 27.65ms sim time, 1 ticks, 20617..20617.
+L 09/20/2025 - 22:27:36: Match pause is enabled - mp_pause_match
+Server asked to sleep for 13.043ms, but plat time advanced by 10.553ms.  (We woke up 2.490ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "738_awp1v1.dem":
+	Recording time 321.3,
+	Size 11377207 (553 per tick).
+	Animation data size 1382641 (67 per tick).
+L 09/20/2025 - 22:27:37: "SourceTV<1><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 09/20/2025 - 22:27:38: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopD[22:27:38.628] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

@@ -1,0 +1,77 @@
+Проверка на инициализацию True
+Проверка на инициализацию True
+21:38:11 [INFO] (plugin:Managin plugin) Сервер уведомлен о смене карты
+Проверка на инициализацию True
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[21:38:13.068] CSSharp: CGameSystem::Shutdown
+CONNECT_DISCONNECT_BY_USER")
+L 04/30/2025 - 21:37:46: "QDAST<4><[U:1:1220352153]><TERRORIST>" triggered "Dropped_The_Bomb"
+L 04/30/2025 - 21:37:46: "QDAST<4><[U:1:1220352153]><TERRORIST>" [72 -1636 -168] committed suicide with "world"
+Client 4 'QDAST' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+SV:  Dropped client 'QDAST' from server(2): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+1196.484375 UNEXPECTED LONG FRAME DETECTED: 20.87ms elapsed, 1.84ms sim time, 1 ticks, 76575..76575.  (Last amnesty was 'client_disconnected', 2.49s ago)
+Certificate expires in 47h39m at 1746209870 (current time 1746038271), will renew in 45h39m
+1208.312500 UNEXPECTED LONG FRAME DETECTED: 21.46ms elapsed, 2.00ms sim time, 1 ticks, 77332..77332.
+1208.859375 UNEXPECTED LONG FRAME DETECTED: 18.46ms elapsed, 18.07ms sim time, 1 ticks, 77367..77367.
+SourceTV kicked by Console (NETWORK_DISCONNECT_KICKED)
+L 04/30/2025 - 21:38:06: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_KICKED")
+1213.703125 Long frame (client_disconnected): 23.21ms elapsed, 1.70ms sim time, 1 ticks, 77677..77677.
+1218.593750 UNEXPECTED LONG FRAME DETECTED: 16.05ms elapsed, 15.71ms sim time, 1 ticks, 77990..77990.  (Last amnesty was 'client_disconnected', 4.45s ago)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 5 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "111_de_mirage.dem":
+	Recording time 1212.3,
+	Size 41442378 (534 per tick).
+	Animation data size 10442792 (134 per tick).
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 04/30/2025 - 21:38:12: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 04/30/2025 - 21:38:12: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+Requested non-existent write path USRLOCAL!
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code null

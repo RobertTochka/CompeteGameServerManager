@@ -1,0 +1,74 @@
+19:25:39 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+19:25:41 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из @event: 0
+19:25:41 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из UserId: 0
+19:25:41 [WARN] (plugin:Managin plugin) Не удалось получить SteamID при дисконнекте
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+<TERRORIST>" money change 4050+1400 = $5450 (tracked)
+Client 0 'Robert.' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+SV:  Dropped client 'Robert.' from server(29): NETWORK_DISCONNECT_TIMEDOUT
+L 10/12/2025 - 19:25:39: "Robert.<0><STEAM_ID_PENDING><TERRORIST>" left buyzone with [ ]
+[#2424804716 UDP steamid:76561198794459638@95.32.10.24:1331 'kamilaxaip'] 20 reply timeouts, last recv 10950.0ms ago.  Sending keepalive.
+[#2424804716 UDP steamid:76561198794459638@95.32.10.24:1331 'kamilaxaip'] Timed out.  11091.8ms since last recv, 10002.8ms since timeout started, 20 consecutive failures
+[#2424804716 UDP steamid:76561198794459638@95.32.10.24:1331 'kamilaxaip'] problem detected locally (5003): Connection dropped
+Steam Net connection #2424804716 UDP steamid:76561198794459638@95.32.10.24:1331 'kamilaxaip' problem detected locally, reason 5003: Connection dropped
+Netchan 'kamilaxaip' closed unexpectedly: Connection dropped
+CloseSteamNetConnection handle #2424804716 (userdata 2)
+Disassociating NetChan kamilaxaip @ 95.32.10.24:1331 (95.32.10.24:1331) from Steam Net Connection handle #2424804716 (userdata 2)
+Removing Steam Net Connection for 95.32.10.24:1331, handle #2424804716
+Disconnect client 'kamilaxaip' from server: NETWORK_DISCONNECT_TIMEDOUT
+L 10/12/2025 - 19:25:39: "kamilaxaip<5><[U:1:834193910]><CT>" disconnected (reason "NETWORK_DISCONNECT_TIMEDOUT")
+L 10/12/2025 - 19:25:39: "kamilaxaip<5><[U:1:834193910]><CT>" [2584 -504 -352] committed suicide with "world"
+Client 5 'kamilaxaip' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+SV:  Dropped client 'kamilaxaip' from server(29): NETWORK_DISCONNECT_TIMEDOUT
+L 10/12/2025 - 19:25:39: "kamilaxaip<5><STEAM_ID_PENDING><CT>" left buyzone with [ ]
+187.968750 Long frame (FreezePeriod): 24.82ms elapsed, 24.51ms sim time, 1 ticks, 12030..12030.
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "809_de_nuke.dem":
+	Recording time 186.8,
+	Size 6742004 (563 per tick).
+	Animation data size 566166 (47 per tick).
+L 10/12/2025 - 19:25:41: "SourceTV<1><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 10/12/2025 - 19:25:42: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 10/12/2025 - 19:25:42: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg[19:25:42.598] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

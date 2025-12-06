@@ -1,0 +1,78 @@
+17:55:17 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+17:55:19 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из @event: 0
+17:55:19 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из UserId: 0
+17:55:19 [WARN] (plugin:Managin plugin) Не удалось получить SteamID при дисконнекте
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[17:55:20.775] CSSharp: CGameSystem::Shutdown
+[#3675647221 UDP steamid:76561198993436077@193.228.130.129:58011 'Robert.'] closed by peer (1002): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Steam Net connection #3675647221 UDP steamid:76561198993436077@193.228.130.129:58011 'Robert.' closed by peer, reason 1002: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Netchan 'Robert.' closed unexpectedly: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+CloseSteamNetConnection handle #3675647221 (userdata 1)
+Disassociating NetChan Robert. @ 193.228.130.129:58011 (193.228.130.129:58011) from Steam Net Connection handle #3675647221 (userdata 1)
+Removing Steam Net Connection for 193.228.130.129:58011, handle #3675647221
+Disconnect client 'Robert.' from server: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+L 10/09/2025 - 17:55:17: "Robert.<4><[U:1:1033170349]><CT>" disconnected (reason "NETWORK_DISCONNECT_DISCONNECT_BY_USER")
+L 10/09/2025 - 17:55:17: "Robert.<4><[U:1:1033170349]><CT>" [66 -931 -308] committed suicide with "world"
+L 10/09/2025 - 17:55:17: World triggered "SFUI_Notice_Round_Draw" (CT "8") (T "0")
+L 10/09/2025 - 17:55:17: Team "CT" scored "8" with "1" players
+L 10/09/2025 - 17:55:17: Team "TERRORIST" scored "0" with "1" players
+L 10/09/2025 - 17:55:17: MatchStatus: Team "CT" is unset.
+L 10/09/2025 - 17:55:17: MatchStatus: Team "TERRORIST" is unset.
+L 10/09/2025 - 17:55:17: MatchStatus: Score: 8:0 on map "awp_lego_2" RoundsPlayed: 8
+L 10/09/2025 - 17:55:17: World triggered "Round_End"
+Client 4 'Robert.' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+SV:  Dropped client 'Robert.' from server(2): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+157.484375 Long frame (FreezePeriod): 35.19ms elapsed, 34.76ms sim time, 1 ticks, 10079..10079.
+Server asked to sleep for 11.043ms, but plat time advanced by 9.475ms.  (We woke up 1.568ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "802_awp_lego_2.dem":
+	Recording time 156.3,
+	Size 5606650 (560 per tick).
+	Animation data size 758722 (75 per tick).
+L 10/09/2025 - 17:55:19: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 10/09/2025 - 17:55:20: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 10/09/2025 - 17:55:20: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+Requested non-existent write path USRLOCAL!
+MainLoop returning
+CSharedEdictChangeInfo high water mark 503
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type mana
+Process exited with code null

@@ -1,0 +1,118 @@
+g distribution:
+                5th   50th   75th   95th   98th
+               17ms   17ms   18ms   24ms   33ms
+            Connection quality histogram: (66 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     62      4      0      0      0      0      0      0      0
+                  93.9%   6.1%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%  100%   99%   99%
+            Latency variance histogram: (20241 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   15559    1200    1771     998     510     203
+                   76.9%    5.9%    8.7%    4.9%    2.5%    1.0%
+        Rate stats received from remote host 11.0s ago:
+            Sent:  64.1 pkts/sec  16.7 K/sec
+            Recv:  63.9 pkts/sec  10.4 K/sec
+            Ping:17ms    Max latency variance: 35.9ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        Lifetime stats received from remote host 91.7s ago:
+            Totals
+                Sent:     14,402 pkts       3,183,616 bytes
+                Recv:     12,569 pkts       2,212,864 bytes
+                Recv w seq:     12,567 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (8289 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                     7931      331       24        3        0        0        0        0        0
+                    95.7%     4.0%     0.3%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               17ms   17ms   18ms   25ms   34ms
+            Connection quality histogram: (43 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     43      0      0      0      0      0      0      0      0
+                 100.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th
+              100%  100%  100%
+            Latency variance histogram: (12514 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                    9504     894    1155     473     409      79
+                   75.9%    7.1%    9.2%    3.8%    3.3%    0.6%
+    
+[#1742358390 UDP steamid:76561199180617881@95.32.218.48:1655 '[DM]QDAST'] closed by app, linger requested but not needed (2158) NETWORK_DISCONNECT_KICKED_IDLE
+Removing Steam Net Connection for 95.32.218.48:1655, handle #1742358390
+423.062500 UNEXPECTED LONG FRAME DETECTED: 21.38ms elapsed, 0.09ms sim time, 1 ticks, 27076..27076.
+Framerate spike report
+FrameTotal:    0.68ms, tolerance:    2.14ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.31ms   45.04%   21.53ms  Unaccounted
+  0.12ms   17.12%    0.12ms  Server Simulation
+  0.12ms   17.07%    0.12ms  Server LateWake
+  0.05ms    7.00%    0.11ms  Frame Boundary
+  0.03ms    4.79%    0.03ms  Client Input/Output
+  0.02ms    3.09%    0.03ms  EventFrameBoundary_t
+  0.02ms    3.05%    0.02ms  Client Rendering
+  0.01ms    0.91%    0.01ms  GraphicsMisc
+  0.00ms    0.73%    0.00ms  Jobs/Coroutines
+  0.00ms    0.42%    0.00ms  Present_RenderDevice
+  0.00ms    0.26%    0.00ms  Server Physics
+
+SIGTERM received while server hibernating.
+CHostStateMgr::QueueNewRequest( Quitting, 3 )
+HostStateRequest::Start(HSR_QUIT)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnG[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+roupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+} Dispatched EventAppShutdown_t
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code 0

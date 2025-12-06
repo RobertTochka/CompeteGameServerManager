@@ -1,0 +1,95 @@
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+s    0.41%    0.09ms  HLTV
+
+764.859375 UNEXPECTED LONG FRAME DETECTED: 25.06ms elapsed, 24.72ms sim time, 1 ticks, 48951..48951.  (Last amnesty was 'FrameRateSpikeDump', 2.37s ago)
+Framerate spike report
+FrameTotal:   25.22ms, tolerance:    2.51ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+ 21.53ms   85.35%   21.53ms  NPCs
+  0.65ms    2.59%    1.08ms  UserCommands
+  0.63ms    2.52%    0.86ms  Server Animation
+  0.41ms    1.64%    0.41ms  Server PackEntities
+  0.34ms    1.33%    0.34ms  HLTV
+  0.32ms    1.27%    0.32ms  Animation
+  0.21ms    0.85%   24.75ms  Server Simulation
+  0.21ms    0.82%   23.61ms  Server Game
+  0.16ms    0.63%    0.16ms  Server LateWake
+  0.15ms    0.59%   25.06ms  Unaccounted
+  0.10ms    0.38%    0.10ms  Server CheckTransmit
+
+766.093750 UNEXPECTED LONG FRAME DETECTED: 20.41ms elapsed, 20.17ms sim time, 1 ticks, 49030..49030.  (Last amnesty was 'FrameRateSpikeDump', 0.47s ago)
+Framerate spike report
+FrameTotal:   20.54ms, tolerance:    2.04ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+ 17.77ms   86.51%   17.77ms  NPCs
+  0.61ms    2.96%    0.96ms  UserCommands
+  0.52ms    2.52%    0.69ms  Server Animation
+  0.26ms    1.27%    0.26ms  Animation
+  0.26ms    1.27%    0.26ms  Server PackEntities
+  0.17ms    0.81%   19.53ms  Server Game
+  0.17ms    0.81%   20.19ms  Server Simulation
+  0.12ms    0.60%    0.12ms  Server LateWake
+  0.11ms    0.53%   20.42ms  Unaccounted
+  0.11ms    0.52%    0.11ms  HLTV
+  0.08ms    0.38%    0.08ms  Server CheckTransmit
+
+766.468750 Long frame (FrameRateSpikeDump): 29.10ms elapsed, 28.61ms sim time, 1 ticks, 49054..49054.
+Server asked to sleep for 11.112ms, but plat time advanced by 7.635ms.  (We woke up 3.478ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+767.171875 UNEXPECTED LONG FRAME DETECTED: 21.26ms elapsed, 9.04ms sim time, 1 ticks, 49099..49099.  (Last amnesty was 'FrameRateSpikeDump', 0.30s ago)
+Framerate spike report
+FrameTotal:   10.31ms, tolerance:    2.13ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  4.03ms   39.09%    4.03ms  NPCs
+  1.25ms   12.16%    1.25ms  HLTV
+  0.86ms    8.33%    1.09ms  Server Animation
+  0.69ms    6.69%    1.12ms  UserCommands
+  0.62ms    6.00%    9.07ms  Server Simulation
+  0.57ms    5.52%    0.57ms  Server PackEntities
+  0.41ms    3.93%    0.80ms  Frame Boundary
+  0.32ms    3.15%    0.32ms  Animation
+  0.31ms    3.05%    0.36ms  Client Rendering
+  0.26ms    2.53%    6.49ms  Server Game
+  0.22ms    2.16%    0.22ms  Client Input/Output
+
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "828_de_nuke.dem":
+	Recording time 766.0,
+	Size 34906184 (712 per tick).
+	Animation data size 3827775 (78 per tick).
+L 10/16/2025 - 21:14:03: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 10/16/2025 - 21:14:03: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::Loo[21:14:04.171] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

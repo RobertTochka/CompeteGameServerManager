@@ -1,0 +1,75 @@
+18:28:53 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[18:28:54.700] CSSharp: CGameSystem::Shutdown
+57.
+207.859375 Long frame (WarmupPeriod): 35.99ms elapsed, 2.00ms sim time, 1 ticks, 13303..13303.
+209.031250 Long frame (WarmupPeriod): 39.84ms elapsed, 39.45ms sim time, 1 ticks, 13378..13378.
+209.203125 Long frame (WarmupPeriod): 26.19ms elapsed, 25.83ms sim time, 1 ticks, 13389..13389.
+210.546875 Long frame (WarmupPeriod): 22.14ms elapsed, 21.72ms sim time, 1 ticks, 13475..13475.
+214.109375 Long frame (WarmupPeriod): 34.26ms elapsed, 2.24ms sim time, 1 ticks, 13703..13703.
+216.046875 Long frame (WarmupPeriod): 19.61ms elapsed, 19.23ms sim time, 1 ticks, 13827..13827.
+219.515625 Long frame (WarmupPeriod): 38.96ms elapsed, 2.06ms sim time, 1 ticks, 14049..14049.
+219.781250 Long frame (WarmupPeriod): 26.63ms elapsed, 26.18ms sim time, 1 ticks, 14066..14066.
+222.796875 Long frame (WarmupPeriod): 17.02ms elapsed, 16.65ms sim time, 1 ticks, 14259..14259.
+223.062500 Long frame (WarmupPeriod): 23.25ms elapsed, 22.87ms sim time, 1 ticks, 14276..14276.
+226.421875 Long frame (WarmupPeriod): 33.89ms elapsed, 2.07ms sim time, 1 ticks, 14491..14491.
+264.734375 Long frame (WarmupPeriod): 18.80ms elapsed, 18.30ms sim time, 1 ticks, 16943..16943.
+265.234375 Long frame (WarmupPeriod): 24.44ms elapsed, 24.06ms sim time, 1 ticks, 16975..16975.
+266.484375 Long frame (WarmupPeriod): 27.04ms elapsed, 1.77ms sim time, 1 ticks, 17055..17055.
+266.781250 Long frame (WarmupPeriod): 20.99ms elapsed, 20.65ms sim time, 1 ticks, 17074..17074.
+268.171875 Long frame (WarmupPeriod): 69.83ms elapsed, 69.48ms sim time, 1 ticks, 17163..17163.
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 5 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+L 04/26/2025 - 18:28:54: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 04/26/2025 - 18:28:54: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 04/26/2025 - 18:28:54: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+Requested non-existent write path USRLOCAL!
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code null

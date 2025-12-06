@@ -1,0 +1,76 @@
+20:57:20 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+ORK_DISCONNECT_KICKED)
+L 10/24/2025 - 20:57:20: "Lieutenant<8><BOT><CT>" disconnected (reason "NETWORK_DISCONNECT_KICKED")
+L 10/24/2025 - 20:57:20: "Rex<10><BOT><TERRORIST>" money change 450+300 = $750 (tracked)
+Rex kicked by Console (NETWORK_DISCONNECT_KICKED)
+L 10/24/2025 - 20:57:20: "Rex<9><BOT><TERRORIST>" disconnected (reason "NETWORK_DISCONNECT_KICKED")
+L 10/24/2025 - 20:57:20: "Seal<11><BOT><CT>" money change 850+600 = $1450 (tracked)
+L 10/24/2025 - 20:57:20: Team "CT" triggered "SFUI_Notice_CTs_Win" (CT "1") (T "2")
+L 10/24/2025 - 20:57:20: Team "CT" scored "1" with "3" players
+L 10/24/2025 - 20:57:20: Team "TERRORIST" scored "2" with "6" players
+L 10/24/2025 - 20:57:20: MatchStatus: Team "CT" is unset.
+L 10/24/2025 - 20:57:20: MatchStatus: Team "TERRORIST" is unset.
+L 10/24/2025 - 20:57:20: MatchStatus: Score: 1:2 on map "de_nuke" RoundsPlayed: 3
+L 10/24/2025 - 20:57:20: World triggered "Round_End"
+L 10/24/2025 - 20:57:20: "AlphaPisos<5><STEAM_ID_PENDING><CT>" money change 5450+3250 = $8700 (tracked)
+L 10/24/2025 - 20:57:20: "ИС<6><STEAM_ID_PENDING><CT>" money change 5150+3250 = $8400 (tracked)
+L 10/24/2025 - 20:57:20: "Seal<11><BOT><CT>" money change 1450+3250 = $4700 (tracked)
+L 10/24/2025 - 20:57:20: "Robert.<4><STEAM_ID_PENDING><TERRORIST>" money change 10300+1400 = $11700 (tracked)
+L 10/24/2025 - 20:57:20: "kamilaxaip<7><STEAM_ID_PENDING><TERRORIST>" money change 7600+1400 = $9000 (tracked)
+L 10/24/2025 - 20:57:20: "Rex<10><BOT><TERRORIST>" money change 750+1400 = $2150 (tracked)
+Seal kicked by Console (NETWORK_DISCONNECT_KICKED)
+L 10/24/2025 - 20:57:20: "Seal<10><BOT><CT>" disconnected (reason "NETWORK_DISCONNECT_KICKED")
+464.515625 Long frame (RoundOver): 53.98ms elapsed, 52.92ms sim time, 6 ticks, 29724..29729.
+Server asked to sleep for 11.588ms, but plat time advanced by 0.468ms.  (We woke up 11.119ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "834_de_nuke.dem":
+	Recording time 357.2,
+	Size 14632390 (639 per tick).
+	Animation data size 1221189 (53 per tick).
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 10/24/2025 - 20:57:22: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 13 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 13 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 10/24/2025 - 20:57:22: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Requested non-exi[20:57:22.580] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

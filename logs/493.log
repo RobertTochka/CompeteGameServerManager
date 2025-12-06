@@ -1,0 +1,68 @@
+ found "tools_preview"
+Model models/props/crates/csgo_drop_crate_revolver.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_gamma.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_chroma3.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_24.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_29.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_28.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_27.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_26.vmdl: sequence/animation name collision found "tools_preview"
+SV:  Spawn Server: workshop/3322402053/maps/aim_kingdom
+CSource2Server::ApplyGameSettings game settings payload received:
+  ::ExecGameTypeCfg {
+    map {
+      mapname workshop/3322402053/maps/aim_kingdom
+    }
+    launchoptions {
+      levelname workshop/3322402053/maps/aim_kingdom
+      mode dedicated
+      loadmap int( 1 = 0x1 )
+      changelevel int( 1 = 0x1 )
+      map workshop/3322402053/maps/aim_kingdom
+      mapgroup 
+      requires_attr 
+      requires_attr_value int( -1 = 0xFFFFFFFF )
+      requires_attr_reward 
+      reward_drop_list int( -1 = 0xFFFFFFFF )
+      numSlots int( 10 = 0xA )
+      c_game_type int( 0 = 0x0 )
+      c_game_mode int( 1 = 0x1 )
+      default_game_type int( -1 = 0xFFFFFFFF )
+      default_game_mode int( -1 = 0xFFFFFFFF )
+      ct_arms 
+      t_arms 
+    }
+  }
+CNetworkGameServerBase::SetServerState (ss_waitingforgamesessionmanifest -> ss_loading)
+L 07/08/2025 - 18:05:12: Started:  ""
+Steam Net connection #273140794 UDP steamid:76561199180617881@95.32.25.200:1749 '[DM]QDAST' closed by peer, reason 2058: NETWORK_DISCONNECT_CREATE_SERVER_FAILED
+Netchan '[DM]QDAST' closed unexpectedly: NETWORK_DISCONNECT_CREATE_SERVER_FAILED
+CloseSteamNetConnection handle #273140794 (userdata 0)
+Disassociating NetChan [DM]QDAST @ 95.32.25.200:1749 (95.32.25.200:1749) from Steam Net Connection handle #273140794 (userdata 0)
+Removing Steam Net Connection for 95.32.25.200:1749, handle #273140794
+Failed loading resource "maps/workshop/3322402053/maps/aim_kingdom/world.vrman_c" (ERROR_FILEOPEN: File not found)
+WARNING: RESOURCE_TYPE_WORLD resource 'maps/workshop/3322402053/maps/aim_kingdom/world.vwrld' (589C407E647B0835) requested but is not in the system. (Missing from from a manifest?)
+Warning: Error resource loaded for level maps/workshop/3322402053/maps/aim_kingdom/world.vwrld
+SV:  Server shutting down: NETWORK_DISCONNECT_CREATE_SERVER_FAILED (58)
+CNetworkGameServerBase::SetServerState (ss_loading -> ss_dead)
+L 07/08/2025 - 18:05:12: Log file closed
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CHostStateMgr::QueueNewRequest( Idle (console), 6 )
+Switch to loop 'game' failed
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 07/08/2025 - 18:05:12: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+CHostStateMgr::QueueNewRequest( Idle (console), 7 )
+~CServerChangelevelState with non empty m_Clients, failed change level to workshop/3322402053/maps/aim_kingdom!!!
+Discarding queued request 'Idle (console), 6'
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+HostStateRequest::Start(HSR_IDLE):  loop(console) id(7) addons() desc(Idle (console))
+SwitchToLoop console requested:  id [7] addons []
+Host activate: Idle (console)
+Certificate expires in 46h39m at 1752155655 (current time 1751987709), will renew in 44h39m
+Certificate expires in 46h29m at 1752155655 (current time 1751988309), will renew in 44h29m
+Certificate expires in 46h19m at 1752155655 (current time 17

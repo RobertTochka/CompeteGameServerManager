@@ -1,0 +1,66 @@
+16:48:56 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[#2353664596 UDP steamid:76561198993436077@193.228.130.129:65076 'Robert.'] closed by peer (1002): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Steam Net connection #2353664596 UDP steamid:76561198993436077@193.228.130.129:65076 'Robert.' closed by peer, reason 1002: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Netchan 'Robert.' closed unexpectedly: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+CloseSteamNetConnection handle #2353664596 (userdata 0)
+Disassociating NetChan Robert. @ 193.228.130.129:65076 (193.228.130.129:65076) from Steam Net Connection handle #2353664596 (userdata 0)
+SteamNetworkingSockets lock held for 9.9ms.  (Performance warning.)  CloseConnection,SendUDPacket
+This is usually a symptom of a general performance problem such as thread starvation.
+Removing Steam Net Connection for 193.228.130.129:65076, handle #2353664596
+315.015625 Long frame (RoundOver): 15.57ms elapsed, 15.11ms sim time, 1 ticks, 20161..20161.
+Disconnect client 'Robert.' from server: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+L 10/03/2025 - 16:48:55: "Robert.<1><[U:1:1033170349]><TERRORIST>" disconnected (reason "NETWORK_DISCONNECT_DISCONNECT_BY_USER")
+L 10/03/2025 - 16:48:55: "Robert.<1><[U:1:1033170349]><TERRORIST>" [151 -189 1] committed suicide with "world"
+Client 1 'Robert.' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+SV:  Dropped client 'Robert.' from server(2): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+315.031250 Long frame (RoundOver): 125.97ms elapsed, 125.68ms sim time, 1 ticks, 20162..20162.
+315.140625 Long frame (RoundOver): 92.48ms elapsed, 91.67ms sim time, 7 ticks, 20163..20169.
+315.234375 Long frame (RoundOver): 42.25ms elapsed, 41.31ms sim time, 6 ticks, 20170..20175.
+315.296875 Long frame (RoundOver): 42.76ms elapsed, 42.26ms sim time, 2 ticks, 20178..20179.
+315.328125 Long frame (RoundOver): 17.59ms elapsed, 16.65ms sim time, 2 ticks, 20180..20181.
+315.390625 Long frame (RoundOver): 25.48ms elapsed, 23.22ms sim time, 1 ticks, 20185..20185.
+315.421875 Long frame (RoundOver): 45.36ms elapsed, 45.09ms sim time, 2 ticks, 20186..20187.
+315.484375 Long frame (RoundOver): 39.09ms elapsed, 3.78ms sim time, 1 ticks, 20191..20191.
+315.531250 Long frame (RoundOver): 54.03ms elapsed, 53.58ms sim time, 3 ticks, 20192..20194.
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "779_aim_map_cartoon.dem":
+	Recording time 314.5,
+	Size 10645135 (528 per tick).
+	Animation data size 1336579 (66 per tick).
+L 10/03/2025 - 16:48:58: "SourceTV<2><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 10/03/2025 - 16:48:58: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 10/03/2025 - 16:48:58: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching Even[16:48:59.335] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

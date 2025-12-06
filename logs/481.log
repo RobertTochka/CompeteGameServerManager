@@ -1,0 +1,111 @@
+22:32:04 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+Changing map to am_studio
+Changing map to am_studio
+Changing map to am_studio
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+"aim_map" RoundsPlayed: 0
+Unknown command 'mp_restart_game'!
+266.515625 Long frame (DemoStartRecording): 25.65ms elapsed, 8.04ms sim time, 3 ticks, 17055..17057.
+Recording SourceTV replay to 481_aim_map.dem...
+playdemo 481_aim_map.dem
+changelevel am_studio:  invalid map name
+changelevel am_studio:  invalid map name
+changelevel am_studio:  invalid map name
+266.546875 Long frame (FreezePeriod): 30.60ms elapsed, 7.85ms sim time, 2 ticks, 17058..17059.
+changelevel am_studio:  invalid map name
+changelevel am_studio:  invalid map name
+changelevel am_studio:  invalid map name
+changelevel am_studio:  invalid map name
+changelevel am_studio:  invalid map name
+changelevel am_studio:  invalid map name
+changelevel am_studio:  invalid map name
+changelevel am_studio:  invalid map name
+changelevel am_studio:  invalid map name
+changelevel am_studio:  invalid map name
+changelevel am_studio:  invalid map name
+changelevel am_studio:  invalid map name
+changelevel am_studio:  invalid map name
+changelevel am_studio:  invalid map name
+changelevel am_studio:  invalid map name
+changelevel am_studio:  invalid map name
+266.781250 Long frame (FreezePeriod): 20.06ms elapsed, 2.62ms sim time, 1 ticks, 17074..17074.
+changelevel am_studio:  invalid map name
+changelevel am_studio:  invalid map name
+changelevel am_studio:  invalid map name
+changelevel am_studio:  invalid map name
+changelevel am_studio:  invalid map name
+changelevel am_studio:  invalid map name
+266.875000 Long frame (FreezePeriod): 21.10ms elapsed, 10.81ms sim time, 1 ticks, 17080..17080.
+changelevel am_studio:  invalid map name
+changelevel am_studio:  invalid map name
+changelevel am_studio:  invalid map name
+changelevel am_studio:  invalid map name
+changelevel am_studio:  invalid map name
+changelevel am_studio:  invalid map name
+changelevel am_studio:  invalid map name
+changelevel am_studio:  invalid map name
+changelevel am_studio:  invalid map name
+changelevel am_studio:  invalid map name
+changelevel am_studio:  invalid map name
+267.046875 Long frame (FreezePeriod): 40.90ms elapsed, 33.74ms sim time, 1 ticks, 17091..17091.
+changelevel am_studio:  invalid map name
+changelevel am_studio:  invalid map name
+changelevel am_studio:  invalid map name
+changelevel am_studio:  invalid map name
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+267.109375 Long frame (FreezePeriod): 39.36ms elapsed, 2.17ms sim time, 1 ticks, 17095..17095.
+changelevel am_studio:  invalid map name
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "481_aim_map.dem":
+	Recording time 105.6,
+	Size 567918 (83 per tick).
+	Animation data size 6429 (0 per tick).
+L 07/06/2025 - 22:32:04: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 07/06/2025 - 22:32:05: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 07/06/2025 - 22:32:05: [META] Loaded 0 plugins (1 already lo[22:32:05.303] CSSharp: CGameSystem::Shutdown
+aded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+Requested non-existent write path USRLOCAL!
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code null

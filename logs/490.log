@@ -1,0 +1,187 @@
+loat: removed 3, max: 4, 1 ticks this frame
+418.906250 UNEXPECTED LONG FRAME DETECTED: 27.53ms elapsed, 1.52ms sim time, 1 ticks, 26810..26810.
+Framerate spike report
+FrameTotal:    1.95ms, tolerance:    2.75ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.43ms   22.08%    0.43ms  Server Animation
+  0.32ms   16.15%    0.36ms  UserCommands
+  0.22ms   11.47%    0.22ms  NPCs
+  0.19ms    9.57%   27.57ms  Unaccounted
+  0.12ms    6.26%    0.12ms  Server LateWake
+  0.10ms    5.08%    1.54ms  Server Simulation
+  0.09ms    4.38%    0.09ms  Server PackEntities
+  0.08ms    4.21%    0.09ms  Server Physics
+  0.08ms    4.14%    1.25ms  Server Game
+  0.06ms    2.87%    0.06ms  NavMesh
+  0.05ms    2.70%    0.05ms  Server CheckTransmit
+
+[Tick 26828]['[DM]QDAST' depth=5 (12341..12345) ping=17ms, loss in/out = 15.71%/15.71%] CQ bloat: removed 1, max: 4, 1 ticks this frame
+[Tick 27328]['[DM]QDAST' empty starved x4=62.5ms ping=17ms, loss in/out = 8.28%/8.28%] generating substitute command 12840 from 12840
+[Tick 27329]['[DM]QDAST' empty starved x4=62.5ms ping=19ms, loss in/out = 8.28%/8.28%] LATE Recv usercmd 12838.  Margin: 12.1ms net +-3 queue =-34.8 total
+[Tick 27329]['[DM]QDAST' empty starved x4=62.5ms ping=19ms, loss in/out = 8.28%/8.28%] LATE Recv usercmd 12839.  Margin: 11.6ms net +-2 queue =-19.7 total
+[Tick 27329]['[DM]QDAST' empty starved x4=62.5ms ping=19ms, loss in/out = 8.28%/8.28%] LATE Recv usercmd 12840.  Margin: 11.6ms net +-1 queue = -4.1 total
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+Disconnect client '[DM]QDAST' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 2 '[DM]QDAST' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+Server is hibernating
+ResetGameConVarsToDefaults
+CSource2Server::ApplyGameSettings game settings payload received:
+  ::ExecGameTypeCfg {
+    map {
+      mapname aim_map
+    }
+    launchoptions {
+      customgamemode 3084291314
+      levelname aim_map
+      mode dedicated
+      loadmap int( 1 = 0x1 )
+      changelevel int( 1 = 0x1 )
+      map aim_map
+      mapgroup workshop
+      requires_attr 
+      requires_attr_value int( -1 = 0xFFFFFFFF )
+      requires_attr_reward 
+      reward_drop_list int( -1 = 0xFFFFFFFF )
+      numSlots int( 10 = 0xA )
+      c_game_type int( 0 = 0x0 )
+      c_game_mode int( 1 = 0x1 )
+      default_game_type int( -1 = 0xFFFFFFFF )
+      default_game_mode int( -1 = 0xFFFFFFFF )
+      ct_arms 
+      t_arms 
+      maplist {
+         aim_map
+         aim_redline
+         am_studio
+         aim_minecraft
+         am_towers_wf
+         aim_kingdom
+         awp_lego_2
+         pg_1v1
+         am_grass2_d
+      }
+    }
+  }
+CloseSteamNetConnection handle #3259740888 (userdata 0)
+Disassociating NetChan [DM]QDAST @  (unknown) from Steam Net Connection handle #3259740888 (userdata 0)
+Summary of connection [#3259740888 UDP steamid:76561199180617881@95.32.25.200:1561 '[DM]QDAST']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  64.0 pkts/sec   9.6 K/sec
+            Recv:  64.0 pkts/sec  16.4 K/sec
+            Ping:17ms    Max latency variance: 48.0ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:     13,183 pkts       2,257,869 bytes
+                Recv:     14,871 pkts       3,412,568 bytes
+                Recv w seq:     14,870 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:          1 pkts   0.01%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (9302 total samples)
+                     0-25    25-50    50-75   75-100  100[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+-125  125-150  150-200  200-300     300+
+                     8721      353       60       19       20       19       21       24       65
+                    93.8%     3.8%     0.6%     0.2%     0.2%     0.2%     0.2%     0.3%     0.7%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               17ms   17ms   18ms   28ms   55ms
+            Connection quality histogram: (45 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     44      1      0      0      0      0      0      0      0
+                  97.8%   2.2%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th
+              100%  100%  100%
+            Latency variance histogram: (14854 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   10291    1112    1478     790     642     541
+                   69.3%    7.5%   10.0%    5.3%    4.3%    3.6%
+        Rate stats received from remote host 7.9s ago:
+            Sent:  63.7 pkts/sec  16.2 K/sec
+            Recv:  63.7 pkts/sec   9.6 K/sec
+            Ping:16ms    Max latency variance: 120.6ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        Lifetime stats received from remote host 110.3s ago:
+            Totals
+                Sent:      7,828 pkts       1,605,632 bytes
+                Recv:      6,148 pkts       1,094,656 bytes
+                Recv w seq:      6,146 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (3842 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                     3548      167       28       20       11        9       11        7       41
+                    92.3%     4.3%     0.7%     0.5%     0.3%     0.2%     0.3%     0.2%     1.1%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               17ms   17ms   18ms   37ms  126ms
+            Connection quality histogram: (20 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     20      0      0      0      0      0      0      0      0
+                 100.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th
+              100%  100%  100%
+            Latency variance histogram: (6115 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                    3966     405     473     403     749     119
+                   64.9%    6.6%    7.7%    6.6%   12.2%    1.9%
+    
+[#3259740888 UDP steamid:76561199180617881@95.32.25.200:1561 '[DM]QDAST'] closed by app, linger requested but not needed (1001) NETWORK_DISCONNECT_SHUTDOWN
+Removing Steam Net Connection for 95.32.25.200:1561, handle #3259740888
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+[META] Loaded 0 plugins (1 already loaded)
+Host[17:13:20.859] CSSharp: CGameSystem::Shutdown
+ activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code null

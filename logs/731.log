@@ -1,0 +1,74 @@
+21:37:00 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[21:37:02.656] CSSharp: CGameSystem::Shutdown
+[#3149685828 UDP steamid:76561198407538532@5.3.162.141:62636 'AlphaPisos'] closed by peer (1002): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+[Tick 23646]['AlphaPisos' empty starved x4=62.5ms ping=11ms, loss in/out = 1.86%/1.86%] generating substitute command 23222 from 23222
+Steam Net connection #3149685828 UDP steamid:76561198407538532@5.3.162.141:62636 'AlphaPisos' closed by peer, reason 1002: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Netchan 'AlphaPisos' closed unexpectedly: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+CloseSteamNetConnection handle #3149685828 (userdata 0)
+Disassociating NetChan AlphaPisos @ 5.3.162.141:62636 (5.3.162.141:62636) from Steam Net Connection handle #3149685828 (userdata 0)
+Removing Steam Net Connection for 5.3.162.141:62636, handle #3149685828
+Disconnect client 'AlphaPisos' from server: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+L 09/20/2025 - 21:37:00: "AlphaPisos<0><[U:1:447272804]><TERRORIST>" disconnected (reason "NETWORK_DISCONNECT_DISCONNECT_BY_USER")
+"AlphaPisos<0><[U:1:447272804]><TERRORIST>" ChangeTeam() CTMDBG , team 2, req team 0 willSwitch 0, 369.50 
+L 09/20/2025 - 21:37:00: "AlphaPisos<0><[U:1:447272804]>" switched from team <TERRORIST> to <Unassigned>
+Client 0 'AlphaPisos' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+SV:  Dropped client 'AlphaPisos' from server(2): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+369.500000 Long frame (client_disconnected): 38.00ms elapsed, 37.65ms sim time, 1 ticks, 23648..23648.
+L 09/20/2025 - 21:37:00: Match pause is enabled - mp_pause_match
+Server asked to sleep for 12.774ms, but plat time advanced by 2.519ms.  (We woke up 10.256ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "731_aim_map1v1cfg.dem":
+	Recording time 206.1,
+	Size 5221539 (395 per tick).
+	Animation data size 327188 (24 per tick).
+L 09/20/2025 - 21:37:01: "SourceTV<1><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 09/20/2025 - 21:37:02: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 09/20/2025 - 21:37:02: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+Requested non-existent write path USRLOCAL!
+MainLoop returning
+CSharedEdictChangeInfo high water mark 503
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf
+Process exited with code null

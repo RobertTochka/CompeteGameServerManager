@@ -1,0 +1,135 @@
+22:11:36 [INFO] (plugin:Managin plugin) False
+22:11:36 [INFO] (plugin:Managin plugin) False
+22:11:36 [INFO] (plugin:Managin plugin) True
+22:11:36 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из UserId: 0
+22:11:36 [WARN] (plugin:Managin plugin) Не удалось получить SteamID при дисконнекте
+22:11:36 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из @event: 0
+22:11:36 [INFO] (plugin:Managin plugin) Некорректный игрок
+<7><BOT><TERRORIST>" triggered "Got_The_Bomb"
+L 10/29/2025 - 22:11:27: MatchStatus: Team "CT" is unset.
+L 10/29/2025 - 22:11:27: MatchStatus: Team "TERRORIST" is unset.
+L 10/29/2025 - 22:11:27: MatchStatus: Score: 9:4 on map "de_dust2" RoundsPlayed: 13
+667.343750 Long frame (FreezePeriod): 27.87ms elapsed, 27.36ms sim time, 1 ticks, 42710..42710.
+L 10/29/2025 - 22:11:27: "Hugg<9><BOT><CT>" money change 2750-1950 = $800 (tracked) (purchase: weapon_famas)
+L 10/29/2025 - 22:11:27: "Hugg<8><BOT><CT>" picked up "famas"
+L 10/29/2025 - 22:11:27: "Hugg<8><BOT><CT>" purchased "famas"
+L 10/29/2025 - 22:11:27: "Hugg<8><BOT><CT>" picked up "vest"
+L 10/29/2025 - 22:11:27: "Hugg<9><BOT><CT>" money change 800-650 = $150 (tracked) (purchase: item_kevlar)
+L 10/29/2025 - 22:11:27: "Hugg<8><BOT><CT>" purchased "item_kevlar"
+L 10/29/2025 - 22:11:27: "Bank<8><BOT><TERRORIST>" money change 4650-1700 = $2950 (tracked) (purchase: weapon_ssg08)
+L 10/29/2025 - 22:11:27: "Bank<7><BOT><TERRORIST>" picked up "ssg08"
+L 10/29/2025 - 22:11:27: "Bank<7><BOT><TERRORIST>" purchased "ssg08"
+L 10/29/2025 - 22:11:27: "Bank<7><BOT><TERRORIST>" picked up "vesthelm"
+L 10/29/2025 - 22:11:27: "Bank<8><BOT><TERRORIST>" money change 2950-1000 = $1950 (tracked) (purchase: item_assaultsuit)
+L 10/29/2025 - 22:11:27: "Bank<7><BOT><TERRORIST>" purchased "item_assaultsuit"
+L 10/29/2025 - 22:11:27: "Bank<8><BOT><TERRORIST>" money change 1950-50 = $1900 (tracked) (purchase: weapon_decoy)
+L 10/29/2025 - 22:11:27: "Bank<7><BOT><TERRORIST>" picked up "decoy"
+L 10/29/2025 - 22:11:27: "Bank<7><BOT><TERRORIST>" purchased "decoy"
+[#2556843752 UDP steamid:76561198993436077@193.228.130.129:49529 'Robert.'] recv queue overflow 100 messages already queued.
+[#2556843752 UDP steamid:76561198993436077@193.228.130.129:49529 'Robert.'] recv queue overflow 100 messages already queued.
+[#2556843752 UDP steamid:76561198993436077@193.228.130.129:49529 'Robert.'] recv queue overflow 100 messages already queued.
+672.234375 Long frame (FreezePeriod): 3020.09ms elapsed, 3019.55ms sim time, 1 ticks, 43023..43023.
+L 10/29/2025 - 22:11:34: Match pause is disabled - mp_unpause_match
+Netchan queued message new high water mark reached by Robert. at 97 messages
+Netchan queued message new high water mark reached by Robert. at 121 messages
+Netchan queued message new high water mark reached by Robert. at 150 messages
+Netchan queued message new high water mark reached by Robert. at 189 messages
+Netchan queued message new high water mark reached by Robert. at 233 messages
+Netchan queued message new high water mark reached by Robert. at 293 messages
+Netchan queued message new high water mark reached by Robert. at 365 messages
+672.343750 Long frame (FreezePeriod): 15.88ms elapsed, 15.05ms sim time, 7 ticks, 43024..43030.
+[Tick 43032]['Robert.' depth=5 (40067..40071) ping=10ms, loss in/out = 25.46%/25.46%] CQ bloat: removed 93, max: 4, 1 ticks this frame
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 5 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "845_de_dust2.dem":
+	Recording time 650.2,
+	Size 31168784 (749 per tick).
+	Animation data size 4788067 (115 per tick).
+L 10/29/2025 - 22:11:36: "SourceTV<2><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+Disconnect client 'Robert.' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 0 'Robert.' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+CloseSteamNetConnection handle #2556843752 (userdata 1)
+Disassociating NetChan Robert. @  (unknown) from Steam Net Connection handle #2556843752 (userdata 1)
+Summary of connection [#2556843752 UDP steamid:76561198993436077@193.228.130.129:49529 'Robert.']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  34.0 pkts/sec   5.7 K/sec
+            Recv:  63.7 pkts/sec  28.9 K/sec
+            Ping:10ms    Max latency variance: 13.1ms
+            Quality:  100%  (Dropped:0.31%  WeirdSeq:0.00%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:     39,913 pkts      15,427,317 bytes
+                Recv:     42,530 pkts      18,766,523 bytes
+                Recv w seq:     42,529 pkts
+                Dropped   :         95 pkts   0.22%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (37194 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    37085      105        4        0        0        0        0        0        0
+                    99.7%     0.3%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               10ms   11ms   12ms   13ms   14ms
+            Connection quality histogram: (129 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     69     56      4      0      0      0      0      0      0
+                  53.5%  43.4%   3.1%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%   99%   99%   98%
+            Latency variance histogram: (42429 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   39071    1775    1058     206     266      53
+                   92.1%    4.2%    2.5%    0.5%    0.6%    0.1%
+        Rate stats received from remote host 8.3s ago:
+            Sent:  64.3 pkts/sec  26.1 K/sec
+            Recv:  63.7 pkts/sec  22.9 K/sec
+            Ping:10ms    Max latency variance: 6.7ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        Lifetime stats received from remote host 49.0s ago:
+            Totals
+                Sent:     39,488 pkts      17,259,520 bytes
+                Recv:     36,912 pkts      14,152,704 bytes
+                Recv w seq:     36,910 pkts
+                Dropped   :         99 pkts   0.27%
+                OutOfOrder:          1 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (34157 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    34141       14        2        0        0        0        0        0        0
+                   100.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               10ms   11ms   12ms   13ms   14ms
+            Connection quality histogram: (119 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     54     63      2      0      0      0      0      0      0
+                  45.4%  52.9%   1.7%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+               99%   99%   99%   99%
+            Latency variance histogram: (36787 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   33179    2943     647      11       7       0
+                   90.2%    8.0%    1.8%    0.0%    0.0%    0.0%
+    
+[#2556843752 UDP steamid:76561198993436077@193.228.130.129:49529 'Robert.'] closed by app, linger requested but not needed (1001) NETWORK_DISCONNECT_SHUTDOWN
+Removing Steam Net Connection for 193.228.130.129:49529, hand[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[22:11:36.914] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

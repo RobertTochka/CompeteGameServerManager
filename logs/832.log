@@ -1,0 +1,60 @@
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+und_stats",
+L 10/20/2025 - 20:51:24: "round_number" : "12",
+L 10/20/2025 - 20:51:24: "score_t" : "4",
+L 10/20/2025 - 20:51:24: "score_ct" : "7",
+L 10/20/2025 - 20:51:24: "map" : "de_nuke",
+L 10/20/2025 - 20:51:24: "server" : "Counter-Strike 2",
+L 10/20/2025 - 20:51:24: "fields" : "             accountid,   team,  money,  kills, deaths,assists,    dmg,    hsp,    kdr,    adr,    mvp,     ef,     ud,     3k,     4k,     5k,clutchk, firstk,pistolk,sniperk, blindk,  bombk,firedmg,uniquek,  dinks,chickenk"
+L 10/20/2025 - 20:51:24: "players" : {
+L 10/20/2025 - 20:51:24: "player_0" : "                   0,      0,    800,      0,      0,      0,   0.00,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,0.000000,0.000000,      0,      0,      0"
+L 10/20/2025 - 20:51:24: "player_3" : "           914169935,      2,  16000,      3,      3,      0, 300.00, 100.00,   1.00,     27,      0,      0,      0,      1,      0,      0,      0,      0,      3,      0,      0,0.000000,0.000000,      0,      1,      1"
+L 10/20/2025 - 20:51:24: "player_4" : "          1033170349,      2,  16000,      5,      5,      0, 500.00, 100.00,   1.00,     45,      2,      0,      0,      0,      1,      0,      0,      2,      5,      0,      0,0.000000,0.000000,      0,      1,      0"
+L 10/20/2025 - 20:51:24: "player_5" : "           447272804,      3,  16000,      0,      3,      0,   0.00,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,0.000000,0.000000,      0,      0,      0"
+L 10/20/2025 - 20:51:24: "player_6" : "          1790383597,      3,  16000,      0,      4,      0,   0.00,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,0.000000,0.000000,      0,      0,      0"
+L 10/20/2025 - 20:51:24: }}JSON_END
+L 10/20/2025 - 20:51:24: MatchStatus: Team "CT" is unset.
+L 10/20/2025 - 20:51:24: MatchStatus: Team "TERRORIST" is unset.
+L 10/20/2025 - 20:51:24: MatchStatus: Score: 7:4 on map "de_nuke" RoundsPlayed: 11
+1216.046875 Long frame (FreezePeriod): 30.50ms elapsed, 30.22ms sim time, 1 ticks, 77827..77827.
+L 10/20/2025 - 20:51:25: World triggered "Round_Start"
+Server asked to sleep for 14.440ms, but plat time advanced by 9.269ms.  (We woke up 5.171ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "832_de_nuke.dem":
+	Recording time 1233.2,
+	Size 57585105 (729 per tick).
+	Animation data size 9613089 (121 per tick).
+L 10/20/2025 - 20:51:44: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 10/20/2025 - 20:51:44: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removi[20:51:44.878] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

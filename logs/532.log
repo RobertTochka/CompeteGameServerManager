@@ -1,0 +1,122 @@
+/csgo_drop_crate_breakout.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_huntsman.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_32.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_31.vmdl: sequence/animation name collision found "tools_preview"
+Model models/props/crates/csgo_drop_crate_community_30.vmdl: sequence/animation name collision found "tools_preview"
+SV:  Spawn Server: aim_kingdom
+CSource2Server::ApplyGameSettings game settings payload received:
+  ::ExecGameTypeCfg {
+    map {
+      mapname aim_kingdom
+    }
+    launchoptions {
+      customgamemode 3322402053
+      levelname aim_kingdom
+      mode dedicated
+      loadmap int( 1 = 0x1 )
+      changelevel int( 1 = 0x1 )
+      map aim_kingdom
+      mapgroup 
+      requires_attr 
+      requires_attr_value int( -1 = 0xFFFFFFFF )
+      requires_attr_reward 
+      reward_drop_list int( -1 = 0xFFFFFFFF )
+      numSlots int( 10 = 0xA )
+      c_game_type int( 0 = 0x0 )
+      c_game_mode int( 1 = 0x1 )
+      default_game_type int( -1 = 0xFFFFFFFF )
+      default_game_mode int( -1 = 0xFFFFFFFF )
+      ct_arms 
+      t_arms 
+    }
+  }
+CNetworkGameServerBase::SetServerState (ss_waitingforgamesessionmanifest -> ss_loading)
+L 07/08/2025 - 22:57:42: Started:  ""
+Failed to mount world vpk file maps/aim_kingdom.vpk, file could not be found.
+Disconnected from server: NETWORK_DISCONNECT_CLIENT_NO_MAP (aim_kingdom)
+SV:  Server shutting down: NETWORK_DISCONNECT_CLIENT_NO_MAP (64)
+CNetworkGameServerBase::SetServerState (ss_loading -> ss_dead)
+L 07/08/2025 - 22:57:42: Log file closed
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CHostStateMgr::QueueNewRequest( Idle (console), 5 )
+SV:  IGameSystem::LoopActivateAllSystems {
+HO:  IGameSystem::LoopActivateAllSystems {
+HO:  } IGameSystem::LoopActivateAllSystems done
+SV:  } IGameSystem::LoopActivateAllSystems done
+Host activate: Changelevel (aim_kingdom)
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+HostStateRequest::Start(HSR_IDLE):  loop(console) id(5) addons() desc(Idle (console))
+SwitchToLoop console requested:  id [5] addons []
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 07/08/2025 - 22:57:42: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Unmounting addon '3322402053'
+Addon unloaded, unloading sound resources.
+No .vcds loaded or no scenes/scenes.vrman
+ResetBreakpadAppId: Universe is 1 (k_EUniversePublic)
+ResetBreakpadAppId: Setting dedicated server app id: 2347773
+Host activate: Idle (console)
+Certificate expires in 41h46m at 1752155655 (current time 1752005257), will renew in 39h46m
+Certificate expires in 41h36m at 1752155655 (current time 1752005857), will renew in 39h36m
+Certificate expires in 41h26m at 1752155655 (current time 1752006457), will renew in 39h26m
+Certificate expires in 41h16m at 1752155655 (current time 1752007057), will renew in 39h16m
+Certificate expires in 41h06m at 1752155655 (current time 1752007657), will renew in 39h06m
+Certificate expires in 40h56m at 1752155655 (current time 1752008257), will renew in 38h56m
+Certificate expires in 40h46m at 1752155655 (current time 1752008857), will renew in 38h46m
+Certificate expires in 40h36m at 1752155655 (current time 1752009457), will renew in 38h36m
+Certificate expires in 40h26m at 1752155655 (current time 1752010057), will renew in 38h26m
+Certificate expires in 40h16m at 1752155655 (current time 1752010657), will renew in 38h16m
+Certificate expires in 40h06m at 1752155655 (current time 1752011257), will renew in 38h06m
+Certificate expires in 39h56m at 1752155655 (current time 1752011857), will renew in 37h56m
+Certificate expires in 39h46m at 1752155655 (current time 1752012457), will renew in 37h46m
+Certificate expires in 39h36m at 1752155655 (current time 1752013057), will renew in 37h36m
+Certificate expires in 39h26m at 1752155655 (current time 1752013657), will renew in 37h26m
+Certificate expires in 39h16m at 1752155655 (current time 1752014257), will renew in 37h16m
+Certificate expires in 39h06m at 1752155655 (current time 1752014857), will renew in 37h06m
+Certificate expires in 38h56m at 1752155655 (current time 1752015457), will renew in 36h56m
+Certificate expires in 38h46m at 1752155655 (current time 1752016057), will renew in 36h46m
+Certificate expires in 38h36m at 1752155655 (current time 1752016657), will renew in 36h36m
+Certificate expires in 38h26m at 1752155655 (current time 1752017257), will renew in 36h26m
+Certificate expires in 38h16m at 1752155655 (current time 1752017857), will renew in 36h16m
+Certificate expires in 38h06m at 1752155655 (current time 1752018457), will renew in 36h06m
+Certificate expires in 37h56m at 1752155655 (current time 1752019057), will renew in 35h56m
+Certificate expires in 37h46m at 1752155655 (current time 1752019657), will renew in 35h46m
+Certificate expires in 37h36m at 1752155655 (current time 1752020257), will renew in 35h36m
+Certificate expires in 37h26m at 1752155655 (current time 1752020857), will renew in 35h26m
+Certificate expires in 37h16m at 1752155655 (current time 1752021457), will renew in 35h16m
+Certificate expires in 37h06m at 1752155655 (current time 1752022057), will renew in 35h06m
+Certificate expires in 36h56m at 1752155655 (current time 1752022657), will renew in 34h56m
+Certificate expires in 36h46m at 1752155655 (current time 1752023257), will renew in 34h46m
+Certificate expires in 36h36m at 1752155655 (current time 1752023857), will renew in 34h36m
+Certificate expires in 36h26m at 1752155655 (current time 1752024457), will renew in 34h26m
+Certificate expires in 36h16m at 1752155655 (current time 1752025057), will renew in 34h16m
+Certificate expires in 36h06m at 1752155655 (current time 1752025657), will renew in 34h06m
+Certificate expires in 35h56m at 1752155655 (current time 1752026257), will renew in 33h56m
+Certificate expires in 35h46m at 1752155655 (current time 1752026857), will renew in 33h46m
+Certificate expires in 35h36m at 1752155655 (current time 1752027457), will renew in 33h36m
+Certificate expires in 35h26m at 1752155655 (current time 1752028057), will renew in 33h26m
+Certificate expires in 35h16m at 1752155655 (current time 1752028657), will renew in 33h16m
+Certificate expires in 35h06m at 1752155655 (current time 1752029257), will renew in 33h06m
+Certificate expires in 34h56m at 1752155655 (current time 1752029857), will renew in 32h56m
+Certificate expires in 34h46m at 1752155655 (current time 1752030457), will renew in 32h46m
+Certificate expires in 34h36m at 1752155655 (current time 1752031057), will renew in 32h36m
+Certificate expires in 34h26m at 1752155655 (current time 1752031657), will renew in 32h26m
+Certificate expires in 34h16m at 1752155655 (current time 1752032257), will renew in 32h16m
+Certificate expires in 34h06m at 1752155655 (current time 1752032857), will renew in 32h06m
+Certificate expires in 33h56m at 1752155655 (current time 1752033457), will renew in 31h56m
+Certificate expires in 33h46m at 1752155655 (current time 1752034057), will renew in 31h46m
+Certificate expires in 33h36m at 1752155655 (current time 1752034657), will renew in 31h36m
+Certificate expires in 33h26m at 1752155655 (current time 1752035257), will renew in 31h26m
+Certificate expires in 33h16m at 1752155655 (current time 1752035857), will renew in 31h16m
+Certificate expires in 33h06m at 1752155655 (current time 1752036457), will renew in 31h06m
+Certificate expires in 32h56m at 1752155655 (current time 1752037057), will renew in 30h56m
+Certificate expires in 32h46m at 1752155655 (current time 1752037657), will renew in 30h46m
+Certificate expires in 32h36m at 1752155655 (current time 1752038257), will renew 

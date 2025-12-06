@@ -1,0 +1,76 @@
+20:27:20 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+frame (WarmupPeriod): 19.21ms elapsed, 1.96ms sim time, 1 ticks, 4640..4640.
+changelevel am_minecraft:  invalid map name
+changelevel am_minecraft:  invalid map name
+changelevel am_minecraft:  invalid map name
+72.546875 Long frame (WarmupPeriod): 21.26ms elapsed, 1.96ms sim time, 1 ticks, 4643..4643.
+changelevel am_minecraft:  invalid map name
+changelevel am_minecraft:  invalid map name
+changelevel am_minecraft:  invalid map name
+changelevel am_minecraft:  invalid map name
+changelevel am_minecraft:  invalid map name
+changelevel am_minecraft:  invalid map name
+changelevel am_minecraft:  invalid map name
+changelevel am_minecraft:  invalid map name
+changelevel am_minecraft:  invalid map name
+changelevel am_minecraft:  invalid map name
+changelevel am_minecraft:  invalid map name
+changelevel am_minecraft:  invalid map name
+changelevel am_minecraft:  invalid map name
+changelevel am_minecraft:  invalid map name
+[#383598200 UDP steamid:76561199180617881@95.32.46.124:59197 '[DM]QDAST'] closed by peer (1002): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+changelevel am_minecraft:  invalid map name
+changelevel am_minecraft:  invalid map name
+changelevel am_minecraft:  invalid map name
+Steam Net connection #383598200 UDP steamid:76561199180617881@95.32.46.124:59197 '[DM]QDAST' closed by peer, reason 1002: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Netchan '[DM]QDAST' closed unexpectedly: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+CloseSteamNetConnection handle #383598200 (userdata 1)
+Disassociating NetChan [DM]QDAST @ 95.32.46.124:59197 (95.32.46.124:59197) from Steam Net Connection handle #383598200 (userdata 1)
+Removing Steam Net Connection for 95.32.46.124:59197, handle #383598200
+changelevel am_minecraft:  invalid map name
+Disconnect client '[DM]QDAST' from server: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+L 08/28/2025 - 20:27:19: "[DM]QDAST<4><[U:1:1220352153]><CT>" disconnected (reason "NETWORK_DISCONNECT_DISCONNECT_BY_USER")
+L 08/28/2025 - 20:27:19: "[DM]QDAST<4><[U:1:1220352153]><CT>" [2585 -344 -352] committed suicide with "world"
+Client 4 '[DM]QDAST' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+SV:  Dropped client '[DM]QDAST' from server(2): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+L 08/28/2025 - 20:27:19: "[DM]QDAST<4><STEAM_ID_PENDING><CT>" left buyzone with [ ]
+72.828125 Long frame (WarmupPeriod): 26.95ms elapsed, 17.37ms sim time, 1 ticks, 4661..4661.
+changelevel am_minecraft:  invalid map name
+changelevel am_minecraft:  invalid map name
+changelevel am_minecraft:  invalid map name
+72.875000 Long frame (WarmupPeriod): 20.96ms elapsed, 1.40ms sim time, 1 ticks, 4664..4664.
+changelevel am_minecraft:  invalid map name
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 3 )
+HostStateRequest::Start(HSR_QUIT)
+changelevel am_minecraft:  invalid map name
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "636_de_nuke.dem":
+	Recording time 71.6,
+	Size 1750627 (382 per tick).
+	Animation data size 156031 (34 per tick).
+L 08/28/2025 - 20:27:20: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactiva[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[20:27:21.212] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

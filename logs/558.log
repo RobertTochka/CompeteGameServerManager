@@ -1,0 +1,9 @@
+Certificate expires in 47h50m at 1752500791 (current time 1752328591), will renew in 45h50m
+Certificate expires in 47h40m at 1752500791 (current time 1752329191), will renew in 45h40m
+Certificate expires in 47h30m at 1752500791 (current time 1752329791), will renew in 45h30m
+Certificate expires in 47h20m at 1752500791 (current time 1752330391), will renew in 45h20m
+Certificate expires in 47h10m at 1752500791 (current time 1752330991), will renew in 45h10m
+Waited 36.5ms for SteamNetworkingSockets lock
+Certificate expires in 47h00m at 1752500791 (current time 1752331591), will renew in 45h00m
+[#1762939922 UDP steamid:76561198993436077@194.32.230.209:51383] closed by peer (5003): Timed out attempting to connect
+[#1762939922 UDP steamid:76561198993436077@194.32.230.209:51383] We are in state 4 and have been waiting 20.0s to be cleaned up.  Did you forget to call CloseConnection()?

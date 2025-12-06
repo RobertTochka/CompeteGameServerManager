@@ -1,0 +1,77 @@
+22:12:16 [INFO] (plugin:Managin plugin) Сервер уведомлен о смене карты
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+80      11
+                   98.1%    0.4%    0.5%    0.4%    0.5%    0.1%
+        Rate stats received from remote host 17.8s ago:
+            Sent:  64.0 pkts/sec  23.5 K/sec
+            Recv:  65.2 pkts/sec  19.9 K/sec
+            Ping:2ms    Max latency variance: 1.7ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        Lifetime stats received from remote host 18.0s ago:
+            Totals
+                Sent:     15,338 pkts       5,825,536 bytes
+                Recv:     15,264 pkts       3,989,504 bytes
+                Recv w seq:     15,262 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (14783 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    14783        0        0        0        0        0        0        0        0
+                   100.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+                2ms    2ms    3ms    3ms    4ms
+            Connection quality histogram: (47 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     47      0      0      0      0      0      0      0      0
+                 100.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th
+              100%  100%  100%
+            Latency variance histogram: (15257 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   14493     750      14       0       0       0
+                   95.0%    4.9%    0.1%    0.0%    0.0%    0.0%
+    
+[#2738033344 UDP steamid:76561198874435663@46.175.206.19:58961 'ИС'] closed by app, linger requested but not needed (2039) NETWORK_DISCONNECT_KICKED
+Removing Steam Net Connection for 46.175.206.19:58961, handle #2738033344
+259.078125 Long frame (client_disconnected): 24.71ms elapsed, 24.32ms sim time, 1 ticks, 16581..16581.
+260.234375 UNEXPECTED LONG FRAME DETECTED: 24.94ms elapsed, 1.33ms sim time, 1 ticks, 16655..16655.  (Last amnesty was 'client_disconnected', 0.77s ago)
+261.921875 UNEXPECTED LONG FRAME DETECTED: 17.00ms elapsed, 16.67ms sim time, 1 ticks, 16763..16763.  (Last amnesty was 'client_disconnected', 2.45s ago)
+Server asked to sleep for 14.145ms, but plat time advanced by 11.628ms.  (We woke up 2.516ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "894_aim_map_cartoon.dem":
+	Recording time 181.2,
+	Size 6717214 (579 per tick).
+	Animation data size 973189 (83 per tick).
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 11/16/2025 - 22:12:16: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateA[22:12:16.877] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

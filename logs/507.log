@@ -1,0 +1,43 @@
+3..3267) ping=17ms, loss in/out = 29.57%/29.57%] CQ bloat: removed 2, max: 4, 1 ticks this frame
+57.968750 Long frame (WarmupPeriod): 20.54ms elapsed, 1.75ms sim time, 1 ticks, 3710..3710.
+58.109375 Long frame (WarmupPeriod): 18.17ms elapsed, 17.90ms sim time, 1 ticks, 3719..3719.
+[Tick 4009]['[DM]QDAST' depth=5 (3577..3581) ping=17ms, loss in/out = 6.92%/6.92%] CQ bloat: removed 2, max: 4, 1 ticks this frame
+66.796875 Long frame (WarmupPeriod): 23.62ms elapsed, 2.15ms sim time, 1 ticks, 4275..4275.
+[Tick 4329]['[DM]QDAST' depth=5 (3896..3900) ping=17ms, loss in/out = 8.23%/8.23%] CQ bloat: removed 6, max: 4, 1 ticks this frame
+74.531250 Long frame (WarmupPeriod): 22.14ms elapsed, 1.64ms sim time, 1 ticks, 4770..4770.
+79.250000 Long frame (WarmupPeriod): 20.97ms elapsed, 1.68ms sim time, 1 ticks, 5072..5072.
+80.484375 Long frame (WarmupPeriod): 16.20ms elapsed, 15.96ms sim time, 1 ticks, 5151..5151.
+[Tick 5319]['[DM]QDAST' depth=5 (4884..4888) ping=26ms, loss in/out = 7.49%/7.49%] CQ bloat: removed 17, max: 4, 1 ticks this frame
+[Tick 5324]['[DM]QDAST' depth=5 (4891..4895) ping=24ms, loss in/out = 7.49%/7.49%] CQ bloat: removed 2, max: 4, 1 ticks this frame
+[Tick 5346]['[DM]QDAST' depth=5 (4912..4916) ping=18ms, loss in/out = 16.52%/16.52%] CQ bloat: removed 6, max: 4, 1 ticks this frame
+[Tick 5368]['[DM]QDAST' depth=5 (4933..4937) ping=17ms, loss in/out = 21.96%/21.96%] CQ bloat: removed 12, max: 4, 1 ticks this frame
+[Tick 5385]['[DM]QDAST' depth=5 (4951..4955) ping=20ms, loss in/out = 30.73%/30.73%] CQ bloat: removed 3, max: 4, 1 ticks this frame
+84.171875 Long frame (WarmupPeriod): 21.09ms elapsed, 1.60ms sim time, 1 ticks, 5387..5387.
+87.890625 Long frame (WarmupPeriod): 16.09ms elapsed, 15.80ms sim time, 1 ticks, 5625..5625.
+89.453125 Long frame (WarmupPeriod): 38.61ms elapsed, 1.88ms sim time, 1 ticks, 5725..5725.
+90.703125 Long frame (WarmupPeriod): 26.18ms elapsed, 1.82ms sim time, 1 ticks, 5805..5805.
+92.109375 Long frame (WarmupPeriod): 21.66ms elapsed, 1.69ms sim time, 1 ticks, 5895..5895.
+97.984375 Long frame (WarmupPeriod): 17.83ms elapsed, 17.60ms sim time, 1 ticks, 6271..6271.
+103.468750 Long frame (WarmupPeriod): 19.56ms elapsed, 2.04ms sim time, 1 ticks, 6622..6622.
+104.671875 Long frame (WarmupPeriod): 15.80ms elapsed, 15.48ms sim time, 1 ticks, 6699..6699.
+104.890625 Long frame (WarmupPeriod): 18.83ms elapsed, 18.61ms sim time, 1 ticks, 6713..6713.
+111.703125 Long frame (WarmupPeriod): 26.61ms elapsed, 1.42ms sim time, 1 ticks, 7149..7149.
+112.703125 Long frame (WarmupPeriod): 28.35ms elapsed, 1.42ms sim time, 1 ticks, 7213..7213.
+113.531250 Long frame (WarmupPeriod): 18.74ms elapsed, 18.49ms sim time, 1 ticks, 7266..7266.
+114.375000 Long frame (WarmupPeriod): 16.83ms elapsed, 16.47ms sim time, 1 ticks, 7320..7320.
+117.968750 Long frame (WarmupPeriod): 34.91ms elapsed, 1.57ms sim time, 1 ticks, 7550..7550.
+119.984375 Long frame (WarmupPeriod): 16.89ms elapsed, 16.64ms sim time, 1 ticks, 7679..7679.
+Warmup period ended
+"Farlow<1><BOT><CT>" OnPreResetRound => CTMDBG, team 3  will switch 0 122.16 
+"[DM]QDAST<2><[U:1:1220352153]><TERRORIST>" OnPreResetRound => CTMDBG, team 2  will switch 0 122.16 
+Using spawn points configuration 0xEC8CA7DC
+122.156250 Long frame (FreezePeriod): 26.18ms elapsed, 25.95ms sim time, 1 ticks, 7818..7818.
+BeginMatch
+[Tick 7839]['[DM]QDAST' depth=5 (7398..7402) ping=17ms, loss in/out = 1.30%/1.30%] CQ bloat: removed 1, max: 4, 1 ticks this frame
+[Tick 7842]['[DM]QDAST' depth=5 (7403..7407) ping=17ms, loss in/out = 1.30%/1.30%] CQ bloat: removed 2, max: 4, 1 ticks this frame
+[Tick 7843]['[DM]QDAST' depth=5 (7407..7411) ping=17ms, loss in/out = 1.30%/1.30%] CQ bloat: removed 3, max: 4, 1 ticks this frame
+[Tick 7849]['[DM]QDAST' depth=5 (7415..7419) ping=17ms, loss in/out = 1.30%/1.30%] CQ bloat: removed 2, max: 4, 1 ticks this frame
+[Tick 7850]['[DM]QDAST' depth=5 (7418..7422) ping=17ms, loss in/out = 1.30%/1.30%] CQ bloat: removed 2, max: 4, 1 ticks this frame
+125.078125 Long frame (FreezePeriod): 26.23ms elapsed, 1.85ms sim time, 1 ticks, 8005..8005.
+SIGINT received
+Shutdown req

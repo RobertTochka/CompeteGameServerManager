@@ -1,0 +1,75 @@
+18:50:24 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+23: JSON_BEGIN{
+L 08/10/2025 - 18:50:23: "name": "round_stats",
+L 08/10/2025 - 18:50:23: "round_number" : "1",
+L 08/10/2025 - 18:50:23: "score_t" : "0",
+L 08/10/2025 - 18:50:23: "score_ct" : "0",
+L 08/10/2025 - 18:50:23: "map" : "de_nuke",
+L 08/10/2025 - 18:50:23: "server" : "Counter-Strike 2",
+L 08/10/2025 - 18:50:23: "fields" : "             accountid,   team,  money,  kills, deaths,assists,    dmg,    hsp,    kdr,    adr,    mvp,     ef,     ud,     3k,     4k,     5k,clutchk, firstk,pistolk,sniperk, blindk,  bombk,firedmg,uniquek,  dinks,chickenk"
+L 08/10/2025 - 18:50:23: "players" : {
+L 08/10/2025 - 18:50:23: "player_0" : "                   0,      0,  60000,      0,      0,      0,      0,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0"
+L 08/10/2025 - 18:50:23: "player_3" : "          1033170349,      2,  60000,      0,      0,      0,      0,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0"
+L 08/10/2025 - 18:50:23: }}JSON_END
+L 08/10/2025 - 18:50:23: World triggered "Match_Start" on "de_nuke"
+L 08/10/2025 - 18:50:23: MatchStatus: Team "CT" is unset.
+L 08/10/2025 - 18:50:23: MatchStatus: Team "TERRORIST" is unset.
+L 08/10/2025 - 18:50:23: MatchStatus: Score: 0:0 on map "de_nuke" RoundsPlayed: 0
+Unknown command 'mp_restart_game'!
+271.765625 Long frame (FreezePeriod): 26.23ms elapsed, 3.99ms sim time, 3 ticks, 17391..17393.
+Recording SourceTV replay to 593_de_nuke.dem...
+playdemo 593_de_nuke.dem
+Server asked to sleep for 14.284ms, but plat time advanced by 13.723ms.  (We woke up 0.561ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 3 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "593_de_nuke.dem":
+	Recording time 105.2,
+	Size 1357812 (201 per tick).
+	Animation data size 19133 (2 per tick).
+L 08/10/2025 - 18:50:24: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 08/10/2025 - 18:50:24: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+Requested non-existent write path USRLOCAL![18:50:24.569] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

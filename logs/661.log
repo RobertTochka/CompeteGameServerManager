@@ -1,0 +1,84 @@
+22:16:14 [INFO] (plugin:Managin plugin) Сервер уведомлен о смене карты
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+ 1.78%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (20006 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    19984       11        8        1        0        1        0        0        1
+                    99.9%     0.1%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+                9ms   10ms   10ms   10ms   11ms
+            Connection quality histogram: (70 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                      3     11     52      4      0      0      0      0      0
+                   4.3%  15.7%  74.3%   5.7%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+               98%   97%   96%   96%
+            Latency variance histogram: (21003 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   20174     650      67      21      76      15
+                   96.1%    3.1%    0.3%    0.1%    0.4%    0.1%
+    
+[#1928760934 UDP steamid:76561198874435663@45.8.88.247:49315 'ИС'] closed by app, linger requested but not needed (2039) NETWORK_DISCONNECT_KICKED
+Removing Steam Net Connection for 45.8.88.247:49315, handle #1928760934
+Setting shared equipment for 914169935
+Equipping 0 in slot 5 for team 2
+Setting shared equipment for 914169935
+Equipping 0 in slot 8 for team 2
+Setting shared equipment for 914169935
+Equipping 0 in slot 18 for team 2
+Setting shared equipment for 914169935
+Equipping 0 in slot 8 for team 3
+Setting shared equipment for 914169935
+Equipping 0 in slot 18 for team 3
+514.781250 UNEXPECTED LONG FRAME DETECTED: 17.55ms elapsed, 17.29ms sim time, 1 ticks, 32946..32946.  (Last amnesty was 'client_disconnected', 4.44s ago)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "661_aim_redline.dem":
+	Recording time 459.8,
+	Size 15840492 (538 per tick).
+	Animation data size 1632178 (55 per tick).
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 09/01/2025 - 22:16:15: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 09/01/2025 - 22:16:15: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+Requested non-exi[22:16:16.087] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

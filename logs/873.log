@@ -1,0 +1,87 @@
+19:34:18 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из @event: 0
+19:34:18 [INFO] (plugin:Managin plugin) Некорректный игрок
+19:34:18 [INFO] (plugin:Managin plugin) False
+19:34:18 [INFO] (plugin:Managin plugin) False
+19:34:18 [INFO] (plugin:Managin plugin) True
+19:34:18 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из UserId: 0
+19:34:18 [WARN] (plugin:Managin plugin) Не удалось получить SteamID при дисконнекте
+o)
+Framerate spike report
+FrameTotal:   17.39ms, tolerance:    1.72ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+ 13.59ms   78.15%   16.89ms  Server Simulation
+  1.18ms    6.79%    1.18ms  Server CheckTransmit
+  0.88ms    5.04%    0.93ms  Server Animation
+  0.46ms    2.64%    0.60ms  UserCommands
+  0.20ms    1.17%    0.20ms  Server PackEntities
+  0.20ms    1.16%   17.28ms  Unaccounted
+  0.14ms    0.81%    0.15ms  Server Physics
+  0.14ms    0.79%    1.80ms  Server Game
+  0.11ms    0.64%    0.11ms  Server LateWake
+  0.08ms    0.46%    0.08ms  Animation
+  0.07ms    0.37%    0.15ms  Frame Boundary
+
+[Tick 43966]['Robert.' empty starved x1=15.6ms ping=9ms, loss in/out = 0.00%/0.00%] LATE Recv usercmd 28301.  Margin:  7.5ms net +-1 queue = -8.1 total
+Server asked to sleep for 13.169ms, but plat time advanced by 12.739ms.  (We woke up 0.430ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "873_aim_map1v1cfg.dem":
+	Recording time 553.5,
+	Size 10020563 (282 per tick).
+	Animation data size 508238 (14 per tick).
+L 11/13/2025 - 19:34:18: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+Disconnect client 'Robert.' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 3 'Robert.' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+CloseSteamNetConnection handle #937266528 (userdata 0)
+Disassociating NetChan Robert. @  (unknown) from Steam Net Connection handle #937266528 (userdata 0)
+Summary of connection [#937266528 UDP steamid:76561198993436077@194.32.230.151:57571 'Robert.']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  63.4 pkts/sec   8.7 K/sec
+            Recv:  63.2 pkts/sec  16.3 K/sec
+            Ping:9ms    Max latency variance: 4.8ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:     28,832 pkts       5,331,869 bytes
+                Recv:     28,301 pkts       8,449,629 bytes
+                Recv w seq:     28,300 pkts
+                Dropped   :         21 pkts   0.07%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (24623 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    24588       35        0        0        0        0        0        0        0
+                    99.9%     0.1%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+                9ms    9ms    9ms   10ms   11ms
+            Connection quality histogram: (95 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     78     17      0      0      0      0      0      0      0
+                  82.1%  17.9%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%  100%   99%   99%
+            Latency variance histogram: (28233 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   26968     584     288     194     183      16
+                   95.5%    2.1%    1.0%    0.7%    0.6%    0.1%
+        Rate stats received from remote host 11.9s ago:
+            Sent:  64.1 pkts/sec  16.1 K/sec
+          [S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[19:34:18.991] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

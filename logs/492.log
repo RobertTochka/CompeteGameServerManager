@@ -1,0 +1,72 @@
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+2.750000 UNEXPECTED LONG FRAME DETECTED: 26.75ms elapsed, 0.12ms sim time, 1 ticks, 20016..20016.
+323.656250 UNEXPECTED LONG FRAME DETECTED: 26.97ms elapsed, 0.10ms sim time, 1 ticks, 20714..20714.
+326.343750 UNEXPECTED LONG FRAME DETECTED: 27.72ms elapsed, 0.13ms sim time, 1 ticks, 20886..20886.
+328.578125 UNEXPECTED LONG FRAME DETECTED: 21.39ms elapsed, 0.12ms sim time, 1 ticks, 21029..21029.
+330.828125 UNEXPECTED LONG FRAME DETECTED: 24.31ms elapsed, 0.17ms sim time, 1 ticks, 21173..21173.
+337.359375 UNEXPECTED LONG FRAME DETECTED: 19.43ms elapsed, 0.11ms sim time, 1 ticks, 21591..21591.
+342.765625 UNEXPECTED LONG FRAME DETECTED: 21.49ms elapsed, 0.14ms sim time, 1 ticks, 21937..21937.
+343.046875 UNEXPECTED LONG FRAME DETECTED: 36.84ms elapsed, 0.18ms sim time, 1 ticks, 21955..21955.
+348.375000 UNEXPECTED LONG FRAME DETECTED: 22.84ms elapsed, 0.12ms sim time, 1 ticks, 22296..22296.
+354.953125 UNEXPECTED LONG FRAME DETECTED: 24.93ms elapsed, 0.12ms sim time, 1 ticks, 22717..22717.
+361.265625 UNEXPECTED LONG FRAME DETECTED: 20.77ms elapsed, 0.14ms sim time, 1 ticks, 23121..23121.
+377.484375 UNEXPECTED LONG FRAME DETECTED: 20.00ms elapsed, 0.26ms sim time, 1 ticks, 24159..24159.
+380.375000 UNEXPECTED LONG FRAME DETECTED: 20.80ms elapsed, 0.12ms sim time, 1 ticks, 24344..24344.
+390.453125 UNEXPECTED LONG FRAME DETECTED: 30.31ms elapsed, 0.13ms sim time, 1 ticks, 24989..24989.
+391.203125 UNEXPECTED LONG FRAME DETECTED: 28.33ms elapsed, 0.12ms sim time, 1 ticks, 25037..25037.
+393.156250 UNEXPECTED LONG FRAME DETECTED: 30.87ms elapsed, 0.11ms sim time, 1 ticks, 25162..25162.
+393.687500 UNEXPECTED LONG FRAME DETECTED: 45.12ms elapsed, 0.11ms sim time, 1 ticks, 25196..25196.
+396.234375 UNEXPECTED LONG FRAME DETECTED: 41.53ms elapsed, 0.10ms sim time, 1 ticks, 25359..25359.
+403.281250 UNEXPECTED LONG FRAME DETECTED: 27.85ms elapsed, 0.13ms sim time, 1 ticks, 25810..25810.
+417.546875 UNEXPECTED LONG FRAME DETECTED: 36.15ms elapsed, 0.12ms sim time, 1 ticks, 26723..26723.
+420.718750 UNEXPECTED LONG FRAME DETECTED: 20.65ms elapsed, 0.13ms sim time, 1 ticks, 26926..26926.
+421.171875 UNEXPECTED LONG FRAME DETECTED: 26.34ms elapsed, 0.12ms sim time, 1 ticks, 26955..26955.
+421.359375 UNEXPECTED LONG FRAME DETECTED: 23.63ms elapsed, 0.14ms sim time, 1 ticks, 26967..26967.
+426.031250 UNEXPECTED LONG FRAME DETECTED: 27.48ms elapsed, 0.14ms sim time, 1 ticks, 27266..27266.
+430.406250 UNEXPECTED LONG FRAME DETECTED: 26.59ms elapsed, 0.14ms sim time, 1 ticks, 27546..27546.
+435.734375 UNEXPECTED LONG FRAME DETECTED: 35.44ms elapsed, 0.13ms sim time, 1 ticks, 27887..27887.
+SIGTERM received while server hibernating.
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/c[17:36:21.185] CSSharp: CGameSystem::Shutdown
+s2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code null

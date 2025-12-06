@@ -1,0 +1,63 @@
+23:31:56 [INFO] (plugin:Managin plugin) Сервер уведомлен о смене карты
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+1339.031250 UNEXPECTED LONG FRAME DETECTED: 21.61ms elapsed, 1.91ms sim time, 1 ticks, 85698..85698.  (Last amnesty was 'client_disconnected', 2.04s ago)
+1339.296875 UNEXPECTED LONG FRAME DETECTED: 24.20ms elapsed, 1.97ms sim time, 1 ticks, 85715..85715.  (Last amnesty was 'client_disconnected', 2.31s ago)
+1339.390625 UNEXPECTED LONG FRAME DETECTED: 33.90ms elapsed, 1.80ms sim time, 1 ticks, 85721..85721.  (Last amnesty was 'client_disconnected', 2.41s ago)
+1339.437500 UNEXPECTED LONG FRAME DETECTED: 27.78ms elapsed, 27.43ms sim time, 1 ticks, 85724..85724.  (Last amnesty was 'client_disconnected', 2.45s ago)
+1339.484375 UNEXPECTED LONG FRAME DETECTED: 31.67ms elapsed, 31.15ms sim time, 1 ticks, 85727..85727.  (Last amnesty was 'client_disconnected', 2.50s ago)
+1339.515625 UNEXPECTED LONG FRAME DETECTED: 18.53ms elapsed, 18.06ms sim time, 2 ticks, 85728..85729.  (Last amnesty was 'client_disconnected', 2.52s ago)
+1339.671875 UNEXPECTED LONG FRAME DETECTED: 28.04ms elapsed, 8.43ms sim time, 1 ticks, 85739..85739.  (Last amnesty was 'client_disconnected', 2.69s ago)
+1339.718750 UNEXPECTED LONG FRAME DETECTED: 19.75ms elapsed, 3.21ms sim time, 1 ticks, 85742..85742.  (Last amnesty was 'client_disconnected', 2.72s ago)
+1339.765625 UNEXPECTED LONG FRAME DETECTED: 23.21ms elapsed, 1.97ms sim time, 1 ticks, 85745..85745.  (Last amnesty was 'client_disconnected', 2.77s ago)
+1339.812500 UNEXPECTED LONG FRAME DETECTED: 20.31ms elapsed, 2.30ms sim time, 1 ticks, 85748..85748.  (Last amnesty was 'client_disconnected', 2.82s ago)
+1339.843750 UNEXPECTED LONG FRAME DETECTED: 22.82ms elapsed, 0.00ms sim time, 0 ticks, 85750..85750.  (Last amnesty was 'client_disconnected', 2.85s ago)
+1339.875000 UNEXPECTED LONG FRAME DETECTED: 30.58ms elapsed, 29.65ms sim time, 2 ticks, 85751..85752.  (Last amnesty was 'client_disconnected', 2.88s ago)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 6 )
+HostStateRequest::Start(HSR_QUIT)
+1339.906250 UNEXPECTED LONG FRAME DETECTED: 22.79ms elapsed, 5.15ms sim time, 2 ticks, 85753..85754.  (Last amnesty was 'client_disconnected', 2.91s ago)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "780_de_dust2.dem":
+	Recording time 1237.9,
+	Size 80263714 (1013 per tick).
+	Animation data size 10773863 (135 per tick).
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 10/03/2025 - 23:31:57: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 10/03/2025 - 23:31:58: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+[23:31:58.365] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

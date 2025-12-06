@@ -1,0 +1,37 @@
+268.625000 Long frame (WarmupPeriod): 56.74ms elapsed, 56.46ms sim time, 1 ticks, 17192..17192.
+Enforcer kicked by Console (NETWORK_DISCONNECT_KICKED)
+L 09/18/2025 - 19:02:44: "Enforcer<1><BOT><TERRORIST>" disconnected (reason "NETWORK_DISCONNECT_KICKED")
+Rezan kicked by Console (NETWORK_DISCONNECT_KICKED)
+L 09/18/2025 - 19:02:44: "Rezan<2><BOT><CT>" disconnected (reason "NETWORK_DISCONNECT_KICKED")
+"SourceTV<0><BOT><Unassigned>" OnPreResetRound => CTMDBG, team 0  will switch 0 268.62 
+"Enforcer<1><STEAM_ID_PENDING><TERRORIST>" OnPreResetRound => CTMDBG, team 2  will switch 0 268.62 
+"Rezan<2><STEAM_ID_PENDING><CT>" OnPreResetRound => CTMDBG, team 3  will switch 0 268.62 
+Using spawn points configuration 0xDD34B9D0
+L 09/18/2025 - 19:02:44: Starting Freeze period
+L 09/18/2025 - 19:02:44: JSON_BEGIN{
+L 09/18/2025 - 19:02:44: "name": "round_stats",
+L 09/18/2025 - 19:02:44: "round_number" : "1",
+L 09/18/2025 - 19:02:44: "score_t" : "0",
+L 09/18/2025 - 19:02:44: "score_ct" : "0",
+L 09/18/2025 - 19:02:44: "map" : "aim_map_carton",
+L 09/18/2025 - 19:02:44: "server" : "Counter-Strike 2",
+L 09/18/2025 - 19:02:44: "fields" : "             accountid,   team,  money,  kills, deaths,assists,    dmg,    hsp,    kdr,    adr,    mvp,     ef,     ud,     3k,     4k,     5k,clutchk, firstk,pistolk,sniperk, blindk,  bombk,firedmg,uniquek,  dinks,chickenk"
+L 09/18/2025 - 19:02:44: "players" : {
+L 09/18/2025 - 19:02:44: "player_0" : "                   0,      0,  60000,      0,      0,      0,   0.00,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,0.000000,0.000000,      0,      0,      0"
+L 09/18/2025 - 19:02:44: "player_1" : "                   0,      2,  60000,      0,      0,      0,   0.00,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,0.000000,0.000000,      0,      0,      0"
+L 09/18/2025 - 19:02:44: "player_2" : "                   0,      3,  60000,      0,      0,      0,   0.00,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,0.000000,0.000000,      0,      0,      0"
+L 09/18/2025 - 19:02:44: }}JSON_END
+L 09/18/2025 - 19:02:44: World triggered "Match_Start" on "aim_map_carton"
+L 09/18/2025 - 19:02:44: MatchStatus: Team "CT" is unset.
+L 09/18/2025 - 19:02:44: MatchStatus: Team "TERRORIST" is unset.
+L 09/18/2025 - 19:02:44: MatchStatus: Score: 0:0 on map "aim_map_carton" RoundsPlayed: -1
+268.671875 Long frame (DemoStartRecording): 28.20ms elapsed, 6.09ms sim time, 3 ticks, 17193..17195.
+Recording SourceTV replay to 721_aim_map_carton.dem...
+playdemo 721_aim_map_carton.dem
+268.953125 Long frame (WarmupPeriod): 20.16ms elapsed, 19.76ms sim time, 1 ticks, 17213..17213.
+Server asked to sleep for 14.122ms, but plat time advanced by 6.806ms.  (We woke up 7.316ms early)
+(null)19:02:45 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[19:02:46.933] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

@@ -1,0 +1,72 @@
+19:35:18 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+m server(2): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+152.890625 Long frame (RoundOver): 39.92ms elapsed, 39.65ms sim time, 1 ticks, 9785..9785.
+L 08/18/2025 - 19:35:16: Match pause is enabled - mp_pause_match
+[Tick 9786]['[DM]QDAST' depth=6 (8489..8494) ping=16ms, loss in/out = 1.71%/1.71%] CQ bloat: removed 1, max: 4, 2 ticks this frame
+153.015625 Long frame (RoundOver): 22.36ms elapsed, 2.09ms sim time, 1 ticks, 9793..9793.
+Setting shared equipment for 1033170349
+Equipping 0 in slot 6 for team 2
+Setting shared equipment for 1033170349
+Equipping 0 in slot 6 for team 3
+154.156250 Long frame (RoundOver): 16.06ms elapsed, 15.81ms sim time, 1 ticks, 9866..9866.
+154.187500 Long frame (RoundOver): 26.93ms elapsed, 1.85ms sim time, 1 ticks, 9868..9868.
+[#3084631080 UDP steamid:76561199180617881@77.45.229.235:60286 '[DM]QDAST'] closed by peer (1002): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Steam Net connection #3084631080 UDP steamid:76561199180617881@77.45.229.235:60286 '[DM]QDAST' closed by peer, reason 1002: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Netchan '[DM]QDAST' closed unexpectedly: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+CloseSteamNetConnection handle #3084631080 (userdata 1)
+Disassociating NetChan [DM]QDAST @ 77.45.229.235:60286 (77.45.229.235:60286) from Steam Net Connection handle #3084631080 (userdata 1)
+Removing Steam Net Connection for 77.45.229.235:60286, handle #3084631080
+Disconnect client '[DM]QDAST' from server: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+L 08/18/2025 - 19:35:18: "[DM]QDAST<2><[U:1:1220352153]><CT>" disconnected (reason "NETWORK_DISCONNECT_DISCONNECT_BY_USER")
+L 08/18/2025 - 19:35:18: "[DM]QDAST<2><[U:1:1220352153]><CT>" [1948 -5600 -120] committed suicide with "world"
+Client 2 '[DM]QDAST' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+SV:  Dropped client '[DM]QDAST' from server(2): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+155.281250 Long frame (RoundOver): 21.86ms elapsed, 21.51ms sim time, 1 ticks, 9938..9938.
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "622_aim_minecraft.dem":
+	Recording time 154.2,
+	Size 5231440 (529 per tick).
+	Animation data size 742284 (75 per tick).
+L 08/18/2025 - 19:35:19: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 08/18/2025 - 19:35:20: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 08/18/2025 - 19:35:20: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config fil[19:35:20.340] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

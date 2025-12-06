@@ -1,0 +1,79 @@
+20:17:33 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+20:17:33 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из @event: 0
+20:17:33 [INFO] (plugin:Managin plugin) Некорректный игрок
+20:17:33 [INFO] (plugin:Managin plugin) False
+20:17:33 [INFO] (plugin:Managin plugin) False
+20:17:33 [INFO] (plugin:Managin plugin) True
+20:17:33 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из UserId: 0
+20:17:33 [WARN] (plugin:Managin plugin) Не удалось получить SteamID при дисконнекте
+2,  60000,      0,      0,      0,   0.00,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,0.000000,0.000000,      0,      0,      0"
+L 12/01/2025 - 20:17:33: }}JSON_END
+L 12/01/2025 - 20:17:33: "Farlow<5><<none>><CT>" left buyzone with [ ]
+L 12/01/2025 - 20:17:33: World triggered "Match_Start" on "aim_centros"
+L 12/01/2025 - 20:17:33: MatchStatus: Team "CT" is unset.
+L 12/01/2025 - 20:17:33: MatchStatus: Team "TERRORIST" is unset.
+L 12/01/2025 - 20:17:33: MatchStatus: Score: 0:0 on map "aim_centros" RoundsPlayed: 0
+L 12/01/2025 - 20:17:33: server_cvar: "mp_limitteams" "0"
+L 12/01/2025 - 20:17:33: server_cvar: "mp_autoteambalance" "false"
+Netchan queued message new high water mark reached by ИС at 33 messages
+Netchan queued message new high water mark reached by ИС at 41 messages
+Netchan queued message new high water mark reached by ИС at 50 messages
+BeginMatch
+L 12/01/2025 - 20:17:33: "ИС<4><[U:1:914169935]><CT>" picked up "m4a1"
+L 12/01/2025 - 20:17:33: "Sas<6><BOT><TERRORIST>" picked up "m4a1"
+23.796875 Long frame (FreezePeriod): 197.16ms elapsed, 8.80ms sim time, 1 ticks, 1523..1523.
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "909_aim_centros.dem":
+	Recording time 22.8,
+	Size 561657 (385 per tick).
+	Animation data size 44373 (30 per tick).
+L 12/01/2025 - 20:17:33: "SourceTV<1><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+Disconnect client 'ИС' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 4 'ИС' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+CloseSteamNetConnection handle #4213750330 (userdata 0)
+Disassociating NetChan ИС @  (unknown) from Steam Net Connection handle #4213750330 (userdata 0)
+Summary of connection [#4213750330 UDP steamid:76561198874435663@95.32.204.122:2041 'ИС']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  64.1 pkts/sec  10.6 K/sec
+            Recv:  64.1 pkts/sec  27.7 K/sec
+            Ping:19ms    Max latency variance: 8.1ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:        862 pkts         199,930 bytes
+                Recv:      1,705 pkts         365,212 bytes
+                Recv w seq:      1,704 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:          2 pkts   0.12%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (735 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                      720       15        0        0        0        0        0        0        0
+                    98.0%     2.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               18ms   19ms   20ms   23ms   25ms
+            No connection quality distribution available.  (4 measurement intervals)
+            Latency variance histogram: (1696 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                    1324     329      26      14       3       0
+                   78.1%   19.4%    1.5%    0.8%    0.2%    0.0%
+        Rate stats received from remote host 2.9s ago:
+            Sent:  63.1 pkts/sec  21.5 K/sec
+            Recv:  62.1 pkts/sec  14.1 K/sec
+            Ping:18ms    Max latency varian[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[20:17:34.315] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

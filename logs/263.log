@@ -1,0 +1,82 @@
+2091..2091.
+38.468750 UNEXPECTED LONG FRAME DETECTED: 25.01ms elapsed, 0.10ms sim time, 1 ticks, 2462..2462.
+47.296875 UNEXPECTED LONG FRAME DETECTED: 19.97ms elapsed, 0.09ms sim time, 1 ticks, 3027..3027.
+51.375000 UNEXPECTED LONG FRAME DETECTED: 22.05ms elapsed, 0.11ms sim time, 1 ticks, 3288..3288.
+57.953125 UNEXPECTED LONG FRAME DETECTED: 37.73ms elapsed, 0.09ms sim time, 1 ticks, 3709..3709.
+74.078125 UNEXPECTED LONG FRAME DETECTED: 21.25ms elapsed, 0.10ms sim time, 1 ticks, 4741..4741.
+102.437500 UNEXPECTED LONG FRAME DETECTED: 24.33ms elapsed, 0.12ms sim time, 1 ticks, 6556..6556.
+114.750000 UNEXPECTED LONG FRAME DETECTED: 20.57ms elapsed, 0.09ms sim time, 1 ticks, 7344..7344.
+136.234375 UNEXPECTED LONG FRAME DETECTED: 21.66ms elapsed, 0.12ms sim time, 1 ticks, 8719..8719.
+137.640625 UNEXPECTED LONG FRAME DETECTED: 28.72ms elapsed, 0.10ms sim time, 1 ticks, 8809..8809.
+143.734375 UNEXPECTED LONG FRAME DETECTED: 34.05ms elapsed, 0.10ms sim time, 1 ticks, 9199..9199.
+145.250000 UNEXPECTED LONG FRAME DETECTED: 30.97ms elapsed, 0.10ms sim time, 1 ticks, 9296..9296.
+154.687500 UNEXPECTED LONG FRAME DETECTED: 26.72ms elapsed, 0.10ms sim time, 1 ticks, 9900..9900.
+158.656250 UNEXPECTED LONG FRAME DETECTED: 20.37ms elapsed, 0.10ms sim time, 1 ticks, 10154..10154.
+176.109375 UNEXPECTED LONG FRAME DETECTED: 30.58ms elapsed, 0.11ms sim time, 1 ticks, 11271..11271.
+189.546875 UNEXPECTED LONG FRAME DETECTED: 19.64ms elapsed, 0.10ms sim time, 1 ticks, 12131..12131.
+213.453125 UNEXPECTED LONG FRAME DETECTED: 24.25ms elapsed, 0.10ms sim time, 1 ticks, 13661..13661.
+216.171875 UNEXPECTED LONG FRAME DETECTED: 20.35ms elapsed, 0.09ms sim time, 1 ticks, 13835..13835.
+228.312500 UNEXPECTED LONG FRAME DETECTED: 19.56ms elapsed, 0.10ms sim time, 1 ticks, 14612..14612.
+253.890625 UNEXPECTED LONG FRAME DETECTED: 20.02ms elapsed, 0.09ms sim time, 1 ticks, 16249..16249.
+282.562500 UNEXPECTED LONG FRAME DETECTED: 19.40ms elapsed, 0.10ms sim time, 1 ticks, 18084..18084.
+292.328125 UNEXPECTED LONG FRAME DETECTED: 29.36ms elapsed, 0.11ms sim time, 1 ticks, 18709..18709.
+294.390625 UNEXPECTED LONG FRAME DETECTED: 21.78ms elapsed, 0.10ms sim time, 1 ticks, 18841..18841.
+303.781250 UNEXPECTED LONG FRAME DETECTED: 35.52ms elapsed, 0.10ms sim time, 1 ticks, 19442..19442.
+311.203125 UNEXPECTED LONG FRAME DETECTED: 32.51ms elapsed, 0.06ms sim time, 1 ticks, 19917..19917.
+341.609375 UNEXPECTED LONG FRAME DETECTED: 30.09ms elapsed, 0.09ms sim time, 1 ticks, 21863..21863.
+368.468750 UNEXPECTED LONG FRAME DETECTED: 26.28ms elapsed, 0.11ms sim time, 1 ticks, 23582..23582.
+368.687500 UNEXPECTED LONG FRAME DETECTED: 30.73ms elapsed, 0.11ms sim time, 1 ticks, 23596..23596.
+376.234375 UNEXPECTED LONG FRAME DETECTED: 37.23ms elapsed, 0.12ms sim time, 1 ticks, 24079..24079.
+390.156250 UNEXPECTED LONG FRAME DETECTED: 20.64ms elapsed, 0.10ms sim time, 1 ticks, 24970..24970.
+395.859375 UNEXPECTED LONG FRAME DETECTED: 21.87ms elapsed, 0.11ms sim time, 1 ticks, 25335..25335.
+409.921875 UNEXPECTED LONG FRAME DETECTED: 19.54ms elapsed, 0.10ms sim time, 1 ticks, 26235..26235.
+413.890625 UNEXPECTED LONG FRAME DETECTED: 20.05ms elapsed, 0.10ms sim time, 1 ticks, 26489..26489.
+SIGTERM received while server hibernating.
+CHostStateMgr::QueueNewRequest( Quitting, 3 )
+HostStateRequest::Start(HSR_QUIT)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeacti[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+vated()
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+Requested non-existent write path USRLOCAL!
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code 0

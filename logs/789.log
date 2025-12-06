@@ -1,0 +1,115 @@
+01:32:31 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+134.421875 Long frame (client_connected): 22.35ms elapsed, 22.01ms sim time, 1 ticks, 8603..8603.
+134.453125 Long frame (client_connected): 19.09ms elapsed, 18.71ms sim time, 2 ticks, 8604..8605.
+134.578125 Long frame (client_connected): 21.73ms elapsed, 21.24ms sim time, 1 ticks, 8613..8613.
+Client 4 'ИС' signon state SIGNONSTATE_NEW -> SIGNONSTATE_PRESPAWN
+[#859279875 UDP steamid:76561198993436077@193.228.130.129:62843 'Robert.'] closed by peer (1002): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+[Tick 8654]['Robert.' empty starved x4=62.5ms ping=9ms, loss in/out = 1.73%/1.73%] generating substitute command 8390 from 8390
+Steam Net connection #859279875 UDP steamid:76561198993436077@193.228.130.129:62843 'Robert.' closed by peer, reason 1002: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Netchan 'Robert.' closed unexpectedly: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+CloseSteamNetConnection handle #859279875 (userdata 0)
+Disassociating NetChan Robert. @ 193.228.130.129:62843 (193.228.130.129:62843) from Steam Net Connection handle #859279875 (userdata 0)
+Removing Steam Net Connection for 193.228.130.129:62843, handle #859279875
+Disconnect client 'Robert.' from server: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+L 10/04/2025 - 01:32:31: "Robert.<0><[U:1:1033170349]><TERRORIST>" disconnected (reason "NETWORK_DISCONNECT_DISCONNECT_BY_USER")
+L 10/04/2025 - 01:32:31: "Robert.<0><[U:1:1033170349]><TERRORIST>" [326 -232 1] committed suicide with "world"
+L 10/04/2025 - 01:32:31: World triggered "SFUI_Notice_Round_Draw" (CT "0") (T "3")
+L 10/04/2025 - 01:32:31: Team "CT" scored "0" with "0" players
+L 10/04/2025 - 01:32:31: Team "TERRORIST" scored "3" with "2" players
+L 10/04/2025 - 01:32:31: MatchStatus: Team "CT" is unset.
+L 10/04/2025 - 01:32:31: MatchStatus: Team "TERRORIST" is unset.
+L 10/04/2025 - 01:32:31: MatchStatus: Score: 0:3 on map "aim_map_cartoon" RoundsPlayed: 3
+L 10/04/2025 - 01:32:31: World triggered "Round_End"
+Client 0 'Robert.' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+SV:  Dropped client 'Robert.' from server(2): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Client 4 'ИС' signon state SIGNONSTATE_PRESPAWN -> SIGNONSTATE_SPAWN
+135.234375 Long frame (RoundOver): 39.35ms elapsed, 38.96ms sim time, 1 ticks, 8655..8655.
+SV:  "ИС<4><[U:1:914169935]><>" STEAM USERID validated
+L 10/04/2025 - 01:32:31: "ИС<4><[U:1:914169935]><>" STEAM USERID validated
+135.281250 Long frame (RoundOver): 38.23ms elapsed, 37.83ms sim time, 1 ticks, 8658..8658.
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+(null)01:32:32 [WARN] (plugin:Managin plugin) Не удалось получить SteamID при дисконнекте
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "789_aim_map_cartoon.dem":
+	Recording time 134.2,
+	Size 3688974 (429 per tick).
+	Animation data size 338644 (39 per tick).
+L 10/04/2025 - 01:32:32: "SourceTV<1><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+Disconnect client 'ИС' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 4 'ИС' signon state SIGNONSTATE_SPAWN -> SIGNONSTATE_NONE
+CloseSteamNetConnection handle #322931803 (userdata 1)
+Disassociating NetChan ИС @  (unknown) from Steam Net Connection handle #322931803 (userdata 1)
+Summary of connection [#322931803 UDP steamid:76561198874435663@95.32.194.217:1848 'ИС']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:   0.0 pkts/sec   0.0 K/sec
+            Recv:   0.0 pkts/sec   0.0 K/sec
+            Ping:15ms    Max latency variance: ???ms
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:         37 pkts          31,561 bytes
+                Recv:        197 pkts          11,000 bytes
+                Recv w seq:        196 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (13 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                       11        1        1        0        0        0        0        0        0
+                    84.6%     7.7%     7.7%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+               50th   75th
+               16ms   17ms
+            No connection quality distribution available.  (0 measurement intervals)
+            Latency variance histogram: (195 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                     140      32      10       9       3       1
+                   71.8%   16.4%    5.1%    4.6%    1.5%    0.5%
+        No rate stats received from remote host
+        No lifetime stats received from remote host
+    
+[#322931803 UDP steamid:76561198874435663@95.32.194.217:1848 'ИС'] closed by app, linger requested but not needed (1001) NETWORK_DISCONNECT_SHUTDOWN
+Removing Steam Net Connection for 95.32.194.217:1848, handle #322931803
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 10/04/2025 - 01:32:32: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 10/04/2025 - 01:32:32: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_[01:32:33.082] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

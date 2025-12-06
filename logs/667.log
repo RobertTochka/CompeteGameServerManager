@@ -1,0 +1,61 @@
+ded (2039) NETWORK_DISCONNECT_KICKED
+Removing Steam Net Connection for 45.8.88.247:51071, handle #2037046952
+369.703125 Long frame (client_disconnected): 21.18ms elapsed, 12.22ms sim time, 1 ticks, 23661..23661.
+Setting shared equipment for 914169935
+Equipping 0 in slot 5 for team 2
+Setting shared equipment for 914169935
+Equipping 0 in slot 8 for team 2
+Setting shared equipment for 914169935
+Equipping 0 in slot 18 for team 2
+Setting shared equipment for 914169935
+Equipping 0 in slot 8 for team 3
+Setting shared equipment for 914169935
+Equipping 0 in slot 18 for team 3
+372.875000 UNEXPECTED LONG FRAME DETECTED: 27.23ms elapsed, 1.69ms sim time, 1 ticks, 23864..23864.  (Last amnesty was 'client_disconnected', 2.79s ago)
+374.546875 UNEXPECTED LONG FRAME DETECTED: 18.49ms elapsed, 18.21ms sim time, 1 ticks, 23971..23971.  (Last amnesty was 'client_disconnected', 4.45s ago)
+376.921875 UNEXPECTED LONG FRAME DETECTED: 38.98ms elapsed, 1.30ms sim time, 1 ticks, 24123..24123.
+377.906250 UNEXPECTED LONG FRAME DETECTED: 24.72ms elapsed, 24.34ms sim time, 1 ticks, 24186..24186.
+381.562500 UNEXPECTED LONG FRAME DETECTED: 43.53ms elapsed, 1.31ms sim time, 1 ticks, 24420..24420.
+383.281250 UNEXPECTED LONG FRAME DETECTED: 22.37ms elapsed, 22.03ms sim time, 1 ticks, 24530..24530.
+383.593750 UNEXPECTED LONG FRAME DETECTED: 35.33ms elapsed, 34.98ms sim time, 1 ticks, 24550..24550.
+387.468750 UNEXPECTED LONG FRAME DETECTED: 23.93ms elapsed, 1.10ms sim time, 1 ticks, 24798..24798.
+387.984375 UNEXPECTED LONG FRAME DETECTED: 22.18ms elapsed, 21.85ms sim time, 1 ticks, 24831..24831.
+391.406250 UNEXPECTED LONG FRAME DETECTED: 19.04ms elapsed, 18.62ms sim time, 1 ticks, 25050..25050.
+394.125000 UNEXPECTED LONG FRAME DETECTED: 18.41ms elapsed, 18.04ms sim time, 1 ticks, 25224..25224.
+395.109375 UNEXPECTED LONG FRAME DETECTED: 18.63ms elapsed, 18.29ms sim time, 1 ticks, 25287..25287.
+395.250000 UNEXPECTED LONG FRAME DETECTED: 17.44ms elapsed, 17.11ms sim time, 1 ticks, 25296..25296.
+395.796875 UNEXPECTED LONG FRAME DETECTED: 21.68ms elapsed, 21.17ms sim time, 1 ticks, 25331..25331.
+399.343750 UNEXPECTED LONG FRAME DETECTED: 19.39ms elapsed, 1.32ms sim time, 1 ticks, 25558..25558.
+401.921875 UNEXPECTED LONG FRAME DETECTED: 19.08ms elapsed, 18.77ms sim time, 1 ticks, 25723..25723.
+403.718750 UNEXPECTED LONG FRAME DETECTED: 18.87ms elapsed, 18.46ms sim time, 1 ticks, 25838..25838.
+405.484375 UNEXPECTED LONG FRAME DETECTED: 25.57ms elapsed, 1.53ms sim time, 1 ticks, 25951..25951.
+406.031250 UNEXPECTED LONG FRAME DETECTED: 22.70ms elapsed, 22.19ms sim time, 1 ticks, 25986..25986.
+406.921875 UNEXPECTED LONG FRAME DETECTED: 33.02ms elapsed, 1.52ms sim time, 1 ticks, 26043..26043.
+410.203125 UNEXPECTED LONG FRAME DETECTED: 29.69ms elapsed, 1.25ms sim time, 1 ticks, 26253..26253.
+410.312500 UNEXPECTED LONG FRAME DETECTED: 23.60ms elapsed, 1.09ms sim time, 1 ticks, 26260..26260.
+412.421875 UNEXPECTED LONG FRAME DETECTED: 15.57ms elapsed, 15.10ms sim time, 1 ticks, 26395..26395.
+419.406250 UNEXPECTED LONG FRAME DETECTED: 41.25ms elapsed, 1.12ms sim time, 1 ticks, 26842..26842.
+Server asked to sleep for 13.894ms, but plat time advanced by 10.885ms.  (We woke up 3.009ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "667_aim_map.dem":
+	Recording time 368.4,
+	Size 14154356 (600 per tick).
+	Animation data size 1693208 (71 per tick).
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen [S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[21:11:25.555] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

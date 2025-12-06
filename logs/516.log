@@ -1,0 +1,84 @@
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[21:30:38.311] CSSharp: CGameSystem::Shutdown
+         94.9%     4.8%     0.4%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               17ms   18ms   19ms   30ms   40ms
+            Connection quality histogram: (70 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     70      0      0      0      0      0      0      0      0
+                 100.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%  100%  100%  100%
+            Latency variance histogram: (22181 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   16910    1583    1724     945     866     153
+                   76.2%    7.1%    7.8%    4.3%    3.9%    0.7%
+    
+[#3935563056 UDP steamid:76561199180617881@95.32.25.200:1286 '[DM]QDAST'] closed by app, linger requested but not needed (2158) NETWORK_DISCONNECT_KICKED_IDLE
+Removing Steam Net Connection for 95.32.25.200:1286, handle #3935563056
+404.437500 UNEXPECTED LONG FRAME DETECTED: 31.55ms elapsed, 0.10ms sim time, 1 ticks, 25884..25884.
+Framerate spike report
+FrameTotal:    0.48ms, tolerance:    3.15ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+  0.16ms   32.67%   31.60ms  Unaccounted
+  0.12ms   24.38%    0.12ms  Server Simulation
+  0.08ms   17.23%    0.08ms  Server LateWake
+  0.04ms    8.31%    0.09ms  Frame Boundary
+  0.03ms    5.85%    0.03ms  Client Input/Output
+  0.02ms    4.07%    0.03ms  EventFrameBoundary_t
+  0.02ms    3.98%    0.02ms  Client Rendering
+  0.01ms    1.09%    0.01ms  GraphicsMisc
+  0.00ms    0.89%    0.00ms  Jobs/Coroutines
+  0.00ms    0.63%    0.00ms  Present_RenderDevice
+  0.00ms    0.39%    0.00ms  Server Send Networking
+
+SIGTERM received while server hibernating.
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code null

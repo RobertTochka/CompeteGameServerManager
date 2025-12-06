@@ -1,0 +1,75 @@
+21:28:33 [INFO] (plugin:Managin plugin) Некорректный игрок
+21:28:33 [INFO] (plugin:Managin plugin) False
+21:28:33 [INFO] (plugin:Managin plugin) False
+21:28:33 [INFO] (plugin:Managin plugin) True
+21:28:33 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из UserId: 0
+21:28:33 [WARN] (plugin:Managin plugin) Не удалось получить SteamID при дисконнекте
+21:28:33 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из @event: 0
+'ИС'] recv queue overflow 100 messages already queued.
+[#2562553714 UDP steamid:76561198874435663@46.175.206.19:56542 'ИС'] recv queue overflow 100 messages already queued.
+76.796875 Long frame (FreezePeriod): 3195.30ms elapsed, 3195.07ms sim time, 1 ticks, 4915..4915.
+L 11/16/2025 - 21:28:33: Match pause is disabled - mp_unpause_match
+Netchan queued message new high water mark reached by ИС at 33 messages
+Netchan queued message new high water mark reached by ИС at 41 messages
+Netchan queued message new high water mark reached by ИС at 50 messages
+Netchan queued message new high water mark reached by ИС at 62 messages
+Netchan queued message new high water mark reached by ИС at 77 messages
+Netchan queued message new high water mark reached by ИС at 97 messages
+Netchan queued message new high water mark reached by ИС at 121 messages
+Netchan queued message new high water mark reached by ИС at 150 messages
+Netchan queued message new high water mark reached by ИС at 189 messages
+Netchan queued message new high water mark reached by ИС at 233 messages
+Netchan queued message new high water mark reached by ИС at 293 messages
+Netchan queued message new high water mark reached by ИС at 365 messages
+[Tick 4923]['ИС' depth=5 (4520..4524) ping=2ms, loss in/out = 0.01%/0.01%] CQ bloat: removed 92, max: 4, 1 ticks this frame
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "886_aim_map_cartoon.dem":
+	Recording time 75.8,
+	Size 2204363 (454 per tick).
+	Animation data size 192364 (39 per tick).
+L 11/16/2025 - 21:28:33: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+Disconnect client 'ИС' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 4 'ИС' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+CloseSteamNetConnection handle #2562553714 (userdata 1)
+Disassociating NetChan ИС @  (unknown) from Steam Net Connection handle #2562553714 (userdata 1)
+Summary of connection [#2562553714 UDP steamid:76561198874435663@46.175.206.19:56542 'ИС']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  51.5 pkts/sec   9.8 K/sec
+            Recv:  63.8 pkts/sec  27.4 K/sec
+            Ping:2ms    Max latency variance: 19.3ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:      4,466 pkts       1,033,320 bytes
+                Recv:      4,696 pkts       1,847,315 bytes
+                Recv w seq:      4,695 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (4321 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                     4321        0        0        0        0        0        0        0        0
+                   100.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+                2ms    2ms    3ms    3ms    4ms
+            Connection quality histogram: (14 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     14      0      0      0      0      0      0      0      0
+                 100.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality [S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[21:28:34.533] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

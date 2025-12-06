@@ -1,0 +1,11 @@
+17:07:38 [WARN] (plugin:Managin plugin) [CheckInformationForShow] Не найден игрок по SteamID: 76561199180617881
+17:07:38 [WARN] (plugin:Managin plugin) [CheckInformationForShow] Не найден игрок по SteamID: 76561199180617881
+17:07:38 [WARN] (plugin:Managin plugin) [CheckInformationForShow] Не найден игрок по SteamID: 76561199180617881
+17:07:38 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+17:07:40 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из @event: 0
+17:07:40 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из UserId: 0
+17:07:40 [WARN] (plugin:Managin plugin) Не удалось получить SteamID при дисконнекте
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[17:07:41.407] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

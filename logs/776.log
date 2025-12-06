@@ -1,0 +1,142 @@
+579.562500 UNEXPECTED LONG FRAME DETECTED: 3054.14ms elapsed, 3053.64ms sim time, 1 ticks, 37092..37092.  (Last amnesty was 'FrameRateSpikeDump', 4.94s ago)
+Framerate spike report
+FrameTotal: 3054.27ms, tolerance:  305.41ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+3050.12ms   99.86%  3053.69ms  Server Simulation
+  0.78ms    0.03%    0.78ms  HLTV
+  0.66ms    0.02%    0.98ms  UserCommands
+  0.49ms    0.02%    0.49ms  Server CheckTransmit
+  0.47ms    0.02%    0.70ms  Server Animation
+  0.25ms    0.01%    0.25ms  Server PackEntities
+  0.25ms    0.01%    0.25ms  Animation
+  0.24ms    0.01%    1.87ms  Server Game
+  0.21ms    0.01%  3054.16ms  Unaccounted
+  0.13ms    0.00%    0.21ms  Frame Boundary
+  0.12ms    0.00%    0.12ms  Server Physics
+
+L 10/03/2025 - 16:04:34: Match pause is disabled - mp_unpause_match
+Netchan queued message new high water mark reached by [DM]QDAST at 121 messages
+Netchan queued message new high water mark reached by [DM]QDAST at 150 messages
+Netchan queued message new high water mark reached by [DM]QDAST at 189 messages
+Netchan queued message new high water mark reached by [DM]QDAST at 233 messages
+Netchan queued message new high water mark reached by [DM]QDAST at 293 messages
+Netchan queued message new high water mark reached by [DM]QDAST at 365 messages
+[Tick 37100]['[DM]QDAST' depth=5 (23375..23379) ping=127ms, loss in/out = 99.39%/99.39%] CQ bloat: removed 93, max: 4, 1 ticks this frame
+SteamNetworkingSockets lock held for 9.9ms.  (Performance warning.)  SendMessages
+This is usually a symptom of a general performance problem such as thread starvation.
+579.750000 Long frame (FrameRateSpikeDump): 16.36ms elapsed, 16.05ms sim time, 1 ticks, 37104..37104.
+579.781250 Long frame (FrameRateSpikeDump): 24.01ms elapsed, 3.06ms sim time, 1 ticks, 37106..37106.
+[Tick 37111]['[DM]QDAST' depth=5 (23480..23484) ping=106ms, loss in/out = 99.54%/99.54%] CQ bloat: removed 7, max: 4, 1 ticks this frame
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+[#3687253904 UDP steamid:76561199180617881@95.32.239.112:60063 '[DM]QDAST'] recv queue overflow 100 messages already queued.
+[#3687253904 UDP steamid:76561199180617881@95.32.239.112:60063 '[DM]QDAST'] recv queue overflow 100 messages already queued.
+[#3687253904 UDP steamid:76561199180617881@95.32.239.112:60063 '[DM]QDAST'] recv queue overflow 100 messages already queued.
+Completed SourceTV demo "776_aim_map_cartoon.dem":
+	Recording time 578.9,
+	Size 16249247 (438 per tick).
+	Animation data size 1476752 (39 per tick).
+L 10/03/2025 - 16:04:37: "SourceTV<1><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+Disconnect client '[DM]QDAST' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 0 '[DM]QDAST' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+CloseSteamNetConnection handle #3687253904 (userdata 0)
+Disassociating NetChan [DM]QDAST @  (unknown) from Steam Net Connection handle #3687253904 (userdata 0)
+Summary of connection [#3687253904 UDP steamid:76561199180617881@95.32.239.112:60063 '[DM]QDAST']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  27.1 pkts/sec   7.7 K/sec
+            Recv:  51.1 pkts/sec  14.4 K/sec
+            Ping:100ms    Max latency variance: 96.8ms
+            Quality: 84.2%  (Dropped:15.8%  WeirdSeq:0.00%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:     21,741 pkts       6,095,774 bytes
+                Recv:     23,215 pkts       8,684,525 bytes
+                Recv w seq:     23,214 pkts
+                Dropped   :        573 pkts   2.41%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (5557 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                        0      903     2518     1597      268       46      170       52        3
+                     0.0%    16.2%    45.3%    28.7%     4.8%     0.8%     3.1%     0.9%     0.1%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               45ms   65ms   86ms  120ms  186ms
+            Connection quality histogram: (75 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     32     10      6     10     15      2      0      0      0
+                  42.7%  13.3%   8.0%  13.3%  20.0%   2.7%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+               99%   95%   92%   88%
+            Latency variance histogram: (23021 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                     290     265    1378    2407   10013    8668
+                    1.3%    1.2%    6.0%   10.5%   43.5%   37.7%
+        Rate stats received from remote host 16.3s ago:
+            Sent:  64.0 pkts/sec  18.1 K/sec
+            Recv:  61.0 pkts/sec  21.0 K/sec
+            Ping:47ms    Max latency variance: 96.6ms
+            Quality: 99.0%  (Dropped:0.00%  WeirdSeq:1.00%)
+            Bytes buffered: 0
+        Lifetime stats received from remote host 17.9s ago:
+            Totals
+                Sent:     22,660 pkts       8,563,712 bytes
+                Recv:     20,833 pkts       5,792,768 bytes
+                Recv w seq:     20,831 pkts
+                Dropped   :         65 pkts   0.31%
+                OutOfOrder:         19 pkts   0.09%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (5138 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                        0      376     1407     2977      212      112       52        2        0
+                     0.0%     7.3%    27.4%    57.9%     4.1%     2.2%     1.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               50ms   82ms   90ms  110ms  137ms
+            Connection quality histogram: (71 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     55     10      4      0      2      0      0      0      0
+                  77.5%  14.1%   5.6%   0.0%   2.8%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%  100%   98%   94%
+            Latency variance histogram: (20763 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                      55     105     538    1397   12207    6461
+                    0.3%    0.5%    2.6%    6.7%   58.8%   31.1%
+    
+[#3687253904 UDP steamid:76561199180617881@95.32.239.112:60063 '[DM]QDAST'] closed by app, linger requested but not needed (1001) NETWORK_DISCONNECT_SHUTDOWN
+Removing Steam Net Connection for 95.32.239.112:60063, handle #3687253904
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 10/03/2025 - 16:04:37: Log file closed
+SV:  IGameSystem::Lo[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[16:04:38.271] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

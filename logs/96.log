@@ -1,0 +1,123 @@
+22:26:07 [INFO] (plugin:Managin plugin) Сервер уведомлен о смене карты
+       Dropped   :          0 pkts   0.00%
+                OutOfOrder:          2 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (82271 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    81394      877        0        0        0        0        0        0        0
+                    98.9%     1.1%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               21ms   21ms   21ms   22ms   24ms
+            Connection quality histogram: (289 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                    287      2      0      0      0      0      0      0      0
+                  99.3%   0.7%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%  100%  100%  100%
+            Latency variance histogram: (92174 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   90954     365     483     281      86       5
+                   98.7%    0.4%    0.5%    0.3%    0.1%    0.0%
+        Rate stats received from remote host 5.3s ago:
+            Sent:  64.2 pkts/sec  23.5 K/sec
+            Recv:  64.0 pkts/sec  10.4 K/sec
+            Ping:21ms    Max latency variance: 3.9ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        Lifetime stats received from remote host 7.8s ago:
+            Totals
+                Sent:     91,683 pkts      45,815,808 bytes
+                Recv:     92,128 pkts      41,799,680 bytes
+                Recv w seq:     92,126 pkts
+                Dropped   :          3 pkts   0.00%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (86997 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    85940     1057        0        0        0        0        0        0        0
+                    98.8%     1.2%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               21ms   21ms   21ms   22ms   24ms
+            Connection quality histogram: (287 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                    284      3      0      0      0      0      0      0      0
+                  99.0%   1.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%  100%  100%  100%
+            Latency variance histogram: (92114 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   78942    7634    4238    1219      81       0
+                   85.7%    8.3%    4.6%    1.3%    0.1%    0.0%
+    
+[#1719567662 UDP steamid:76561199398193236@88.80.62.5:58885 'EVGESIO'] closed by app, linger requested but not needed (2039) NETWORK_DISCONNECT_KICKED
+Removing Steam Net Connection for 88.80.62.5:58885, handle #1719567662
+1482.718750 Long frame (client_disconnected): 23.80ms elapsed, 7.29ms sim time, 1 ticks, 94894..94894.
+1487.687500 UNEXPECTED LONG FRAME DETECTED: 18.71ms elapsed, 18.37ms sim time, 1 ticks, 95212..95212.  (Last amnesty was 'client_disconnected', 4.43s ago)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 5 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disco[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[22:26:08.883] CSSharp: CGameSystem::Shutdown
+nnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "96_de_mirage.dem":
+	Recording time 1481.4,
+	Size 109181452 (1151 per tick).
+	Animation data size 25168194 (265 per tick).
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 04/28/2025 - 22:26:08: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 04/28/2025 - 22:26:08: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+} Dispatched EventAppShutdown_t
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code null

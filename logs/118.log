@@ -1,0 +1,91 @@
+22:25:29 [INFO] (plugin:Managin plugin) Сервер уведомлен о смене карты
+ck held for 6.1ms.  (Performance warning.)  SendMessages
+This is usually a symptom of a general performance problem such as thread starvation.
+666.187500 UNEXPECTED LONG FRAME DETECTED: 25.20ms elapsed, 2.01ms sim time, 1 ticks, 42636..42636.
+SteamNetworkingSockets lock held for 12.0ms.  (Performance warning.)  SendMessages
+This is usually a symptom of a general performance problem such as thread starvation.
+674.046875 UNEXPECTED LONG FRAME DETECTED: 19.45ms elapsed, 2.66ms sim time, 1 ticks, 43139..43139.
+[Tick 43282]['Inkognitym' empty starved x1=15.6ms ping=9ms, loss in/out = 0.00%/0.00%] LATE Recv usercmd 42226.  Margin: 10.0ms net +-1 queue = -5.7 total
+SteamNetworkingSockets lock held for 5.1ms.  (Performance warning.)  SendMessages
+This is usually a symptom of a general performance problem such as thread starvation.
+SteamNetworkingSockets lock held for 8.2ms.  (Performance warning.)  SendMessages
+This is usually a symptom of a general performance problem such as thread starvation.
+679.921875 UNEXPECTED LONG FRAME DETECTED: 20.88ms elapsed, 20.50ms sim time, 1 ticks, 43515..43515.
+SteamNetworkingSockets lock held for 7.9ms.  (Performance warning.)  SendMessages
+This is usually a symptom of a general performance problem such as thread starvation.
+SteamNetworkingSockets lock held for 8.0ms.  (Performance warning.)  SendMessages
+This is usually a symptom of a general performance problem such as thread starvation.
+680.656250 UNEXPECTED LONG FRAME DETECTED: 18.19ms elapsed, 17.77ms sim time, 1 ticks, 43562..43562.
+[Tick 43628]['Inkognitym' empty starved x1=15.6ms ping=9ms, loss in/out = 0.00%/0.00%] LATE Recv usercmd 42572.  Margin: 10.8ms net +-1 queue = -4.8 total
+[#1144946044 UDP steamid:76561198326990631@194.5.60.159:62611 'Inkognitym'] closed by peer (1002): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Steam Net connection #1144946044 UDP steamid:76561198326990631@194.5.60.159:62611 'Inkognitym' closed by peer, reason 1002: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Netchan 'Inkognitym' closed unexpectedly: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+CloseSteamNetConnection handle #1144946044 (userdata 1)
+Disassociating NetChan Inkognitym @ 194.5.60.159:62611 (194.5.60.159:62611) from Steam Net Connection handle #1144946044 (userdata 1)
+Removing Steam Net Connection for 194.5.60.159:62611, handle #1144946044
+Disconnect client 'Inkognitym' from server: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+L 05/01/2025 - 22:25:22: "Inkognitym<4><[U:1:366724903]><CT>" disconnected (reason "NETWORK_DISCONNECT_DISCONNECT_BY_USER")
+Client 4 'Inkognitym' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+SV:  Dropped client 'Inkognitym' from server(2): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+SourceTV kicked by Console (NETWORK_DISCONNECT_KICKED)
+L 05/01/2025 - 22:25:23: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_KICKED")
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 6 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "118_de_mirage.dem":
+	Recording time 681.8,
+	Size 29962235 (686 per tick).
+	Animation data size 6866424 (157 per tick).
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 05/01/2[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[22:25:30.521] CSSharp: CGameSystem::Shutdown
+025 - 22:25:30: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 05/01/2025 - 22:25:30: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code null

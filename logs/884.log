@@ -1,0 +1,65 @@
+18:57:37 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из @event: 0
+18:57:37 [INFO] (plugin:Managin plugin) Некорректный игрок
+18:57:37 [INFO] (plugin:Managin plugin) False
+18:57:37 [INFO] (plugin:Managin plugin) False
+18:57:37 [INFO] (plugin:Managin plugin) True
+18:57:37 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из UserId: 0
+18:57:37 [WARN] (plugin:Managin plugin) Не удалось получить SteamID при дисконнекте
+92.
+125.203125 Long frame (FreezePeriod): 18.04ms elapsed, 17.75ms sim time, 1 ticks, 8013..8013.
+125.328125 Long frame (FreezePeriod): 24.32ms elapsed, 24.02ms sim time, 1 ticks, 8021..8021.
+126.187500 Long frame (FreezePeriod): 34.14ms elapsed, 2.32ms sim time, 1 ticks, 8076..8076.
+132.703125 Long frame (FreezePeriod): 23.09ms elapsed, 2.91ms sim time, 1 ticks, 8493..8493.
+133.578125 Long frame (FreezePeriod): 15.78ms elapsed, 15.34ms sim time, 1 ticks, 8549..8549.
+137.125000 Long frame (FreezePeriod): 24.46ms elapsed, 24.21ms sim time, 1 ticks, 8776..8776.
+138.875000 Long frame (FreezePeriod): 23.68ms elapsed, 23.35ms sim time, 1 ticks, 8888..8888.
+141.515625 Long frame (FreezePeriod): 16.76ms elapsed, 16.51ms sim time, 1 ticks, 9057..9057.
+144.312500 Long frame (FreezePeriod): 26.39ms elapsed, 26.10ms sim time, 1 ticks, 9236..9236.
+144.703125 Long frame (FreezePeriod): 24.93ms elapsed, 2.43ms sim time, 1 ticks, 9261..9261.
+[#2311269617 UDP steamid:76561199750649325@109.124.228.108:56781 'секс'] recv queue overflow 100 messages already queued.
+[#2311269617 UDP steamid:76561199750649325@109.124.228.108:56781 'секс'] recv queue overflow 100 messages already queued.
+[#2311269617 UDP steamid:76561199750649325@109.124.228.108:56781 'секс'] recv queue overflow 100 messages already queued.
+145.671875 Long frame (FreezePeriod): 3038.84ms elapsed, 3038.31ms sim time, 1 ticks, 9323..9323.
+L 11/14/2025 - 18:57:36: Match pause is disabled - mp_unpause_match
+Netchan queued message new high water mark reached by секс at 41 messages
+Netchan queued message new high water mark reached by секс at 50 messages
+Netchan queued message new high water mark reached by секс at 62 messages
+Netchan queued message new high water mark reached by секс at 77 messages
+Netchan queued message new high water mark reached by секс at 97 messages
+Netchan queued message new high water mark reached by секс at 121 messages
+Netchan queued message new high water mark reached by секс at 150 messages
+Netchan queued message new high water mark reached by секс at 189 messages
+Netchan queued message new high water mark reached by секс at 233 messages
+Netchan queued message new high water mark reached by секс at 293 messages
+Netchan queued message new high water mark reached by секс at 365 messages
+145.765625 Long frame (FreezePeriod): 19.72ms elapsed, 18.81ms sim time, 6 ticks, 9324..9329.
+[Tick 9331]['секс' depth=5 (6836..6840) ping=17ms, loss in/out = 0.00%/0.00%] CQ bloat: removed 94, max: 4, 1 ticks this frame
+Server asked to sleep for 11.827ms, but plat time advanced by 5.383ms.  (We woke up 6.444ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "884_aim_map_cartoon.dem":
+	Recording time 144.7,
+	Size 3637673 (392 per tick).
+	Animation data size 325168 (35 per tick).
+L 11/14/2025 - 18:57:37: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+Disconnect client 'секс' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 4 'секс' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+CloseSteamNetConnection handle #2311269617 (userdata 1)
+Disassociating NetChan секс @  (unknown) from Steam Net Connection handle #2311269617 (userdata 1)
+Summary of connection [#2311269617 UDP steamid:76561199750649325@109.124.228.108:56781 'секс']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  44.1 pkts/sec   7.2 K/sec
+            Recv:  63.8 pkts/sec  21.2 K/sec
+            Ping:17ms    Max latency variance: 12.6ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Est avail[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[18:57:37.686] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

@@ -1,0 +1,72 @@
+s   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (48195 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    47734      454        7        0        0        0        0        0        0
+                    99.0%     0.9%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               16ms   17ms   17ms   20ms   23ms
+            Connection quality histogram: (161 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                    159      2      0      0      0      0      0      0      0
+                  98.8%   1.2%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%  100%  100%  100%
+            Latency variance histogram: (51514 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   42262    2693    4435    1504     542      78
+                   82.0%    5.2%    8.6%    2.9%    1.1%    0.2%
+        Rate stats received from remote host 7.6s ago:
+            Sent:  63.8 pkts/sec  18.8 K/sec
+            Recv:  64.0 pkts/sec  10.8 K/sec
+            Ping:16ms    Max latency variance: 7.3ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        Lifetime stats received from remote host 88.8s ago:
+            Totals
+                Sent:     45,852 pkts      18,180,096 bytes
+                Recv:     46,031 pkts      12,886,016 bytes
+                Recv w seq:     46,029 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (42800 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    42605      195        0        0        0        0        0        0        0
+                    99.5%     0.5%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               16ms   17ms   17ms   21ms   22ms
+            Connection quality histogram: (143 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                    143      0      0      0      0      0      0      0      0
+                 100.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%  100%  100%  100%
+            Latency variance histogram: (46022 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   38885    2411    3656     996      72       2
+                   84.5%    5.2%    7.9%    2.2%    0.2%    0.0%
+    
+[#2868143712 UDP steamid:76561199180617881@95.32.46.124:52423 '[DM]QDAST'] closed by app, linger requested but not needed (2039) NETWORK_DISCONNECT_KICKED
+Removing Steam Net Connection for 95.32.46.124:52423, handle #2868143712
+SourceTV kicked by Console (NETWORK_DISCONNECT_KICKED)
+L 08/29/2025 - 15:16:29: "SourceTV<2><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_KICKED")
+Setting shared equipment for 1220352153
+Equipping 0 in slot 15 for team 3
+Setting shared equipment for 1033170349
+Equipping 0 in slot 6 for team 2
+Setting shared equipment for 1033170349
+Equipping 0 in slot 6 for team 3
+814.828125 UNEXPECTED LONG FRAME DETECTED: 17.27ms elapsed, 17.02ms sim time, 1 ticks, 52149..52149.  (Last amnesty was 'client_disconnected', 4.44s ago)
+Server asked to sleep for 14.140ms, but plat time advanced by 2.206ms.  (We woke up 11.934ms early)
+SIGTERM received while server was **not** hibernati15:16:34 [INFO] (plugin:Managin plugin) Сервер уведомлен о смене карты
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[15:16:36.172] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

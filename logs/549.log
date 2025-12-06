@@ -1,0 +1,141 @@
+65%    0.14ms  HLTV
+  0.13ms    0.62%    0.13ms  Prediction
+  0.12ms    0.59%   21.12ms  Unaccounted
+  0.10ms    0.49%    0.10ms  Server PackEntities
+  0.10ms    0.49%    0.12ms  Server Physics
+
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "549_aim_map.dem":
+	Recording time 521.9,
+	Size 6605702 (197 per tick).
+	Animation data size 326574 (9 per tick).
+L 07/09/2025 - 16:05:43: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+Disconnect client '[DM]QDAST' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 3 '[DM]QDAST' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+CloseSteamNetConnection handle #90384095 (userdata 0)
+Disassociating NetChan [DM]QDAST @  (unknown) from Steam Net Connection handle #90384095 (userdata 0)
+Summary of connection [#90384095 UDP steamid:76561199180617881@95.32.25.200:1569 '[DM]QDAST']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  64.1 pkts/sec   9.3 K/sec
+            Recv:  64.1 pkts/sec  16.6 K/sec
+            Ping:17ms    Max latency variance: 33.8ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:     43,137 pkts       6,898,633 bytes
+                Recv:     43,265 pkts      11,295,026 bytes
+                Recv w seq:     43,264 pkts
+                Dropped   :          2 pkts   0.00%
+                OutOfOrder:          1 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (32078 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    30878      837      154       45       45       28       39       26       26
+                    96.3%     2.6%     0.5%     0.1%     0.1%     0.1%     0.1%     0.1%     0.1%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               17ms   18ms   18ms   24ms   34ms
+            Connection quality histogram: (135 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                    132      3      0      0      0      0      0      0      0
+                  97.8%   2.2%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%  100%  100%   99%
+            Latency variance histogram: (43247 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   31615    3110    4454    1862    1349     857
+                   73.1%    7.2%   10.3%    4.3%    3.1%    2.0%
+        Rate stats received from remote host 19.7s ago:
+            Sent:  63.9 pkts/sec  16.5 K/sec
+            Recv:  62.7 pkts/sec   8.9 K/sec
+            Ping:17ms    Max latency variance: 48.1ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        Lifetime stats received from remote host 80.6s ago:
+            Totals
+                Sent:     38,108 pkts       9,930,752 bytes
+                Recv:     38,017 pkts       6,149,120 bytes
+                Recv w seq:     38,015 pkts
+                Dropped   :          1 pkts   0.00%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping [S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[16:05:43.961] CSSharp: CGameSystem::Shutdown
+histogram: (27454 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    25663     1044      305      157      102       72       82       23        6
+                    93.5%     3.8%     1.1%     0.6%     0.4%     0.3%     0.3%     0.1%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               17ms   17ms   18ms   31ms   71ms
+            Connection quality histogram: (119 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                    118      1      0      0      0      0      0      0      0
+                  99.2%   0.8%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%  100%  100%  100%
+            Latency variance histogram: (38002 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   27575    2258    3423    1176    2949     621
+                   72.6%    5.9%    9.0%    3.1%    7.8%    1.6%
+    
+[#90384095 UDP steamid:76561199180617881@95.32.25.200:1569 '[DM]QDAST'] closed by app, linger requested but not needed (1001) NETWORK_DISCONNECT_SHUTDOWN
+Removing Steam Net Connection for 95.32.25.200:1569, handle #90384095
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 07/09/2025 - 16:05:43: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 07/09/2025 - 16:05:43: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code null

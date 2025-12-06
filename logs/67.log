@@ -1,0 +1,147 @@
+21:19:29 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+in/out = 0.70%/0.70%] CQ bloat: removed 1, max: 4, 1 ticks this frame
+244.671875 Long frame (WarmupPeriod): 15.54ms elapsed, 15.19ms sim time, 1 ticks, 15659..15659.
+248.562500 Long frame (WarmupPeriod): 43.15ms elapsed, 42.78ms sim time, 1 ticks, 15908..15908.
+252.093750 Long frame (WarmupPeriod): 26.69ms elapsed, 26.35ms sim time, 1 ticks, 16134..16134.
+253.562500 Long frame (WarmupPeriod): 21.97ms elapsed, 21.64ms sim time, 1 ticks, 16228..16228.
+255.984375 Long frame (WarmupPeriod): 26.44ms elapsed, 26.09ms sim time, 1 ticks, 16383..16383.
+258.546875 Long frame (WarmupPeriod): 21.30ms elapsed, 20.99ms sim time, 1 ticks, 16547..16547.
+262.390625 Long frame (WarmupPeriod): 29.44ms elapsed, 28.93ms sim time, 1 ticks, 16793..16793.
+262.828125 Long frame (WarmupPeriod): 26.26ms elapsed, 25.95ms sim time, 1 ticks, 16821..16821.
+267.453125 Long frame (WarmupPeriod): 31.26ms elapsed, 30.95ms sim time, 1 ticks, 17117..17117.
+267.859375 Long frame (WarmupPeriod): 39.56ms elapsed, 39.23ms sim time, 1 ticks, 17143..17143.
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 5 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+L 04/24/2025 - 21:19:29: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+Disconnect client 'Robert.' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 3 'Robert.' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+CloseSteamNetConnection handle #3730848648 (userdata 0)
+Disassociating NetChan Robert. @  (unknown) from Steam Net Connection handle #3730848648 (userdata 0)
+Summary of connection [#3730848648 UDP steamid:76561198993436077@213.217.0.59:54705 'Robert.']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  63.5 pkts/sec  10.1 K/sec
+            Recv:  64.3 pkts/sec  16.9 K/sec
+            Ping:9ms    Max latency variance: 13.9ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:     12,975 pkts       2,424,541 bytes
+                Recv:     13,657 pkts       3,665,352 bytes
+                Recv w seq:     13,656 pkts
+                Dropped   :          4 pkts   0.03%
+                OutOfOrder:          7 pkts   0.05%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (9313 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                     9299       14        0        0        0        0        0        0        0
+                    99.8%     0.2%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+                9ms    9ms   10ms   11ms   12ms
+            Connection quality histogram: (49 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     40      8      1      0      0      0      0      0      0
+                  81.6%  16.3%   2.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th
+              100%  100%   99%
+            Latency variance histogram: (13588 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   12161    1005     282      81      44      15
+                   89.5%    7.4%    2.1%    0.6%    0.3%    0.1%
+        Rate stats received from remote host 6.3s ago:
+            Sent:  64.0 pkts/sec  16.9 K/sec
+            Recv:  63.4 pkts/[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[21:19:29.855] CSSharp: CGameSystem::Shutdown
+sec   9.9 K/sec
+            Ping:9ms    Max latency variance: 8.3ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        Lifetime stats received from remote host 27.3s ago:
+            Totals
+                Sent:     11,925 pkts       3,185,664 bytes
+                Recv:     11,218 pkts       2,135,040 bytes
+                Recv w seq:     11,216 pkts
+                Dropped   :         25 pkts   0.22%
+                OutOfOrder:          5 pkts   0.04%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (7804 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                     7800        4        0        0        0        0        0        0        0
+                    99.9%     0.1%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+                9ms    9ms   10ms   11ms   12ms
+            Connection quality histogram: (39 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     21     17      1      0      0      0      0      0      0
+                  53.8%  43.6%   2.6%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th
+              100%   99%   99%
+            Latency variance histogram: (11121 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                    9809     986     270      32      20       4
+                   88.2%    8.9%    2.4%    0.3%    0.2%    0.0%
+    
+[#3730848648 UDP steamid:76561198993436077@213.217.0.59:54705 'Robert.'] closed by app, linger requested but not needed (1001) NETWORK_DISCONNECT_SHUTDOWN
+Removing Steam Net Connection for 213.217.0.59:54705, handle #3730848648
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 04/24/2025 - 21:19:29: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 04/24/2025 - 21:19:29: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code null

@@ -1,0 +1,79 @@
+21:35:15 [INFO] (plugin:Managin plugin) Сервер уведомлен о смене карты
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[21:35:16.469] CSSharp: CGameSystem::Shutdown
+DISCONNECT_DISCONNECT_BY_USER
+Steam Net connection #421455952 UDP steamid:76561198874435663@45.8.88.247:53253 'ИС' closed by peer, reason 1002: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Netchan 'ИС' closed unexpectedly: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+CloseSteamNetConnection handle #421455952 (userdata 1)
+Disassociating NetChan ИС @ 45.8.88.247:53253 (45.8.88.247:53253) from Steam Net Connection handle #421455952 (userdata 1)
+Removing Steam Net Connection for 45.8.88.247:53253, handle #421455952
+Disconnect client 'ИС' from server: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+L 04/28/2025 - 21:34:46: "ИС<4><[U:1:914169935]><CT>" disconnected (reason "NETWORK_DISCONNECT_DISCONNECT_BY_USER")
+Client 4 'ИС' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+SV:  Dropped client 'ИС' from server(2): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+810.750000 UNEXPECTED LONG FRAME DETECTED: 46.33ms elapsed, 46.00ms sim time, 1 ticks, 51888..51888.  (Last amnesty was 'client_disconnected', 1.34s ago)
+826.859375 UNEXPECTED LONG FRAME DETECTED: 24.72ms elapsed, 2.45ms sim time, 1 ticks, 52919..52919.
+828.875000 UNEXPECTED LONG FRAME DETECTED: 19.64ms elapsed, 1.52ms sim time, 1 ticks, 53048..53048.
+SourceTV kicked by Console (NETWORK_DISCONNECT_KICKED)
+L 04/28/2025 - 21:35:09: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_KICKED")
+837.546875 UNEXPECTED LONG FRAME DETECTED: 17.63ms elapsed, 17.32ms sim time, 1 ticks, 53603..53603.  (Last amnesty was 'client_disconnected', 4.44s ago)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "93_de_nuke.dem":
+	Recording time 831.3,
+	Size 33562426 (630 per tick).
+	Animation data size 7461900 (140 per tick).
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 04/28/2025 - 21:35:16: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 04/28/2025 - 21:35:16: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code null

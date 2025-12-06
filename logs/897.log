@@ -1,0 +1,85 @@
+23:23:59 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+23:24:00 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из @event: 0
+23:24:00 [INFO] (plugin:Managin plugin) Некорректный игрок
+23:24:00 [INFO] (plugin:Managin plugin) False
+23:24:00 [INFO] (plugin:Managin plugin) False
+23:24:00 [INFO] (plugin:Managin plugin) True
+23:24:00 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из UserId: 0
+23:24:00 [WARN] (plugin:Managin plugin) Не удалось получить SteamID при дисконнекте
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+5 - 23:23:59: Team "TERRORIST" triggered "SFUI_Notice_Terrorists_Win" (CT "2") (T "1")
+L 11/25/2025 - 23:23:59: Team "CT" scored "2" with "1" players
+L 11/25/2025 - 23:23:59: Team "TERRORIST" scored "1" with "2" players
+L 11/25/2025 - 23:23:59: MatchStatus: Team "CT" is unset.
+L 11/25/2025 - 23:23:59: MatchStatus: Team "TERRORIST" is unset.
+L 11/25/2025 - 23:23:59: MatchStatus: Score: 2:1 on map "aim_map_cartoon" RoundsPlayed: 3
+L 11/25/2025 - 23:23:59: World triggered "Round_End"
+L 11/25/2025 - 23:23:59: "Sox<8><BOT><TERRORIST>" money change 5400+3000 = $8400 (tracked)
+L 11/25/2025 - 23:23:59: "Robert.<4><[U:1:1033170349]><CT>" money change 7500+1400 = $8900 (tracked)
+L 11/25/2025 - 23:23:59: "секс<6><STEAM_ID_PENDING><CT>" money change 6900+1400 = $8300 (tracked)
+Client 3 'Robert.' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+SV:  Dropped client 'Robert.' from server(2): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+L 11/25/2025 - 23:23:59: "Specialist<8><BOT><>" connected, address "(unknown)"
+ClientPutInServer create new player controller [Specialist]
+L 11/25/2025 - 23:23:59: "Specialist<8><BOT><>" entered the game
+[Specialist] cl_interp_ratio='', LerpTime=0
+"Specialist<8><BOT><Unassigned>" ChangeTeam() CTMDBG , team 0, req team 3 willSwitch 0, 575.78 
+L 11/25/2025 - 23:23:59: "Specialist<8><BOT>" switched from team <Unassigned> to <CT>
+L 11/25/2025 - 23:23:59: "Specialist<8><BOT><CT>" picked up "knife"
+L 11/25/2025 - 23:23:59: "Specialist<8><BOT><CT>" picked up "hkp2000"
+575.781250 Long frame (RoundOver): 52.35ms elapsed, 52.08ms sim time, 1 ticks, 36850..36850.
+L 11/25/2025 - 23:23:59: Match pause is enabled - mp_pause_match
+L 11/25/2025 - 23:23:59: "Specialist<8><BOT><CT>" picked up "ak47"
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "897_aim_map_cartoon.dem":
+	Recording time 575.0,
+	Size 9068734 (246 per tick).
+	Animation data size 404980 (11 per tick).
+L 11/25/2025 - 23:24:00: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 11/25/2025 - 23:24:00: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 13 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 13 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 11/25/2025 - 23:24:00: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+Requested non-existent write path USRLOCAL!
+MainLoop returning
+CSharedEdictChangeInfo high water mark 502
+Source2Shutdo[23:24:00.979] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

@@ -1,0 +1,50 @@
+13:42:37 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+oat: removed 3, max: 4, 1 ticks this frame
+[Tick 22591]['[DM]QDAST' depth=5 (21208..21212) ping=16ms, loss in/out = 0.00%/0.00%] CQ bloat: removed 2, max: 4, 1 ticks this frame
+[Tick 22600]['[DM]QDAST' empty starved x1=15.6ms ping=16ms, loss in/out = 0.00%/0.00%] LATE Recv usercmd 21216.  Margin:  9.6ms net +-1 queue = -6.1 total
+[Tick 22602]['[DM]QDAST' empty starved x4=62.5ms ping=16ms, loss in/out = 0.00%/0.00%] generating substitute command 21218 from 21218
+[Tick 22603]['[DM]QDAST' empty starved x4=62.5ms ping=17ms, loss in/out = 0.00%/0.00%] LATE Recv usercmd 21217.  Margin:  9.8ms net +-2 queue =-21.4 total
+[Tick 22603]['[DM]QDAST' empty starved x4=62.5ms ping=17ms, loss in/out = 0.00%/0.00%] LATE Recv usercmd 21218.  Margin:  9.8ms net +-1 queue = -5.8 total
+[Tick 22606]['[DM]QDAST' empty starved x1=15.6ms ping=17ms, loss in/out = 0.00%/0.00%] LATE Recv usercmd 21221.  Margin:  8.4ms net +-1 queue = -7.2 total
+[Tick 22607]['[DM]QDAST' empty starved x2=31.2ms ping=17ms, loss in/out = 0.00%/0.00%] LATE Recv usercmd 21222.  Margin:  5.1ms net +-1 queue =-10.6 total
+[Tick 22608]['[DM]QDAST' empty starved x3=46.9ms ping=17ms, loss in/out = 0.00%/0.00%] LATE Recv usercmd 21223.  Margin:  6.1ms net +-1 queue = -9.5 total
+[Tick 22608]['[DM]QDAST' empty starved x4=62.5ms ping=17ms, loss in/out = 0.00%/0.00%] generating substitute command 21223 from 21223
+[#2076268958 UDP steamid:76561199180617881@95.32.46.124:60774 '[DM]QDAST'] closed by peer (1002): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+[Tick 22699]['[DM]QDAST' empty starved x4=62.5ms ping=16ms, loss in/out = 1.68%/1.68%] generating substitute command 21312 from 21312
+Steam Net connection #2076268958 UDP steamid:76561199180617881@95.32.46.124:60774 '[DM]QDAST' closed by peer, reason 1002: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Netchan '[DM]QDAST' closed unexpectedly: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+CloseSteamNetConnection handle #2076268958 (userdata 0)
+Disassociating NetChan [DM]QDAST @ 95.32.46.124:60774 (95.32.46.124:60774) from Steam Net Connection handle #2076268958 (userdata 0)
+Removing Steam Net Connection for 95.32.46.124:60774, handle #2076268958
+Disconnect client '[DM]QDAST' from server: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+L 08/29/2025 - 13:42:36: "[DM]QDAST<0><[U:1:1220352153]><TERRORIST>" disconnected (reason "NETWORK_DISCONNECT_DISCONNECT_BY_USER")
+L 08/29/2025 - 13:42:36: "[DM]QDAST<0><[U:1:1220352153]><TERRORIST>" [-5901 5129 -11984] committed suicide with "world"
+L 08/29/2025 - 13:42:36: World triggered "SFUI_Notice_Round_Draw" (CT "0") (T "0")
+L 08/29/2025 - 13:42:36: Team "CT" scored "0" with "1" players
+L 08/29/2025 - 13:42:36: Team "TERRORIST" scored "0" with "1" players
+L 08/29/2025 - 13:42:36: MatchStatus: Team "CT" is unset.
+L 08/29/2025 - 13:42:36: MatchStatus: Team "TERRORIST" is unset.
+L 08/29/2025 - 13:42:36: MatchStatus: Score: 0:0 on map "aim_redline" RoundsPlayed: 0
+L 08/29/2025 - 13:42:36: World triggered "Round_End"
+Client 0 '[DM]QDAST' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+SV:  Dropped client '[DM]QDAST' from server(2): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+354.687500 Long frame (RoundOver): 26.14ms elapsed, 25.81ms sim time, 1 ticks, 22700..22700.
+L 08/29/2025 - 13:42:36: Match pause is enabled - mp_pause_match
+Server asked to sleep for 13.807ms, but plat time advanced by 12.664ms.  (We woke up 1.143ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "646_aim_redline.dem":
+	Recording time 196.5,
+	Size 2948795 (234 per tick).
+	Animation data size 111752 (8 per tick).
+L 08/29/2025 - 13:42:37: "SourceTV<1><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerV[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[13:42:39.063] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

@@ -1,0 +1,77 @@
+'[DM]QDAST' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+SV:  Dropped client '[DM]QDAST' from server(39): NETWORK_DISCONNECT_KICKED
+CloseSteamNetConnection handle #3559179695 (userdata 1)
+Disassociating NetChan [DM]QDAST @  (unknown) from Steam Net Connection handle #3559179695 (userdata 1)
+Summary of connection [#3559179695 UDP steamid:76561199180617881@95.32.37.63:50817 '[DM]QDAST']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  64.0 pkts/sec  11.7 K/sec
+            Recv:  63.6 pkts/sec  21.8 K/sec
+            Ping:20ms    Max latency variance: 16.4ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:      1,749 pkts         482,891 bytes
+                Recv:      1,828 pkts         684,478 bytes
+                Recv w seq:      1,824 pkts
+                Dropped   :          1 pkts   0.05%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (1557 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                     1488       66        2        0        0        0        1        0        0
+                    95.6%     4.2%     0.1%     0.0%     0.0%     0.0%     0.1%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               19ms   20ms   20ms   25ms   28ms
+            Connection quality histogram: (6 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                      5      1      0      0      0      0      0      0      0
+                  83.3%  16.7%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th
+              100%  100%
+            Latency variance histogram: (1820 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                    1441     114     118      95      44       8
+                   79.2%    6.3%    6.5%    5.2%    2.4%    0.4%
+        Rate stats received from remote host 11.5s ago:
+            Sent:  63.4 pkts/sec  25.8 K/sec
+            Recv:  64.8 pkts/sec  21.9 K/sec
+            Ping:19ms    Max latency variance: 20.7ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        No lifetime stats received from remote host
+    
+[#3559179695 UDP steamid:76561199180617881@95.32.37.63:50817 '[DM]QDAST'] closed by app, linger requested but not needed (2039) NETWORK_DISCONNECT_KICKED
+Removing Steam Net Connection for 95.32.37.63:50817, handle #3559179695
+SourceTV kicked by Console (NETWORK_DISCONNECT_KICKED)
+L 08/10/2025 - 20:58:15: "SourceTV<2><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_KICKED")
+32.468750 Long frame (FreezePeriod): 25.82ms elapsed, 1.48ms sim time, 1 ticks, 2078..2078.
+L 08/10/2025 - 20:58:17: World triggered "Round_Start"
+VProfLite started.
+Server asked to sleep for 14.168ms, but plat time advanced by 0.560ms.  (We woke up 13.608ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 5 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' poll group
+C[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[20:58:23.746] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

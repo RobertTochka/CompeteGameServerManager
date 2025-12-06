@@ -1,0 +1,82 @@
+18:09:50 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+268.781250 UNEXPECTED LONG FRAME DETECTED: 50.11ms elapsed, 49.73ms sim time, 1 ticks, 17202..17202.
+Framerate spike report
+FrameTotal:   50.22ms, tolerance:    5.01ms
+
+excl ms   excl %   incl ms   group
+--------  -------  --------  --------------
+ 49.33ms   98.23%   49.76ms  Server Simulation
+  0.18ms    0.37%   50.12ms  Unaccounted
+  0.10ms    0.20%    0.10ms  Server LateWake
+  0.09ms    0.18%    0.22ms  Server Game
+  0.08ms    0.16%    0.08ms  Server PackEntities
+  0.07ms    0.15%    0.07ms  Server Physics
+  0.06ms    0.12%    0.14ms  Frame Boundary
+  0.05ms    0.10%    0.05ms  Server CheckTransmit
+  0.05ms    0.09%    0.05ms  HLTV
+  0.04ms    0.09%    0.05ms  EventFrameBoundary_t
+  0.04ms    0.07%    0.04ms  Client Input/Output
+
+"SourceTV<0><BOT><Unassigned>" OnPreResetRound => CTMDBG, team 0  will switch 0 268.78 
+Using spawn points configuration 0x8B98259B
+L 09/18/2025 - 18:09:49: Starting Freeze period
+L 09/18/2025 - 18:09:49: JSON_BEGIN{
+L 09/18/2025 - 18:09:49: "name": "round_stats",
+L 09/18/2025 - 18:09:49: "round_number" : "1",
+L 09/18/2025 - 18:09:49: "score_t" : "0",
+L 09/18/2025 - 18:09:49: "score_ct" : "0",
+L 09/18/2025 - 18:09:49: "map" : "aim_map1v1cfg",
+L 09/18/2025 - 18:09:49: "server" : "Counter-Strike 2",
+L 09/18/2025 - 18:09:49: "fields" : "             accountid,   team,  money,  kills, deaths,assists,    dmg,    hsp,    kdr,    adr,    mvp,     ef,     ud,     3k,     4k,     5k,clutchk, firstk,pistolk,sniperk, blindk,  bombk,firedmg,uniquek,  dinks,chickenk"
+L 09/18/2025 - 18:09:49: "players" : {
+L 09/18/2025 - 18:09:49: "player_0" : "                   0,      0,  60000,      0,      0,      0,   0.00,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,0.000000,0.000000,      0,      0,      0"
+L 09/18/2025 - 18:09:49: }}JSON_END
+L 09/18/2025 - 18:09:49: World triggered "Match_Start" on "aim_map1v1cfg"
+L 09/18/2025 - 18:09:49: MatchStatus: Team "CT" is unset.
+L 09/18/2025 - 18:09:49: MatchStatus: Team "TERRORIST" is unset.
+L 09/18/2025 - 18:09:49: MatchStatus: Score: 0:0 on map "aim_map1v1cfg" RoundsPlayed: -1
+Recording SourceTV replay to 717_aim_map1v1cfg.dem...
+playdemo 717_aim_map1v1cfg.dem
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "717_aim_map1v1cfg.dem":
+	Recording time 105.7,
+	Size 590175 (87 per tick).
+	Animation data size 1292 (0 per tick).
+L 09/18/2025 - 18:09:50: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 09/18/2025 - 18:09:51: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 09/18/2025 - 18:09:51: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existe[18:09:51.401] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

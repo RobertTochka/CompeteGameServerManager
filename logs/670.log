@@ -1,0 +1,50 @@
+['ИС' empty starved x4=62.5ms ping=9ms, loss in/out = 0.00%/0.00%] generating substitute command 24138 from 24138
+Steam Net connection #2309055086 UDP steamid:76561198874435663@45.8.88.247:59744 'ИС' closed by peer, reason 1002: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Netchan 'ИС' closed unexpectedly: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+CloseSteamNetConnection handle #2309055086 (userdata 0)
+Disassociating NetChan ИС @ 45.8.88.247:59744 (45.8.88.247:59744) from Steam Net Connection handle #2309055086 (userdata 0)
+Removing Steam Net Connection for 45.8.88.247:59744, handle #2309055086
+Disconnect client 'ИС' from server: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+L 09/02/2025 - 21:30:03: "ИС<1><[U:1:914169935]><TERRORIST>" disconnected (reason "NETWORK_DISCONNECT_DISCONNECT_BY_USER")
+L 09/02/2025 - 21:30:03: "ИС<1><[U:1:914169935]><TERRORIST>" [-53 -41 160] committed suicide with "world"
+Client 1 'ИС' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+SV:  Dropped client 'ИС' from server(2): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Setting shared equipment for 914169935
+Equipping 0 in slot 5 for team 2
+Setting shared equipment for 914169935
+Equipping 0 in slot 8 for team 2
+Setting shared equipment for 914169935
+Equipping 0 in slot 18 for team 2
+Setting shared equipment for 914169935
+Equipping 0 in slot 8 for team 3
+Setting shared equipment for 914169935
+Equipping 0 in slot 18 for team 3
+386.109375 Long frame (client_disconnected): 21.74ms elapsed, 2.00ms sim time, 1 ticks, 24711..24711.
+[#3580709348 UDP steamid:76561198794459638@95.32.201.163:6095 'kamilaxaip'] closed by peer (1002): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Steam Net connection #3580709348 UDP steamid:76561198794459638@95.32.201.163:6095 'kamilaxaip' closed by peer, reason 1002: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+Netchan 'kamilaxaip' closed unexpectedly: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+CloseSteamNetConnection handle #3580709348 (userdata 1)
+Disassociating NetChan kamilaxaip @ 95.32.201.163:6095 (95.32.201.163:6095) from Steam Net Connection handle #3580709348 (userdata 1)
+Removing Steam Net Connection for 95.32.201.163:6095, handle #3580709348
+Disconnect client 'kamilaxaip' from server: NETWORK_DISCONNECT_DISCONNECT_BY_USER
+L 09/02/2025 - 21:30:05: "kamilaxaip<2><[U:1:834193910]><CT>" disconnected (reason "NETWORK_DISCONNECT_DISCONNECT_BY_USER")
+Client 2 'kamilaxaip' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+SV:  Dropped client 'kamilaxaip' from server(2): NETWORK_DISCONNECT_DISCONNECT_BY_USER
+388.406250 UNEXPECTED LONG FRAME DETECTED: 17.51ms elapsed, 17.26ms sim time, 1 ticks, 24858..24858.  (Last amnesty was 'client_disconnected', 0.72s ago)
+389.437500 UNEXPECTED LONG FRAME DETECTED: 36.78ms elapsed, 1.26ms sim time, 1 ticks, 24924..24924.  (Last amnesty was 'client_disconnected', 1.77s ago)
+390.031250 UNEXPECTED LONG FRAME DETECTED: 17.10ms elapsed, 16.82ms sim time, 1 ticks, 24962..24962.  (Last amnesty was 'client_disconnected', 2.35s ago)
+390.343750 UNEXPECTED LONG FRAME DETECTED: 26.94ms elapsed, 1.56ms sim time, 1 ticks, 24982..24982.  (Last amnesty was 'client_disconnected', 2.68s ago)
+395.796875 UNEXPECTED LONG FRAME DETECTED: 32.67ms elapsed, 1.34ms sim time, 1 ticks, 25331..25331.
+397.437500 UNEXPECTED LONG FRAME DETECTED: 16.87ms elapsed, 16.59ms sim time, 1 ticks, 25436..25436.
+398.218750 UNEXPECTED LONG FRAME DETECTED: 36.64ms elapsed, 36.37ms sim time, 1 ticks, 25486..25486.
+399.375000 UNEXPECTED LONG FRAME DETECTED: 26.56ms elapsed, 26.28ms sim time, 1 ticks, 25560..25560.
+401.546875 UNEXPECTED LONG FRAME DETECTED: 15.60ms elapsed, 15.12ms sim time, 1 ticks, 25699..25699.
+409.078125 UNEXPECTED LONG FRAME DETECTED: 20.48ms elapsed, 1.27ms sim time, 1 ticks, 26181..26181.
+Server asked to sleep for 13.818ms, but plat time advanced by 9.291ms.  (We woke up 4.527ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnectin[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[21:30:31.523] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

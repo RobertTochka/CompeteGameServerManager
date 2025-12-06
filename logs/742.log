@@ -1,0 +1,76 @@
+21:51:10 [INFO] (plugin:Managin plugin) Начинаю попытку отменить матч
+21:51:10 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+21:51:10 [INFO] (plugin:Managin plugin) Начинаю попытку отменить матч
+Server asked to sleep for 11.773ms, but plat time advanced by 7.562ms.  (We woke up 4.211ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+L 09/23/2025 - 21:51:10: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+Disconnect client 'kamilaxaip' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 1 'kamilaxaip' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+CloseSteamNetConnection handle #3962683003 (userdata 0)
+Disassociating NetChan kamilaxaip @  (unknown) from Steam Net Connection handle #3962683003 (userdata 0)
+Summary of connection [#3962683003 UDP steamid:76561198794459638@95.32.159.242:1183 'kamilaxaip']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  63.7 pkts/sec  11.4 K/sec
+            Recv:  47.3 pkts/sec  13.7 K/sec
+            Ping:11ms    Max latency variance: 2.7ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.42%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:     16,567 pkts       2,661,472 bytes
+                Recv:     14,021 pkts       3,609,093 bytes
+                Recv w seq:     14,020 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:        608 pkts   4.34%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (8342 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                     8314       27        0        0        0        0        1        0        0
+                    99.7%     0.3%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               11ms   12ms   13ms   14ms   16ms
+            Connection quality histogram: (53 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     18      3      2      3     21      6      0      0      0
+                  34.0%   5.7%   3.8%   5.7%  39.6%  11.3%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+               94%   91%   87%   87%
+            Latency variance histogram: (12952 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                    9012    2643    1168      67      52      10
+                   69.6%   20.4%    9.0%    0.5%    0.4%    0.1%
+        Rate stats received from remote host 7.2s ago:
+            Sent:  36.4 pkts/sec  11.1 K/sec
+            Recv:  64.2 pkts/sec  16.4 K/sec
+            Ping:11ms    Max latency variance: 30.8ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        Lifetime stats received from remote host 27.8s ago:
+            Totals
+                Sent:     12,594 pkts       3,155,968 bytes
+                Recv:     14,802 pkts       2,281,472 bytes
+                Recv w seq:     14,800 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (6973 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                     6954       13        6        0        0        0        0        0        0[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[21:51:11.475] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

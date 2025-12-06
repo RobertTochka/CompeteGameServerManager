@@ -1,0 +1,79 @@
+15:10:13 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[15:10:14.782] CSSharp: CGameSystem::Shutdown
+0,      0,      0,      0,      0"
+L 09/11/2025 - 15:10:11: "player_1" : "                   0,      2,  60000,      0,      0,      0,      0,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0"
+L 09/11/2025 - 15:10:11: "player_2" : "                   0,      3,  60000,      0,      0,      0,      0,   0.00,   0.00,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0,      0"
+L 09/11/2025 - 15:10:11: }}JSON_END
+L 09/11/2025 - 15:10:11: "Dragomir<1><<none>><TERRORIST>" left buyzone with [ ]
+L 09/11/2025 - 15:10:11: "Bank<2><<none>><CT>" left buyzone with [ ]
+L 09/11/2025 - 15:10:11: World triggered "Match_Start" on "de_nuke"
+L 09/11/2025 - 15:10:11: MatchStatus: Team "CT" is unset.
+L 09/11/2025 - 15:10:11: MatchStatus: Team "TERRORIST" is unset.
+L 09/11/2025 - 15:10:11: MatchStatus: Score: 0:0 on map "de_nuke" RoundsPlayed: -1
+271.781250 Long frame (DemoStartRecording): 59.92ms elapsed, 10.24ms sim time, 4 ticks, 17391..17394.
+Recording SourceTV replay to 683_de_nuke.dem...
+playdemo 683_de_nuke.dem
+272.375000 Long frame (WarmupPeriod): 37.40ms elapsed, 0.80ms sim time, 1 ticks, 17432..17432.
+273.062500 Long frame (WarmupPeriod): 22.94ms elapsed, 0.93ms sim time, 1 ticks, 17476..17476.
+Server asked to sleep for 14.101ms, but plat time advanced by 5.934ms.  (We woke up 8.167ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 3 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "683_de_nuke.dem":
+	Recording time 106.6,
+	Size 907484 (132 per tick).
+	Animation data size 3705 (0 per tick).
+L 09/11/2025 - 15:10:14: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 09/11/2025 - 15:10:14: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 11 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+MainLoop returning
+CSharedEdictChangeInfo high water mark 503
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Fo
+Process exited with code null

@@ -1,0 +1,83 @@
+21:10:09 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из @event: 0
+21:10:09 [INFO] (plugin:Managin plugin) Некорректный игрок
+21:10:09 [INFO] (plugin:Managin plugin) False
+21:10:09 [INFO] (plugin:Managin plugin) False
+21:10:09 [INFO] (plugin:Managin plugin) True
+21:10:09 [INFO] (plugin:Managin plugin) SteamId ливнувшего игрока из UserId: 0
+21:10:09 [WARN] (plugin:Managin plugin) Не удалось получить SteamID при дисконнекте
+w high water mark reached by ИС at 293 messages
+Netchan queued message new high water mark reached by ИС at 365 messages
+[Tick 6820]['ИС' depth=5 (5819..5823) ping=1ms, loss in/out = 2.32%/2.32%] CQ bloat: removed 94, max: 4, 1 ticks this frame
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "846_aim_centros.dem":
+	Recording time 105.5,
+	Size 2043860 (302 per tick).
+	Animation data size 195254 (28 per tick).
+L 11/02/2025 - 21:10:09: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+Disconnect client 'ИС' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 3 'ИС' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+CloseSteamNetConnection handle #2756807175 (userdata 0)
+Disassociating NetChan ИС @  (unknown) from Steam Net Connection handle #2756807175 (userdata 0)
+Summary of connection [#2756807175 UDP steamid:76561198874435663@188.126.61.111:50133 'ИС']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  42.1 pkts/sec   5.2 K/sec
+            Recv:  64.1 pkts/sec  17.8 K/sec
+            Ping:1ms    Max latency variance: 18.3ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:      5,771 pkts       1,227,787 bytes
+                Recv:      6,062 pkts       1,513,069 bytes
+                Recv w seq:      6,061 pkts
+                Dropped   :          1 pkts   0.02%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (5325 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                     5319        6        0        0        0        0        0        0        0
+                    99.9%     0.1%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+                2ms    2ms    2ms    4ms    6ms
+            Connection quality histogram: (20 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     19      1      0      0      0      0      0      0      0
+                  95.0%   5.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th
+              100%  100%   99%
+            Latency variance histogram: (6056 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                    5834      39      73      33      66      11
+                   96.3%    0.6%    1.2%    0.5%    1.1%    0.2%
+        Rate stats received from remote host 6.3s ago:
+            Sent:  63.5 pkts/sec  15.4 K/sec
+            Recv:  62.9 pkts/sec  10.7 K/sec
+            Ping:2ms    Max latency variance: 8.1ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        No lifetime stats received from remote host
+    
+[#2756807175 UDP steamid:76561198874435663@188.126.61.111:50133 'ИС'] closed by app, linger requested but not needed (1001) NETWORK_DISCONNECT_SHUTDOWN
+Removing Steam Net Connection for 188.126.61.111:50133, handle #2756807175
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[21:10:10.107] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

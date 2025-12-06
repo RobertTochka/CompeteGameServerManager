@@ -1,0 +1,108 @@
+22:25:49 [INFO] (plugin:Managin plugin) Сервер уведомлен о смене карты
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+33
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 8 )
+HostStateRequest::Start(HSR_QUIT)
+Changelevel to de_nuke
+changelevel "de_nuke"
+CHostStateMgr::QueueNewRequest( Changelevel (de_nuke), 9 )
+Sending S2C_CHALLENGE [0 auth 3] to 46.164.221.81:1333
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "103_de_dust2.dem":
+	Recording time 905.3,
+	Size 38095925 (657 per tick).
+	Animation data size 8401718 (145 per tick).
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+Disconnect client 'ИС' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 4 'ИС' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+CloseSteamNetConnection handle #208305504 (userdata 0)
+Disassociating NetChan ИС @  (unknown) from Steam Net Connection handle #208305504 (userdata 0)
+Summary of connection [#208305504 UDP steamid:76561198874435663@45.8.88.247:57587 'ИС']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  26.8 pkts/sec  15.5 K/sec
+            Recv:  69.1 pkts/sec   6.7 K/sec
+            Ping:13ms    Max latency variance: 22.7ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:        139 pkts          80,154 bytes
+                Recv:        402 pkts          63,099 bytes
+                Recv w seq:        401 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (66 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                       63        3        0        0        0        0        0        0        0
+                    95.5%     4.5%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               13ms   13ms   14ms   21ms   31ms
+            No connection quality distribution available.  (1 measurement intervals)
+            Latency variance histogram: (399 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                     344      23      13      10       7       2
+                   86.2%    5.8%    3.3%    2.5%    1.8%    0.5%
+        No rate stats received from remote host
+        No lifetime stats received from remote host
+    
+[#208305504 UDP steamid:76561198874435663@45.8.88.247:57587 'ИС'] closed by app, linger requested but not needed (1001) NETWORK_DISCONNECT_SHUTDOWN
+Removing Steam Net Connection for 45.8.88.247:57587, handle #208305504
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 04/29/2025 - 22:25:50: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::Remo[22:25:51.130] CSSharp: CGameSystem::Shutdown
+veAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 04/29/2025 - 22:25:50: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Discarding pending request 'Quitting, 8'
+HostStateRequest::Start(HSR_GAME):  loop(levelload) id(9) addons() desc(Changelevel (de_nuke))
+SwitchToLoop levelload requested:  id [9] addons []
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+} Dispatched EventAppShutdown_t
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code null

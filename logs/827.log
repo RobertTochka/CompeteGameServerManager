@@ -1,0 +1,209 @@
+rame
+"Hellboy<0><[U:1:1037881445]><TERRORIST>" OnPreResetRound => CTMDBG, team 2  will switch 0 420.50 
+"ИС<1><[U:1:914169935]><CT>" OnPreResetRound => CTMDBG, team 3  will switch 0 420.50 
+Using spawn points configuration 0xFDC2D19F
+[Tick 26929]['ИС' depth=5 (18439..18443) ping=14ms, loss in/out = 0.00%/0.00%] CQ bloat: removed 1, max: 4, 1 ticks this frame
+[Tick 26936]['ИС' depth=5 (18447..18451) ping=14ms, loss in/out = 0.00%/0.00%] CQ bloat: removed 1, max: 4, 1 ticks this frame
+[Tick 26938]['ИС' depth=5 (18451..18455) ping=14ms, loss in/out = 0.00%/0.00%] CQ bloat: removed 2, max: 4, 1 ticks this frame
+[Tick 26943]['ИС' depth=5 (18457..18461) ping=14ms, loss in/out = 0.00%/0.00%] CQ bloat: removed 1, max: 4, 1 ticks this frame
+[Tick 26994]['ИС' depth=5 (18500..18504) ping=41ms, loss in/out = 0.00%/0.00%] CQ bloat: removed 1, max: 4, 1 ticks this frame
+[Tick 26997]['ИС' depth=5 (18505..18509) ping=19ms, loss in/out = 0.00%/0.00%] CQ bloat: removed 2, max: 4, 1 ticks this frame
+[Tick 26998]['ИС' depth=5 (18509..18513) ping=19ms, loss in/out = 0.00%/0.00%] CQ bloat: removed 3, max: 4, 1 ticks this frame
+[Tick 26999]['ИС' depth=5 (18511..18515) ping=19ms, loss in/out = 0.00%/0.00%] CQ bloat: removed 1, max: 4, 1 ticks this frame
+[Tick 27203]['ИС' depth=5 (18694..18698) ping=25ms, loss in/out = 0.00%/0.00%] CQ bloat: removed 4, max: 4, 1 ticks this frame
+[Tick 27205]['ИС' depth=5 (18699..18703) ping=37ms, loss in/out = 0.00%/0.00%] CQ bloat: removed 3, max: 4, 1 ticks this frame
+[Tick 27206]['ИС' depth=5 (18703..18707) ping=37ms, loss in/out = 0.00%/0.00%] CQ bloat: removed 3, max: 4, 1 ticks this frame
+[Tick 27207]['ИС' depth=5 (18705..18709) ping=36ms, loss in/out = 0.00%/0.00%] CQ bloat: removed 1, max: 4, 1 ticks this frame
+[Tick 27208]['ИС' depth=5 (18709..18713) ping=36ms, loss in/out = 0.00%/0.00%] CQ bloat: removed 3, max: 4, 1 ticks this frame
+[Tick 27215]['ИС' depth=5 (18723..18727) ping=27ms, loss in/out = 0.00%/0.00%] CQ bloat: removed 7, max: 4, 1 ticks this frame
+[Tick 27217]['ИС' depth=5 (18727..18731) ping=27ms, loss in/out = 0.00%/0.00%] CQ bloat: removed 2, max: 4, 1 ticks this frame
+[Tick 27218]['ИС' depth=5 (18731..18735) ping=27ms, loss in/out = 0.00%/0.00%] CQ bloat: removed 3, max: 4, 1 ticks this frame
+[Tick 27219]['ИС' depth=5 (18733..18737) ping=25ms, loss in/out = 0.00%/0.00%] CQ bloat: removed 1, max: 4, 1 ticks this frame
+Server asked to sleep for 13.618ms, but plat time advanced by 4.732ms.  (We woke up 8.886ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+Disconnect client 'ИС' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 1 'ИС' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+CloseSteamNetConnection handle #2505527038 (userdata 1)
+Disassociating NetChan ИС @  (unknown) from Steam Net Connection handle #2505527038 (userdata 1)
+Summary of connection [#2505527038 UDP steamid:76561198874435663@77.45.157.37:50920 'ИС']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  67.2 pkts/sec  22.1 K/sec
+            Recv:  55.6 pkts/sec  19.6 K/sec
+            Ping:24ms    Max latency variance: 2.7ms
+            Quality: 98.6%  (Dropped:0.00%  WeirdSeq:1.44%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:     20,507 pkts       5,951,008 bytes
+                Recv:     18,051 pkts       6,371,972 bytes
+                Recv w seq:     18,050 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:        139 pkts   0.77%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (11352 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                     7426     3407      324       89       43       19       25       16        3
+                    65.4%    30.0%     2.9%     0.8%     0.4%     0.2%     0.2%     0.1%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               15ms   21ms   28ms   48ms   66ms
+            Connection quality histogram: (69 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     19     33     13      1      1      2      0      0      0
+                  27.5%  47.8%  18.8%   1.4%   1.4%   2.9%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+               99%   99%   95%   89%
+            Latency variance histogram: (17713 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   13053    4265     216      75      82      22
+                   73.7%   24.1%    1.2%    0.4%    0.5%    0.1%
+        Rate stats received from remote host 18.1s ago:
+            Sent:  62.9 pkts/sec  27.7 K/sec
+            Recv:  63.7 pkts/sec  15.1 K/sec
+            Ping:16ms    Max latency variance: 45.8ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        Lifetime stats received from remote host 119.6s ago:
+            Totals
+                Sent:     10,881 pkts       3,590,144 bytes
+                Recv:     12,787 pkts       3,663,872 bytes
+                Recv w seq:     12,785 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:         30 pkts   0.23%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (8083 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                     4264     2953      516      147       77       33       59       26        8
+                    52.8%    36.5%     6.4%     1.8%     1.0%     0.4%     0.7%     0.3%     0.1%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               15ms   26ms   36ms   83ms  144ms
+            Connection quality histogram: (46 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     37      7      1      1      0      0      0      0      0
+                  80.4%  15.2%   2.2%   2.2%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th
+              100%  100%   99%
+            Latency variance histogram: (12667 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                    2653    1260    2197    2007    4013     537
+                   20.9%    9.9%   17.3%   15.8%   31.7%    4.2%
+    
+[#2505527038 UDP steamid:76561198874435663@77.45.157.37:50920 'ИС'] closed by app, linger requested but not needed (1001) NETWORK_DISCONNECT_SHUTDOWN
+Removing Steam Net Connection for 77.45.157.37:50920, handle #2505527038
+Disconnect client 'Hellboy' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 0 'Hellboy' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+Server is hibernating
+ResetGameConVarsToDefaults
+CSource2Server::ApplyGameSettings game settings payload received:
+  ::ExecGameTypeCfg {
+    map {
+      mapname aim_centros
+    }
+    launchoptions {
+      customgamemode 3568677994
+      levelname aim_centros
+      mode dedicated
+      loadmap int( 1 = 0x1 )
+      changelevel int( 1 = 0x1 )
+      map aim_centros
+      mapgroup 
+      requires_attr 
+      requires_attr_value int( -1 = 0xFFFFFFFF )
+      requires_attr_reward 
+      reward_drop_list int( -1 = 0xFFFFFFFF )
+      numSlots int( 10 = 0xA )
+      c_game_type int( 0 = 0x0 )
+      c_game_mode int( 1 = 0x1 )
+      default_game_type int( -1 = 0xFFFFFFFF )
+      default_game_mode int( -1 = 0xFFFFFFFF )
+      ct_arms 
+      t_arms 
+    }
+  }
+CloseSteamNetConnection handle #142477419 (userdata 0)
+Disassociating NetChan Hellboy @  (unknown) from Steam Net Connection handle #142477419 (userdata 0)
+Summary of connection [#142477419 UDP steamid:76561198998147173@46.164.222.15:3344 'Hellboy']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  65.8 pkts/sec  18.3 K/sec
+            Recv:  63.8 pkts/sec  26.4 K/sec
+            Ping:14ms    Max latency variance: 8.8ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:     14,842 pkts       3,813,792 bytes
+                Recv:     14,965 pkts       8,230,873 bytes
+                Recv w seq:     14,964 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (14158 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    14063       93        2        0        0        0        0        0        0
+                    99.3%     0.7%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               13ms   18ms   19ms   20ms   21ms
+            Connection quality histogram: (46 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     46      0      0      0      0      0      0      0      0
+                 100.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th
+              100%  100%  100%
+            Latency variance histogram: (14961 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                    8477    1884    3748     720     117      15
+                   56.7%   12.6%   25.1%    4.8%    0.8%    0.1%
+        Rate stats received from remote host 13.7s ago:
+            Sent:  64.0 pkts/sec  35.4 K/sec
+            Recv:  63.6 pkts/sec  16.5 K/sec
+            Ping:17ms    Max latency variance: 4.5ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        Lifetime stats received from remote host 114.1s ago:
+            Totals
+                Sent:      7,668 pkts       4,102,144 bytes
+                Recv:      7,531 pkts       1,893,376 bytes
+                Recv w seq:      7,529 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (7124 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                     7089       35        0        0        0        0        0        0        0
+                    99.5%     0.5%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               13ms   18ms   19ms   20ms   21ms
+            Connection quality histogram: (23 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     23      0      0      0      0      0      0      0      0
+                 100.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th
+              100%  100%  100%
+            Latency variance histogram: (7524 total measurements)
+                      <1     1-2     2-5    5-10   10-[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[20:59:52.999] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

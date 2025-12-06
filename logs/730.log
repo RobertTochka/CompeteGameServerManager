@@ -1,0 +1,5 @@
+21:27:17 [INFO] (plugin:Managin plugin) Матч был успешно отменен
+[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[21:27:19.128] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

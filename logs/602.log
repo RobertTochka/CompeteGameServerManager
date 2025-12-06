@@ -1,0 +1,185 @@
+20:48:54 [INFO] (plugin:Managin plugin) Сервер уведомлен о смене карты
+rameTotal   4.85   7.30     7761   4.85   7.30     6.90  22.36      177   6.90  22.36
+     Server Simulation   4.48   8.21     7758   4.48   8.21     6.54  21.96      177   6.54  21.96
+           Server Game   3.26   5.77     7758   3.26   5.77     4.71  18.28      177   4.71  18.28
+          UserCommands   2.45   4.01     7758   2.45   4.01     3.56   5.87      177   3.56   5.87
+               NavMesh   1.87   3.15     7758   1.87   3.15     2.63   5.06      177   2.63   5.06
+      Server Animation   0.55   0.97     7758   0.56   0.97     0.82   7.44      177   0.82   7.44
+Server Send Networking   0.43   0.93     7758   0.43   0.93     0.72   7.97      177   0.72   7.97
+   Server PackEntities   0.25   0.46     7758   0.25   0.46     0.46   1.05      177   0.46   1.05
+  Server CheckTransmit   0.14   0.38     7758   0.14   0.38     0.26   6.01      177   0.26   6.01
+           Unaccounted   0.13   0.25     7761   0.13   0.25     0.24   0.35      177   0.24   0.35
+        Server Physics   0.13   0.27     7761   0.13   0.27     0.20  11.28      177   0.20  11.28
+        Frame Boundary   0.12   0.26     7761   0.12   0.26     0.25   0.39      177   0.25   0.39
+
+VProfLite stopped.
+[Tick 38361]['Robert.' depth=5 (31085..31089) ping=9ms, loss in/out = 0.04%/0.04%] CQ bloat: removed 6, max: 4, 1 ticks this frame
+[Tick 38403]['Robert.' empty starved x1=15.6ms ping=10ms, loss in/out = 0.02%/0.02%] LATE Recv usercmd 31125.  Margin: 13.5ms net +-1 queue = -2.1 total
+600.640625 UNEXPECTED LONG FRAME DETECTED: 27.22ms elapsed, 26.78ms sim time, 1 ticks, 38441..38441.  (Last amnesty was 'MatchEnded', 0.98s ago)
+[Tick 38445]['Robert.' empty starved x1=15.6ms ping=10ms, loss in/out = 0.01%/0.01%] LATE Recv usercmd 31167.  Margin: 15.3ms net +-1 queue = -0.3 total
+[Tick 38446]['Robert.' empty starved x2=31.2ms ping=10ms, loss in/out = 0.01%/0.01%] LATE Recv usercmd 31168.  Margin: 14.1ms net +-1 queue = -1.5 total
+[Tick 38451]['Robert.' empty starved x1=15.6ms ping=10ms, loss in/out = 0.40%/0.40%] LATE Recv usercmd 31173.  Margin: 15.4ms net +-1 queue = -0.2 total
+[Tick 38452]['Robert.' empty starved x2=31.2ms ping=10ms, loss in/out = 0.40%/0.40%] LATE Recv usercmd 31174.  Margin: 14.3ms net +-1 queue = -1.3 total
+[Tick 38453]['Robert.' empty starved x3=46.9ms ping=10ms, loss in/out = 0.40%/0.40%] LATE Recv usercmd 31175.  Margin: 15.1ms net +-1 queue = -0.6 total
+[Tick 38453]['Robert.' empty starved x4=62.5ms ping=10ms, loss in/out = 0.40%/0.40%] generating substitute command 31175 from 31175
+602.140625 UNEXPECTED LONG FRAME DETECTED: 22.17ms elapsed, 21.94ms sim time, 1 ticks, 38537..38537.  (Last amnesty was 'MatchEnded', 2.47s ago)
+[Tick 38544]['[DM]QDAST' empty starved x2=31.2ms ping=16ms, loss in/out = 2.13%/2.13%] LATE Recv usercmd 28489.  Margin:  2.9ms net +-2 queue =-28.4 total
+[Tick 38544]['Robert.' empty starved x4=62.5ms ping=10ms, loss in/out = 1.29%/1.29%] generating substitute command 31265 from 31265
+[Tick 38545]['[DM]QDAST' empty starved x4=62.5ms ping=16ms, loss in/out = 2.13%/2.13%] generating substitute command 28491 from 28491
+[Tick 38546]['[DM]QDAST' empty starved x4=62.5ms ping=16ms, loss in/out = 2.13%/2.13%] LATE Recv usercmd 28490.  Margin:  3.1ms net +-2 queue =-28.2 total
+[Tick 38546]['[DM]QDAST' empty starved x4=62.5ms ping=16ms, loss in/out = 2.13%/2.13%] LATE Recv usercmd 28491.  Margin:  3.1ms net +-1 queue =-12.5 total
+[Tick 38556]['Robert.' empty starved x16=250.0ms ping=10ms, loss in/out = 1.29%/1.29%] generating substitute command 31265 from 31265
+[Tick 38557]['Robert.' empty starved x16=250.0ms ping=10ms, loss in/out = 1.36%/1.36%] LATE Recv usercmd 31263.  Margin:  6.6ms net +-3 queue =-40.2 total
+Server asked to sleep for 9.698ms, but plat time advanced by 4.107ms.  (We woke up 5.591ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "602_am_studio.dem":
+	Recording time 554.8,
+	Size 16556052 (466 per tick).
+	Animation data size 1822281 (51 per tick).
+L 08/10/2025 - 20:48:54: "SourceTV<0><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+Disconnect client '[DM]QDAST' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 4 '[DM]QDAST' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+CloseSteamNetConnection handle #2767092529 (userdata 1)
+Disassociating NetChan [DM]QDAST @  (unknown) from Steam Net Connection handle #2767092529 (userdata 1)
+Summary of connection [#2767092529 UDP steamid:76561199180617881@95.32.37.63:64120 '[DM]QDAST']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  64.2 pkts/sec  15.4 K/sec
+            Recv:  64.0 pkts/sec  30.5 K/sec
+            Ping:17ms    Max latency variance: 11.0ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:     29,045 pkts       8,410,095 bytes
+                Recv:     29,309 pkts      11,895,981 bytes
+                Recv w seq:     29,308 pkts
+                Dropped   :         11 pkts   0.04%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (26062 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    25687      310       24       15       12        1        2        5        6
+                    98.6%     1.2%     0.1%     0.1%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               16ms   17ms   17ms   22ms   24ms
+            Connection quality histogram: (94 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     88      5      1      0      0      0      0      0      0
+                  93.6%   5.3%   1.1%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%  100%   99%   99%
+            Latency variance histogram: (29265 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   23505    1835    2234    1123     502      66
+                   80.3%    6.3%    7.6%    3.8%    1.7%    0.2%
+        Rate stats received from remote host 5.0s ago:
+            Sent:  62.5 pkts/sec  23.1 K/sec
+            Recv:  64.3 pkts/sec  17.9 K/sec
+            Ping:16ms    Max latency variance: 6.3ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        Lifetime stats received from remote host 90.2s ago:
+            Totals
+                Sent:     23,581 pkts       9,576,448 bytes
+                Recv:     23,322 pkts       6,958,080 bytes
+                Recv w seq:     23,320 pkts
+                Dropped   :         13 pkts   0.06%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (20328 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    20174      124       12        5        2        1        3        1        6
+                    99.2%     0.6%     0.1%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               16ms   17ms   17ms   21ms   23ms
+            Connection quality histogram: (89 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     81      7      0      0      0      1      0      0      0
+                  91.0%   7.9%   0.0%   0.0%   0.0%   1.1%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%  100%   99%   99%
+            Latency variance histogram: (23175 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   18986    1507    1891     597     166      28
+                   81.9%    6.5%    8.2%    2.6%    0.7%    0.1%
+    
+[#2767092529 UDP steamid:76561199180617881@95.32.37.63:64120 '[DM]QDAST'] closed by app, linger requested but not needed (1001) NETWORK_DISCONNECT_SHUTDOWN
+Removing Steam Net Connection for 95.32.37.63:64120, handle #2767092529
+Disconnect client 'Robert.' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 3 'Robert.' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+CloseSteamNetConnection handle #1648850779 (userdata 0)
+Disassociating NetChan Robert. @  (unknown) from Steam Net Connection handle #1648850779 (userdata 0)
+Summary of connection [#1648850779 UDP steamid:76561198993436077@213.217.1.137:56372 'Robert.']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  64.1 pkts/sec  14.9 K/sec
+            Recv:  63.3 pkts/sec  21.2 K/sec
+            Ping:9ms    Max latency variance: 11.3ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:     33,518 pkts       9,195,150 bytes
+                Recv:     31,380 pkts      11,254,074 bytes
+                Recv w seq:     31,376 pkts
+                Dropped   :          9 pkts   0.03%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (27249 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    27223       23        0        0        1        0        0        1        1
+                    99.9%     0.1%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+                9ms   10ms   10ms   10ms   11ms
+            Connection quality histogram: (113 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                    104      9      0      0      0      0      0      0      0
+                  92.0%   8.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%  100%   99%   99%
+            Latency variance histogram: (31265 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   30493     433     122     109      98      10
+                   97.5%    1.4%    0.4%    0.3%    0.3%    0.0%
+        Rate stats received from remote host 12.1s ago:
+            Sent:  60.2 pkts/sec  25.5 K/sec
+            Recv:  64.6 pkts/sec  20.2 K/sec
+            Ping:10ms    Max latency variance: 1.6ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        Lifetime stats received from remote host 4.0s ago:
+            Totals
+                Sent:     31,164 pkts      11,185,152 bytes
+                Recv:     33,249 pkts       9,134,080 bytes
+                Recv w seq:     33,247 pkts
+                Dropped   :         55 pkts   0.17%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (26975 total samples)[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[20:48:55.563] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

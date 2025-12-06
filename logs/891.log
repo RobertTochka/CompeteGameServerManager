@@ -1,0 +1,138 @@
+abled - mp_unpause_match
+Netchan queued message new high water mark reached by ИС at 33 messages
+Netchan queued message new high water mark reached by ИС at 41 messages
+Netchan queued message new high water mark reached by ИС at 50 messages
+Netchan queued message new high water mark reached by ИС at 62 messages
+Netchan queued message new high water mark reached by ИС at 77 messages
+Netchan queued message new high water mark reached by ИС at 97 messages
+Netchan queued message new high water mark reached by ИС at 121 messages
+Netchan queued message new high water mark reached by ИС at 150 messages
+Netchan queued message new high water mark reached by ИС at 189 messages
+Netchan queued message new high water mark reached by ИС at 233 messages
+Netchan queued message new high water mark reached by ИС at 293 messages
+Netchan queued message new high water mark reached by ИС at 365 messages
+Client 1 'AlphaPisos' signon state SIGNONSTATE_SPAWN -> SIGNONSTATE_FULL
+L 11/16/2025 - 21:52:06: "AlphaPisos<1><[U:1:447272804]><CT>" picked up "knife"
+L 11/16/2025 - 21:52:06: "AlphaPisos<1><[U:1:447272804]><CT>" picked up "hkp2000"
+L 11/16/2025 - 21:52:06: "AlphaPisos<1><[U:1:447272804]><>" entered the game
+L 11/16/2025 - 21:52:06: "AlphaPisos<1><[U:1:447272804]><CT>" picked up "ak47"
+SV:  Sending full update to client AlphaPisos (reason:  initial update)
+336.796875 Long frame (FreezePeriod): 38.87ms elapsed, 37.96ms sim time, 7 ticks, 21549..21555.
+[Tick 21558]['ИС' depth=5 (21474..21478) ping=2ms, loss in/out = 0.52%/0.52%] CQ bloat: removed 94, max: 4, 1 ticks this frame
+AlphaPisos @ 5.3.162.141:59252:  NetChan Setting Timeout to 20.00 seconds
+SourceTV kicked by Console (NETWORK_DISCONNECT_KICKED)
+L 11/16/2025 - 21:52:06: "SourceTV<2><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_KICKED")
+Solman kicked by Console (NETWORK_DISCONNECT_KICKED)
+L 11/16/2025 - 21:52:06: "Solman<5><BOT><CT>" disconnected (reason "NETWORK_DISCONNECT_KICKED")
+336.984375 Long frame (FreezePeriod): 20.43ms elapsed, 12.87ms sim time, 1 ticks, 21567..21567.
+Server asked to sleep for 10.581ms, but plat time advanced by 5.687ms.  (We woke up 4.894ms early)
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "891_aim_map_cartoon.dem":
+	Recording time 335.8,
+	Size 11060835 (514 per tick).
+	Animation data size 829784 (38 per tick).
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+Disconnect client 'AlphaPisos' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 1 'AlphaPisos' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+CloseSteamNetConnection handle #825188074 (userdata 1)
+Disassociating NetChan AlphaPisos @  (unknown) from Steam Net Connection handle #825188074 (userdata 1)
+Summary of connection [#825188074 UDP steamid:76561198407538532@5.3.162.141:59252 'AlphaPisos']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:   0.0 pkts/sec   0.0 K/sec
+            Recv:   0.0 pkts/sec   0.0 K/sec
+            Ping:11ms    Max latency variance: ???ms
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:        109 pkts          46,197 bytes
+                Recv:        401 pkts          54,399 bytes
+                Recv w seq:        400 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (69 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                       69        0        0        0        0        0        0        0        0
+                   100.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               11ms   11ms   12ms   16ms   20ms
+            No connection quality distribution available.  (0 measurement intervals)
+            Latency variance histogram: (399 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                     374       9      10       1       4       1
+                   93.7%    2.3%    2.5%    0.3%    1.0%    0.3%
+        No rate stats received from remote host
+        No lifetime stats received from remote host
+    
+[#825188074 UDP steamid:76561198407538532@5.3.162.141:59252 'AlphaPisos'] closed by app, linger requested but not needed (1001) NETWORK_DISCONNECT_SHUTDOWN
+Removing Steam Net Connection for 5.3.162.141:59252, handle #825188074
+Disconnect client 'ИС' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 0 'ИС' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+CloseSteamNetConnection handle #4089057085 (userdata 0)
+Disassociating NetChan ИС @  (unknown) from Steam Net Connection handle #4089057085 (userdata 0)
+Summary of connection [#4089057085 UDP steamid:76561198874435663@46.175.206.19:60297 'ИС']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  62.5 pkts/sec  12.6 K/sec
+            Recv:  63.9 pkts/sec  25.4 K/sec
+            Ping:2ms    Max latency variance: 24.0ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:     21,404 pkts       4,508,625 bytes
+                Recv:     21,752 pkts       8,418,590 bytes
+                Recv w seq:     21,749 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (20661 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    20654        7        0        0        0        0        0        0        0
+                   100.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+                2ms    2ms    3ms    3ms    4ms
+            Connection quality histogram: (67 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                     67      0      0      0      0      0      0      0      0
+                 100.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%  100%  100%  100%
+            Latency variance histogram: (21746 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   21324     114      91      93     108      16
+                   98.1%    0.5%    0.4%    0.4%    0.5%    0.1%
+        Rate stats received from remote host 20.0s ago:
+            Sent:  64.0 pkts/sec  24.1 K/sec
+            Recv:  63.0 pkts/sec  12.7 K/sec
+            Ping:2ms    Max latency variance: 1.6ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        Lifetime stats received from remote host 100.3s ago:
+            Totals
+                Sent:     15,340 pkts       5,939,200 bytes
+                Recv:     15,196 pkts       3,217,408 bytes
+                Recv w seq:     15,194 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :    [S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[21:52:08.729] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

@@ -1,0 +1,48 @@
+NEXPECTED LONG FRAME DETECTED: 24.84ms elapsed, 0.13ms sim time, 1 ticks, 9338..9338.
+146.796875 UNEXPECTED LONG FRAME DETECTED: 19.35ms elapsed, 0.15ms sim time, 1 ticks, 9395..9395.
+151.109375 UNEXPECTED LONG FRAME DETECTED: 20.27ms elapsed, 0.13ms sim time, 1 ticks, 9671..9671.
+152.234375 UNEXPECTED LONG FRAME DETECTED: 19.30ms elapsed, 0.13ms sim time, 1 ticks, 9743..9743.
+152.421875 UNEXPECTED LONG FRAME DETECTED: 19.32ms elapsed, 0.19ms sim time, 1 ticks, 9755..9755.
+153.531250 UNEXPECTED LONG FRAME DETECTED: 24.26ms elapsed, 0.14ms sim time, 1 ticks, 9826..9826.
+155.625000 UNEXPECTED LONG FRAME DETECTED: 19.96ms elapsed, 0.13ms sim time, 1 ticks, 9960..9960.
+157.703125 UNEXPECTED LONG FRAME DETECTED: 28.86ms elapsed, 0.13ms sim time, 1 ticks, 10093..10093.
+158.218750 UNEXPECTED LONG FRAME DETECTED: 19.26ms elapsed, 0.17ms sim time, 1 ticks, 10126..10126.
+158.250000 UNEXPECTED LONG FRAME DETECTED: 19.89ms elapsed, 0.13ms sim time, 1 ticks, 10128..10128.
+159.937500 UNEXPECTED LONG FRAME DETECTED: 20.29ms elapsed, 0.33ms sim time, 1 ticks, 10236..10236.
+159.984375 UNEXPECTED LONG FRAME DETECTED: 21.66ms elapsed, 0.11ms sim time, 1 ticks, 10239..10239.
+160.671875 UNEXPECTED LONG FRAME DETECTED: 42.25ms elapsed, 0.13ms sim time, 1 ticks, 10283..10283.
+160.843750 UNEXPECTED LONG FRAME DETECTED: 30.83ms elapsed, 0.15ms sim time, 1 ticks, 10294..10294.
+162.781250 UNEXPECTED LONG FRAME DETECTED: 21.11ms elapsed, 0.22ms sim time, 1 ticks, 10418..10418.
+168.515625 UNEXPECTED LONG FRAME DETECTED: 23.56ms elapsed, 0.18ms sim time, 1 ticks, 10785..10785.
+168.671875 UNEXPECTED LONG FRAME DETECTED: 51.03ms elapsed, 0.12ms sim time, 1 ticks, 10795..10795.
+169.234375 UNEXPECTED LONG FRAME DETECTED: 19.46ms elapsed, 0.11ms sim time, 1 ticks, 10831..10831.
+169.312500 UNEXPECTED LONG FRAME DETECTED: 20.34ms elapsed, 0.23ms sim time, 1 ticks, 10836..10836.
+170.593750 UNEXPECTED LONG FRAME DETECTED: 23.03ms elapsed, 0.36ms sim time, 1 ticks, 10918..10918.
+170.625000 UNEXPECTED LONG FRAME DETECTED: 25.35ms elapsed, 3.38ms sim time, 1 ticks, 10920..10920.
+170.703125 UNEXPECTED LONG FRAME DETECTED: 31.93ms elapsed, 0.29ms sim time, 1 ticks, 10925..10925.
+174.546875 UNEXPECTED LONG FRAME DETECTED: 20.84ms elapsed, 0.13ms sim time, 1 ticks, 11171..11171.
+177.218750 UNEXPECTED LONG FRAME DETECTED: 22.93ms elapsed, 0.11ms sim time, 1 ticks, 11342..11342.
+178.562500 UNEXPECTED LONG FRAME DETECTED: 30.80ms elapsed, 0.12ms sim time, 1 ticks, 11428..11428.
+181.109375 UNEXPECTED LONG FRAME DETECTED: 20.01ms elapsed, 0.11ms sim time, 1 ticks, 11591..11591.
+182.781250 UNEXPECTED LONG FRAME DETECTED: 19.77ms elapsed, 0.13ms sim time, 2 ticks, 11697..11698.
+182.812500 UNEXPECTED LONG FRAME DETECTED: 26.05ms elapsed, 0.17ms sim time, 1 ticks, 11700..11700.
+183.015625 UNEXPECTED LONG FRAME DETECTED: 32.37ms elapsed, 0.14ms sim time, 1 ticks, 11713..11713.
+183.078125 UNEXPECTED LONG FRAME DETECTED: 23.08ms elapsed, 0.13ms sim time, 1 ticks, 11717..11717.
+183.109375 UNEXPECTED LONG FRAME DETECTED: 170.63ms elapsed, 0.00ms sim time, 0 ticks, 11719..11719.
+183.843750 UNEXPECTED LONG FRAME DETECTED: 51.44ms elapsed, 0.12ms sim time, 1 ticks, 11766..11766.
+184.046875 UNEXPECTED LONG FRAME DETECTED: 22.47ms elapsed, 0.13ms sim time, 1 ticks, 11779..11779.
+184.828125 UNEXPECTED LONG FRAME DETECTED: 19.51ms elapsed, 0.11ms sim time, 1 ticks, 11829..11829.
+184.968750 UNEXPECTED LONG FRAME DETECTED: 19.27ms elapsed, 0.13ms sim time, 1 ticks, 11838..11838.
+185.078125 UNEXPECTED LONG FRAME DETECTED: 20.48ms elapsed, 0.12ms sim time, 1 ticks, 11845..11845.
+188.734375 UNEXPECTED LONG FRAME DETECTED: 21.29ms elapsed, 0.14ms sim time, 1 ticks, 12079..12079.
+Server asked to sleep for 14.522ms, but plat time advanced by 12.446ms.  (We woke up 2.076ms early)
+SIGTERM received while server hibernating.
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnG[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[15:17:08.161] CSSharp: CGameSystem::Shutdown
+
+Process exited with code null

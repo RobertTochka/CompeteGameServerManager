@@ -1,0 +1,199 @@
+Changing map to de_mirage
+Changing map to de_mirage
+Changing map to de_mirage
+op/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+673.187500 Long frame (FrameRateSpikeDump): 25.83ms elapsed, 19.43ms sim time, 1 ticks, 43084..43084.
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+673.390625 Long frame (FrameRateSpikeDump): 23.38ms elapsed, 16.15ms sim time, 1 ticks, 43097..43097.
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+changelevel workshop/aim_map:  invalid map name
+SIGTERM received while server was **not** hibernating!  Shutting down even though a game may be in progress!
+CHostStateMgr::QueueNewRequest( Quitting, 4 )
+HostStateRequest::Start(HSR_QUIT)
+changelevel workshop/aim_map:  invalid map name
+SourceTV[0] shutting down (non-relay) due to server disconnecting game.
+CHLTVServer::Shutdown
+Completed SourceTV demo "486_aim_map.dem":
+	Recording time 510.9,
+	Size 6176387 (188 per tick).
+	Animation data size 318823 (9 per tick).
+L 07/06/2025 - 23:14:10: "SourceTV<1><BOT><Unassigned>" disconnected (reason "NETWORK_DISCONNECT_HLTVSTOP")
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+SV:  Server shutting down: NETWORK_DISCONNECT_EXITING (59)
+CNetworkGameServerBase::SetServerState (ss_active -> ss_dead)
+Disconnect client '[DM]QDAST' from server: NETWORK_DISCONNECT_SHUTDOWN (Server shutdown)
+Client 0 '[DM]QDAST' signon state SIGNONSTATE_FULL -> SIGNONSTATE_NONE
+CloseSteamNetConnection handle #3007621530 (userdata 0)
+Disassociating NetChan [DM]QDAST @  (unknown) from Steam Net Connection handle #3007621530 (userdata 0)
+Summary of connection [#3007621530 UDP steamid:76561199180617881@95.32.218.48:1288 '[DM]QDAST']:
+    End-to-end connection: connected
+        Current rates:
+            Sent:  42.3 pkts/sec   6.1 K/sec
+            Recv:  62.4 pkts/sec  16.4 K/sec
+            Ping:17ms    Max latency variance: 16.7ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Est avail bandwidth: 768.0KB/s  
+            Bytes buffered: 0
+        Lifetime stats:
+            Totals
+                Sent:     38,106 pkts       5,958,027 bytes
+                Recv:     42,656 pkts      11,134,350 bytes
+                Recv w seq:     42,651 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (30671 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    29966      686       18        0        1        0        0        0        0
+                    97.7%     2.2%     0.1%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               17ms   18ms   18ms   23ms   27ms
+            Connection quality histogram: (134 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                    134      0      0      0      0      0      0      0      0
+                 100.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%  100%  100%  100%
+            Latency variance histogram: (42645 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   31124    3074    5013    2472     811     151
+                   73.0%    7.2%   11.8%    5.8%    1.9%    0.4%
+        Rate stats received from remote host 13.5s ago:
+            Sent:  64.1 pkts/sec  16.8 K/sec
+            Recv:  62.3 pkts/sec   8.7 K/sec
+            Ping:17ms    Max latency variance: 5.9ms
+            Quality:  100%  (Dropped:0.00%  WeirdSeq:0.00%)
+            Bytes buffered: 0
+        Lifetime stats received from remote host 74.7s ago:
+            Totals
+                Sent:     37,895 pkts       9,875,456 bytes
+                Recv:     33,902 pkts       5,343,232 bytes
+                Recv w seq:     33,900 pkts
+                Dropped   :          0 pkts   0.00%
+                OutOfOrder:          0 pkts   0.00%
+                OOOFixed  :          0 pkts   0.00%
+                Duplicate :          0 pkts   0.00%
+                SeqLurch  :          0 pkts   0.00%
+            Ping histogram: (26630 total samples)
+                     0-25    25-50    50-75   75-100  100-125  125-150  150-200  200-300     300+
+                    26228      399        3        0        0        0        0        0        0
+                    98.5%     1.5%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%     0.0%
+            Ping distribution:
+                5th   50th   75th   95th   98th
+               17ms   17ms   18ms   23ms   25ms
+            Connection quality histogram: (119 measurement intervals)
+                perfect    99+  97-99  95-97  90-95  75-90  50-75    <50   dead
+                    119      0      0      0      0      0      0      0      0
+                 100.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%   0.0%
+            Connection quality distribution:
+              50th  25th   5th   2nd
+              100%  100%  100%  100%
+            Latency variance histogram: (33888 total measurements)
+                      <1     1-2     2-5    5-10   10-20     >20
+                   28221    1869    2858     836      88      16
+                   83.3%    5.5%    8.4%    2.5%    0.3%    0.0%
+    
+[#3007621530 UDP steamid:76561199180617881@95.32.218.48:1288 '[DM]QDAST'] closed by app, linger requested but not needed (1001) NETWORK_DISCONNECT_SHUTDOWN
+Removing S[S_API FAIL] Tried to access Steam interface SteamUtils010 before SteamAPI_Init succeeded.
+[23:14:10.683] CSSharp: CGameSystem::Shutdown
+team Net Connection for 95.32.218.48:1288, handle #3007621530
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CPlayerVoiceListener::PostSpawnGroupUnload()
+CSteam3ServerS1::ShutdownGameServer
+CNetworkSystem::ShutdownGameServer
+Closing 'server' UDP listen socket
+Closing 'server' poll group
+Closing 'hltv' UDP listen socket
+Closing 'hltv' poll group
+CNetworkSystem::CleanupDebugOutputFunction()
+CSource2Server::GameServerSteamAPIDeactivated()
+L 07/06/2025 - 23:14:10: Log file closed
+SV:  IGameSystem::LoopDeactivateAllSystems {
+HO:  IGameSystem::LoopDeactivateAllSystems {
+HO:  } IGameSystem::LoopDeactivateAllSystems done
+SV:  } IGameSystem::LoopDeactivateAllSystems done
+SV: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CL: CNetworkStringTableContainer::RemoveAllTables:  removing 12 tables
+CPlayerVoiceListener::GameShutdown()
+SV:  CGameRulesGameSystem::GameShutdown uninstalled game rules
+SV:  CGameRules::CGameRules destructed
+L 07/06/2025 - 23:14:10: [META] Loaded 0 plugins (1 already loaded)
+[META] Loaded 0 plugins (1 already loaded)
+Host activate: Quitting
+Dispatching EventAppShutdown_t {
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_keys_0_slot0.vcfg'
+Requested non-existent write path USRLOCAL!
+Requested non-existent write path USRLOCAL!
+Error writing user config file 'cfg/cs2_user_convars_0_slot0.vcfg'
+} Dispatched EventAppShutdown_t
+Requested non-existent write path USRLOCAL!
+MainLoop returning
+Source2Shutdown
+ShutdownSource2Logging
+CNetworkSystem::Shutdown()
+CNetworkSystem::CloseAllSockets()
+Forgot to remove resource type manager for type vpost!
+Forgot to remove resource type manager for type vpcf!
+Forgot to remove resource type manager for type vsnap!
+
+Process exited with code null

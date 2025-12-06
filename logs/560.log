@@ -1,0 +1,5 @@
+Certificate expires in 47h50m at 1752504882 (current time 1752332682), will renew in 45h50m
+[#1172075588 UDP steamid:76561198993436077@194.32.230.209:58738] closed by peer (5003): Timed out attempting to connect
+[#1172075588 UDP steamid:76561198993436077@194.32.230.209:58738] We are in state 4 and have been waiting 20.0s to be cleaned up.  Did you forget to call CloseConnection()?
+[#4200923438 UDP steamid:76561198993436077@194.32.230.209:56163] closed by peer (5003): Timed out attempting to connect
+[#4200923438 UDP steamid:76561198993436077@194.32.230.209:56163] We are in state 4 and have been waiting 20.0s to be cleaned up.  Did you forget to call CloseConnection()?
